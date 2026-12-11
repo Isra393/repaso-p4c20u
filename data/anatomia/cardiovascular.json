@@ -1,0 +1,1475 @@
+{
+ "topicId": "cardiovascular",
+ "questions": [
+  {
+   "id": "cardiovascular-be4e7fe2ae",
+   "page": 2,
+   "stem": "¿Qué componen el corazón y los vasos sanguíneos?",
+   "options": [
+    "El sistema cardiovascular, red de transporte de la sangre",
+    "El sistema linfático",
+    "El sistema respiratorio",
+    "El sistema endocrino",
+    "El sistema nervioso autónomo"
+   ],
+   "answer": 0,
+   "explanation": "El corazón y los vasos componen la red de transporte de la sangre o sistema cardiovascular."
+  },
+  {
+   "id": "cardiovascular-6e3744d2a5",
+   "page": 4,
+   "stem": "¿Qué destaca el temario sobre el sistema cardiovascular en el embrión?",
+   "options": [
+    "Es el primero que presenta función",
+    "Es el último en desarrollarse",
+    "Aparece en la 8ª semana",
+    "Deriva solo del endodermo",
+    "No funciona hasta el nacimiento"
+   ],
+   "answer": 0,
+   "explanation": "El sistema cardiovascular es el primero que presenta función en el embrión."
+  },
+  {
+   "id": "cardiovascular-45c67f111b",
+   "page": 4,
+   "stem": "¿Cuándo aparecen el corazón y el sistema vascular primitivos?",
+   "options": [
+    "Hacia la mitad de la tercera semana",
+    "Al final de la primera semana",
+    "En la octava semana",
+    "En el tercer mes",
+    "A las 20 semanas"
+   ],
+   "answer": 0,
+   "explanation": "Aparecen hacia la mitad de la tercera semana."
+  },
+  {
+   "id": "cardiovascular-de22923c69",
+   "page": 4,
+   "stem": "¿Qué tejido forma el primordio del corazón?",
+   "options": [
+    "Mesodermo esplácnico",
+    "Ectodermo",
+    "Endodermo",
+    "Mesodermo intermedio",
+    "Cresta neural exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "El mesodermo esplácnico forma el primordio del corazón."
+  },
+  {
+   "id": "cardiovascular-b84deedae4",
+   "page": 4,
+   "stem": "¿Cuál de los siguientes NO se cita como origen del corazón?",
+   "options": [
+    "Mesodermo intermedio",
+    "Mesodermo esplácnico",
+    "Mesodermo faríngeo",
+    "Células de la cresta neural",
+    "Mesodermo paraaxial y lateral"
+   ],
+   "answer": 0,
+   "explanation": "Deriva del mesodermo esplácnico, paraaxial y lateral, faríngeo y de la cresta neural."
+  },
+  {
+   "id": "cardiovascular-1cb7315fad",
+   "page": 5,
+   "stem": "¿Qué forma el campo cardiogénico primario?",
+   "options": [
+    "Ciertas regiones de las aurículas y todo el ventrículo izquierdo",
+    "El ventrículo derecho y el tracto de salida",
+    "Las válvulas semilunares",
+    "El seno coronario",
+    "Las arterias coronarias"
+   ],
+   "answer": 0,
+   "explanation": "El campo cardiogénico primario forma regiones de las aurículas y todo el ventrículo izquierdo."
+  },
+  {
+   "id": "cardiovascular-f0d21f3ae0",
+   "page": 5,
+   "stem": "¿De qué campo derivan el ventrículo derecho y el tracto de salida?",
+   "options": [
+    "Campo cardiogénico secundario",
+    "Campo cardiogénico primario",
+    "Cresta neural",
+    "Seno venoso",
+    "Mesocardio dorsal"
+   ],
+   "answer": 0,
+   "explanation": "El ventrículo derecho y el tracto de salida derivan del campo cardiogénico secundario."
+  },
+  {
+   "id": "cardiovascular-b73a595bf5",
+   "page": 5,
+   "stem": "¿Dónde se ubican inicialmente las células cardiacas progenitoras?",
+   "options": [
+    "En el epiblasto",
+    "En el hipoblasto",
+    "En el endodermo",
+    "En la notocorda",
+    "En el saco vitelino"
+   ],
+   "answer": 0,
+   "explanation": "Las células cardiacas progenitoras se ubican en el epiblasto y migran al mesodermo lateral."
+  },
+  {
+   "id": "cardiovascular-de182ad6a0",
+   "page": 6,
+   "stem": "Las células del campo cardiogénico primario forman islotes sanguíneos que dan lugar a:",
+   "options": [
+    "Un tubo en forma de herradura",
+    "El tabique interventricular",
+    "Las válvulas cardiacas",
+    "El pericardio fibroso",
+    "La aorta dorsal"
+   ],
+   "answer": 0,
+   "explanation": "Forman islotes sanguíneos y un tubo en forma de herradura (región cardiogénica)."
+  },
+  {
+   "id": "cardiovascular-de92354cd3",
+   "page": 6,
+   "stem": "¿Respecto a qué se ubica anteriormente la región cardiogénica?",
+   "options": [
+    "La membrana orofaríngea y la placa neural",
+    "La cloaca",
+    "El pedículo de fijación",
+    "La notocorda caudal",
+    "El saco vitelino"
+   ],
+   "answer": 0,
+   "explanation": "La región cardiogénica se ubica anterior a la membrana orofaríngea y a la placa neural."
+  },
+  {
+   "id": "cardiovascular-1ee517057c",
+   "page": 7,
+   "stem": "¿Qué se forma al degenerar el mesocardio dorsal?",
+   "options": [
+    "El seno pericárdico transverso",
+    "El seno coronario",
+    "El foramen oval",
+    "El conducto arterioso",
+    "El seno venoso"
+   ],
+   "answer": 0,
+   "explanation": "El mesocardio dorsal se degenera y forma el seno pericárdico transverso."
+  },
+  {
+   "id": "cardiovascular-1fd3ee4bd3",
+   "page": 7,
+   "stem": "¿Qué capa del corazón es responsable de la formación de las arterias coronarias?",
+   "options": [
+    "El epicardio (pericardio visceral)",
+    "El endocardio",
+    "El miocardio",
+    "El pericardio fibroso",
+    "El esqueleto fibroso"
+   ],
+   "answer": 0,
+   "explanation": "El epicardio o pericardio visceral es responsable de formar las arterias coronarias."
+  },
+  {
+   "id": "cardiovascular-793d9933e4",
+   "page": 7,
+   "stem": "¿Cuáles son las tres capas que forman las células cardiacas al proliferar?",
+   "options": [
+    "Endocardio, miocardio y epicardio",
+    "Pericardio fibroso, seroso y adventicia",
+    "Íntima, media y adventicia",
+    "Ectodermo, mesodermo y endodermo",
+    "Septum primum, secundum y oval"
+   ],
+   "answer": 0,
+   "explanation": "Las células forman endocardio, miocardio y epicardio."
+  },
+  {
+   "id": "cardiovascular-e132b4d1d5",
+   "page": 9,
+   "stem": "¿Qué constituirá el cono arterial?",
+   "options": [
+    "Los tractos de salida de los dos ventrículos",
+    "La porción trabeculada del ventrículo derecho",
+    "Las raíces de la aorta y la pulmonar",
+    "El conducto auriculoventricular",
+    "La aurícula común"
+   ],
+   "answer": 0,
+   "explanation": "La región media, el cono arterial, forma los tractos de salida de ambos ventrículos."
+  },
+  {
+   "id": "cardiovascular-794cb78696",
+   "page": 9,
+   "stem": "¿Qué formará el tronco arterial?",
+   "options": [
+    "Las raíces y segmentos proximales de la aorta y la arteria pulmonar",
+    "La porción trabeculada del ventrículo derecho",
+    "Los tractos de salida ventriculares",
+    "El seno coronario",
+    "Las venas pulmonares"
+   ],
+   "answer": 0,
+   "explanation": "El tronco arterial forma las raíces y segmentos proximales de aorta y pulmonar."
+  },
+  {
+   "id": "cardiovascular-a6685fd14f",
+   "page": 9,
+   "stem": "¿A qué dará origen el bulbo arterial?",
+   "options": [
+    "A la porción trabeculada del ventrículo derecho",
+    "Al ventrículo izquierdo",
+    "A la aurícula común",
+    "Al seno venoso",
+    "A las venas cardinales"
+   ],
+   "answer": 0,
+   "explanation": "El bulbo arterial da origen a la porción trabeculada del ventrículo derecho."
+  },
+  {
+   "id": "cardiovascular-7cca90e7bc",
+   "page": 9,
+   "stem": "¿Qué venas recibe el seno venoso?",
+   "options": [
+    "Umbilical, vitelinas y cardinal común",
+    "Pulmonares",
+    "Cavas superior e inferior definitivas",
+    "Ácigos y hemiácigos",
+    "Coronarias"
+   ],
+   "answer": 0,
+   "explanation": "El seno venoso recibe las venas umbilical, vitelinas y cardinal común."
+  },
+  {
+   "id": "cardiovascular-2ab337e5a0",
+   "page": 9,
+   "stem": "¿Qué da origen la unión auriculoventricular, que no se expande?",
+   "options": [
+    "El conducto auriculoventricular",
+    "El foramen interventricular primario",
+    "El cono arterial",
+    "El tronco arterial",
+    "El surco bulboventricular"
+   ],
+   "answer": 0,
+   "explanation": "La unión auriculoventricular no se expande y origina el conducto auriculoventricular."
+  },
+  {
+   "id": "cardiovascular-223083018f",
+   "page": 10,
+   "stem": "¿Cuándo se forma el septum primum?",
+   "options": [
+    "Al final de la cuarta semana",
+    "Al inicio de la tercera semana",
+    "En la octava semana",
+    "A los 3 meses tras el nacimiento",
+    "A las 20 semanas"
+   ],
+   "answer": 0,
+   "explanation": "Al final de la cuarta semana se forma el septum primum."
+  },
+  {
+   "id": "cardiovascular-1c0d9f4580",
+   "page": 10,
+   "stem": "¿Cómo se llama el orificio entre el borde inferior del septum primum y las almohadillas endocárdicas?",
+   "options": [
+    "Ostium primum",
+    "Ostium secundum",
+    "Foramen oval",
+    "Fosa oval",
+    "Seno transverso"
+   ],
+   "answer": 0,
+   "explanation": "Ese orificio es el ostium primum."
+  },
+  {
+   "id": "cardiovascular-6e041f664f",
+   "page": 10,
+   "stem": "¿Qué proceso origina las perforaciones que forman el ostium secundum?",
+   "options": [
+    "Apoptosis (muerte celular programada)",
+    "Angiogénesis",
+    "Vasculogénesis",
+    "Fusión de almohadillas",
+    "Calcificación"
+   ],
+   "answer": 0,
+   "explanation": "La apoptosis produce perforaciones en la región superior del septum primum que forman el ostium secundum."
+  },
+  {
+   "id": "cardiovascular-85b2cd26f4",
+   "page": 11,
+   "stem": "Respecto al septum secundum, es correcto que:",
+   "options": [
+    "Nunca divide por completo la cavidad auricular",
+    "Divide completamente las aurículas",
+    "Se forma antes que el septum primum",
+    "Forma la válvula mitral",
+    "Es un tabique ventricular"
+   ],
+   "answer": 0,
+   "explanation": "El septum secundum nunca divide por completo la cavidad auricular."
+  },
+  {
+   "id": "cardiovascular-d5d791687e",
+   "page": 12,
+   "stem": "¿Qué estructura se forma al cubrir el septum secundum el foramen secundum?",
+   "options": [
+    "El foramen oval",
+    "La fosa oval",
+    "El ostium primum",
+    "El seno coronario",
+    "El conducto arterioso"
+   ],
+   "answer": 0,
+   "explanation": "El septum secundum cubre el foramen secundum y se forma el foramen oval."
+  },
+  {
+   "id": "cardiovascular-b4163a87d9",
+   "page": 12,
+   "stem": "El septum secundum es:",
+   "options": [
+    "Un pliegue muscular que crece adyacente al septum primum",
+    "Una membrana fibrosa ventricular",
+    "Un orificio auricular",
+    "Una válvula semilunar",
+    "Un vaso fetal"
+   ],
+   "answer": 0,
+   "explanation": "El septum secundum es un pliegue muscular adyacente al septum primum."
+  },
+  {
+   "id": "cardiovascular-43c26782cc",
+   "page": 13,
+   "stem": "¿En qué se convierte la porción remanente del septum primum?",
+   "options": [
+    "En la válvula del foramen oval",
+    "En el septum secundum",
+    "En la fosa oval directamente",
+    "En la válvula tricúspide",
+    "En el seno coronario"
+   ],
+   "answer": 0,
+   "explanation": "La porción remanente del septum primum es la válvula del foramen oval."
+  },
+  {
+   "id": "cardiovascular-0db7e00c95",
+   "page": 13,
+   "stem": "¿En qué porcentaje aproximado de casos persiste un foramen oval permeable?",
+   "options": [
+    "20%",
+    "2%",
+    "50%",
+    "80%",
+    "5%"
+   ],
+   "answer": 0,
+   "explanation": "En cerca del 20% de los casos la fusión es incompleta: foramen oval permeable."
+  },
+  {
+   "id": "cardiovascular-3df85d0d1e",
+   "page": 13,
+   "stem": "Tras el nacimiento, la válvula del foramen oval:",
+   "options": [
+    "Queda comprimida contra el septum secundum y oblitera el foramen",
+    "Se abre por completo",
+    "Desaparece",
+    "Se convierte en el ligamento arterioso",
+    "Forma la válvula mitral"
+   ],
+   "answer": 0,
+   "explanation": "Tras el nacimiento la válvula queda comprimida contra el septum secundum y separa ambas aurículas."
+  },
+  {
+   "id": "cardiovascular-619ba45b27",
+   "page": 14,
+   "stem": "¿Qué se forma a los 3 meses de edad al fusionarse las válvulas del agujero oval con el septum secundum?",
+   "options": [
+    "La fosa oval",
+    "El foramen oval",
+    "El ostium secundum",
+    "El ligamento venoso",
+    "El seno transverso"
+   ],
+   "answer": 0,
+   "explanation": "A los 3 meses de edad se forma la fosa oval."
+  },
+  {
+   "id": "cardiovascular-26c093c397",
+   "page": 16,
+   "stem": "¿Qué es la vasculogénesis?",
+   "options": [
+    "La formación de vasos por coalescencia de angioblastos",
+    "La formación de vasos que brotan de otros existentes",
+    "La formación del corazón",
+    "La degeneración de vasos fetales",
+    "La formación de válvulas"
+   ],
+   "answer": 0,
+   "explanation": "En la vasculogénesis los vasos surgen por coalescencia de angioblastos."
+  },
+  {
+   "id": "cardiovascular-d18c01bb0b",
+   "page": 16,
+   "stem": "¿Qué es la angiogénesis?",
+   "options": [
+    "La formación de vasos que brotan de otros existentes",
+    "La coalescencia de angioblastos",
+    "La formación del pericardio",
+    "La fusión de los septos",
+    "La formación de las coronarias por el endocardio"
+   ],
+   "answer": 0,
+   "explanation": "En la angiogénesis los vasos brotan de otros existentes."
+  },
+  {
+   "id": "cardiovascular-e0e4a13b8b",
+   "page": 16,
+   "stem": "¿Por qué mecanismo se forman la aorta dorsal y las venas cardinales?",
+   "options": [
+    "Vasculogénesis",
+    "Angiogénesis",
+    "Apoptosis",
+    "Plegamiento lateral",
+    "Fusión de almohadillas"
+   ],
+   "answer": 0,
+   "explanation": "Los vasos principales, como la aorta dorsal y las venas cardinales, se forman por vasculogénesis."
+  },
+  {
+   "id": "cardiovascular-a7372911e8",
+   "page": 18,
+   "stem": "¿En qué se convierte el conducto arterioso tras el nacimiento?",
+   "options": [
+    "Ligamento arterioso",
+    "Ligamento venoso",
+    "Ligamento redondo del hígado",
+    "Ligamento umbilical medial",
+    "Fosa oval"
+   ],
+   "answer": 0,
+   "explanation": "En la circulación posnatal, el conducto arterioso se convierte en el ligamento arterioso."
+  },
+  {
+   "id": "cardiovascular-f15ea6dda9",
+   "page": 18,
+   "stem": "¿En qué se convierte el conducto venoso tras el nacimiento?",
+   "options": [
+    "Ligamento venoso",
+    "Ligamento arterioso",
+    "Ligamento redondo del hígado",
+    "Ligamento umbilical medial",
+    "Fosa oval"
+   ],
+   "answer": 0,
+   "explanation": "El conducto venoso pasa a ser el ligamento venoso."
+  },
+  {
+   "id": "cardiovascular-4857b301da",
+   "page": 18,
+   "stem": "¿En qué se convierte la vena umbilical tras el nacimiento?",
+   "options": [
+    "Ligamento redondo del hígado",
+    "Ligamento venoso",
+    "Ligamento arterioso",
+    "Ligamento umbilical medial",
+    "Ligamento falciforme"
+   ],
+   "answer": 0,
+   "explanation": "La vena umbilical da lugar al ligamento redondo del hígado."
+  },
+  {
+   "id": "cardiovascular-16ee2d1c5a",
+   "page": 18,
+   "stem": "Tras el nacimiento, las arterias umbilicales originan:",
+   "options": [
+    "El ligamento umbilical medial (y la arteria vesical superior)",
+    "El ligamento redondo del hígado",
+    "El ligamento venoso",
+    "El ligamento arterioso",
+    "El ligamento falciforme"
+   ],
+   "answer": 0,
+   "explanation": "Las arterias umbilicales dan la arteria vesical superior y el ligamento umbilical medial."
+  },
+  {
+   "id": "cardiovascular-681338e4a9",
+   "page": 18,
+   "stem": "¿Qué vaso fetal lleva la sangre con mayor saturación de oxígeno desde la placenta?",
+   "options": [
+    "La vena umbilical",
+    "Las arterias umbilicales",
+    "La aorta descendente",
+    "La vena cava superior",
+    "El tronco pulmonar"
+   ],
+   "answer": 0,
+   "explanation": "La vena umbilical trae sangre de alta saturación desde la placenta."
+  },
+  {
+   "id": "cardiovascular-1ef699fc58",
+   "page": 21,
+   "stem": "¿Cuál es el orden del sistema arterial según la diapositiva?",
+   "options": [
+    "Conducción → distribución → arterias pequeñas y arteriolas",
+    "Distribución → conducción → arteriolas",
+    "Arteriolas → distribución → conducción",
+    "Conducción → arteriolas → distribución",
+    "Capilares → arteriolas → distribución"
+   ],
+   "answer": 0,
+   "explanation": "El esquema muestra arterias de conducción, de distribución y arterias pequeñas y arteriolas."
+  },
+  {
+   "id": "cardiovascular-5bfb318768",
+   "page": 21,
+   "stem": "¿Qué ramas da el tronco principal de la arteria coronaria izquierda en la lámina de circulación colateral?",
+   "options": [
+    "Rama circunfleja y rama interventricular anterior",
+    "Rama marginal e interventricular posterior",
+    "Ramas del nodo SA y AV",
+    "Rama circunfleja e interventricular posterior",
+    "Arteria coronaria derecha"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra la R. circunfleja y la R. interventricular anterior saliendo de la coronaria izquierda."
+  },
+  {
+   "id": "cardiovascular-3b23e783c7",
+   "page": 21,
+   "stem": "En la lámina de arterioesclerosis, ¿qué se forma sobre la placa en la imagen (B)?",
+   "options": [
+    "Un trombo",
+    "Un aneurisma",
+    "Una fístula",
+    "Un émbolo graso",
+    "Una calcificación del pericardio"
+   ],
+   "answer": 0,
+   "explanation": "La imagen (A) muestra la placa y la (B) un trombo sobre ella."
+  },
+  {
+   "id": "cardiovascular-bd415065a5",
+   "page": 22,
+   "stem": "¿Cuál es el orden del sistema venoso desde los capilares?",
+   "options": [
+    "Vénulas → venas medias → venas grandes",
+    "Venas grandes → venas medias → vénulas",
+    "Venas medias → vénulas → venas grandes",
+    "Vénulas → venas grandes → venas medias",
+    "Arteriolas → vénulas → venas grandes"
+   ],
+   "answer": 0,
+   "explanation": "La diapositiva muestra vénulas, venas medias y venas grandes."
+  },
+  {
+   "id": "cardiovascular-39fce338b6",
+   "page": 23,
+   "stem": "¿Qué son los capilares?",
+   "options": [
+    "Simples tubos endoteliales que conectan los lados arterial y venoso",
+    "Vasos con tres capas musculares",
+    "Vasos de conducción",
+    "Venas de gran calibre",
+    "Arterias elásticas"
+   ],
+   "answer": 0,
+   "explanation": "Los capilares son tubos endoteliales que conectan los lados arterial y venoso de la circulación."
+  },
+  {
+   "id": "cardiovascular-3a4b586ed2",
+   "page": 23,
+   "stem": "¿Qué conectan los lechos capilares?",
+   "options": [
+    "Arteriolas y vénulas",
+    "Arterias de conducción y venas grandes",
+    "Aorta y vena cava",
+    "Arterias pulmonares y aorta",
+    "Venas medias y venas grandes"
+   ],
+   "answer": 0,
+   "explanation": "Los lechos capilares son redes que conectan arteriolas y vénulas."
+  },
+  {
+   "id": "cardiovascular-4d4aa9bcbb",
+   "page": 23,
+   "stem": "¿Con qué intercambian materiales los capilares?",
+   "options": [
+    "Con el líquido extracelular (intersticial)",
+    "Con el líquido cefalorraquídeo exclusivamente",
+    "Con la linfa del conducto torácico",
+    "Con el líquido pleural",
+    "Con el líquido amniótico"
+   ],
+   "answer": 0,
+   "explanation": "Los capilares permiten el intercambio con el líquido extracelular o intersticial."
+  },
+  {
+   "id": "cardiovascular-69f867fbeb",
+   "page": 25,
+   "stem": "¿Qué separa el mediastino?",
+   "options": [
+    "Las dos cavidades pleurales",
+    "La cavidad torácica de la abdominal",
+    "El corazón del pericardio",
+    "La tráquea del esófago",
+    "Las dos cavidades nasales"
+   ],
+   "answer": 0,
+   "explanation": "El mediastino es la zona central que separa las dos cavidades pleurales."
+  },
+  {
+   "id": "cardiovascular-4603870fe3",
+   "page": 25,
+   "stem": "¿Hasta dónde se extiende inferiormente el mediastino?",
+   "options": [
+    "Hasta el diafragma",
+    "Hasta la abertura torácica superior",
+    "Hasta el ángulo esternal",
+    "Hasta T4",
+    "Hasta el pubis"
+   ],
+   "answer": 0,
+   "explanation": "Se extiende desde la abertura torácica superior hasta el diafragma."
+  },
+  {
+   "id": "cardiovascular-6f6e35818a",
+   "page": 25,
+   "stem": "¿En qué se divide el mediastino inferior?",
+   "options": [
+    "Anterior, medio y posterior",
+    "Superior y posterior",
+    "Derecho e izquierdo",
+    "Visceral y parietal",
+    "Superior, medio e inferior"
+   ],
+   "answer": 0,
+   "explanation": "El mediastino inferior se divide en anterior, medio y posterior."
+  },
+  {
+   "id": "cardiovascular-e9924c849f",
+   "page": 25,
+   "stem": "En sentido anteroposterior, el mediastino se extiende:",
+   "options": [
+    "Desde el esternón hasta los cuerpos vertebrales",
+    "Desde las costillas hasta la escápula",
+    "Desde el diafragma hasta el cuello",
+    "Desde el corazón hasta la tráquea",
+    "Desde la clavícula hasta el diafragma"
+   ],
+   "answer": 0,
+   "explanation": "Se extiende desde el esternón hasta los cuerpos vertebrales."
+  },
+  {
+   "id": "cardiovascular-b773539dff",
+   "page": 27,
+   "stem": "¿Qué plano separa el mediastino superior del inferior?",
+   "options": [
+    "El que pasa entre el ángulo esternal y el disco T4-T5",
+    "El que pasa por la apófisis xifoides",
+    "El que pasa por C6",
+    "El que pasa por T10",
+    "El diafragma"
+   ],
+   "answer": 0,
+   "explanation": "El mediastino superior llega hasta el plano entre el ángulo esternal y el disco T4-T5."
+  },
+  {
+   "id": "cardiovascular-c60256f01d",
+   "page": 27,
+   "stem": "¿Cuál de las siguientes estructuras está en el mediastino superior?",
+   "options": [
+    "Timo",
+    "Corazón",
+    "Pericardio",
+    "Bronquios principales",
+    "Aorta torácica exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "El mediastino superior contiene timo, VCS y braquiocefálicas, arco aórtico, conducto torácico, tráquea, esófago, vagos, laríngeo recurrente izquierdo y frénico."
+  },
+  {
+   "id": "cardiovascular-41a415b4b8",
+   "page": 27,
+   "stem": "¿Qué nervio laríngeo recurrente se cita en el mediastino superior?",
+   "options": [
+    "El izquierdo",
+    "El derecho",
+    "Ambos por igual",
+    "Ninguno",
+    "El laríngeo superior"
+   ],
+   "answer": 0,
+   "explanation": "El temario cita el nervio laríngeo recurrente izquierdo en el mediastino superior."
+  },
+  {
+   "id": "cardiovascular-ec54e6c381",
+   "page": 27,
+   "stem": "¿Qué ramas del arco de la aorta se citan en el mediastino superior?",
+   "options": [
+    "Tronco braquiocefálico, a. carótida común izquierda y a. subclavia izquierda",
+    "Arterias coronarias",
+    "Arterias intercostales",
+    "Tronco celiaco",
+    "Arterias pulmonares"
+   ],
+   "answer": 0,
+   "explanation": "El arco da el tronco braquiocefálico derecho y la subclavia y carótida izquierdas."
+  },
+  {
+   "id": "cardiovascular-939a0f55a9",
+   "page": 29,
+   "stem": "¿Qué vena se forma por la unión de las venas braquiocefálicas?",
+   "options": [
+    "Vena cava superior",
+    "Vena cava inferior",
+    "Vena ácigos",
+    "Vena yugular interna",
+    "Vena subclavia"
+   ],
+   "answer": 0,
+   "explanation": "En la lámina, las V. braquiocefálicas derecha e izquierda forman la V. cava superior."
+  },
+  {
+   "id": "cardiovascular-aa19725df5",
+   "page": 29,
+   "stem": "¿Qué venas forman la vena braquiocefálica derecha según la lámina?",
+   "options": [
+    "V. yugular interna derecha y V. subclavia derecha",
+    "V. cava superior y ácigos",
+    "Vv. pulmonares derechas",
+    "V. yugular externa y cefálica",
+    "V. cava inferior y subclavia"
+   ],
+   "answer": 0,
+   "explanation": "La V. braquiocefálica derecha recibe la yugular interna y la subclavia derechas."
+  },
+  {
+   "id": "cardiovascular-d4d68a4952",
+   "page": 31,
+   "stem": "¿Qué contiene el mediastino anterior?",
+   "options": [
+    "Porción inferior del timo (en niños) y nódulos linfáticos",
+    "Corazón y pericardio",
+    "Esófago y aorta torácica",
+    "Tráquea y bronquios",
+    "Conducto torácico"
+   ],
+   "answer": 0,
+   "explanation": "El mediastino anterior contiene la porción inferior del timo (en niños) y nódulos linfáticos."
+  },
+  {
+   "id": "cardiovascular-20270e44d7",
+   "page": 31,
+   "stem": "¿En qué parte del mediastino se encuentra el corazón?",
+   "options": [
+    "Mediastino medio",
+    "Mediastino anterior",
+    "Mediastino posterior",
+    "Mediastino superior",
+    "Ninguna, está en la cavidad pleural"
+   ],
+   "answer": 0,
+   "explanation": "El mediastino medio contiene pericardio, corazón, raíces de grandes vasos, ácigos y bronquios principales."
+  },
+  {
+   "id": "cardiovascular-ef356ebbde",
+   "page": 31,
+   "stem": "Los bronquios principales se sitúan en el mediastino:",
+   "options": [
+    "Medio",
+    "Anterior",
+    "Posterior",
+    "Superior exclusivamente",
+    "No están en el mediastino"
+   ],
+   "answer": 0,
+   "explanation": "El temario sitúa los bronquios principales en el mediastino medio."
+  },
+  {
+   "id": "cardiovascular-7dc79aae73",
+   "page": 32,
+   "stem": "¿Cuál de las siguientes estructuras está en el mediastino posterior?",
+   "options": [
+    "Aorta torácica",
+    "Corazón",
+    "Timo",
+    "Pericardio",
+    "Vena cava superior"
+   ],
+   "answer": 0,
+   "explanation": "El mediastino posterior contiene esófago, aorta torácica, ácigos y hemiácigos, conducto torácico, vagos y troncos simpáticos."
+  },
+  {
+   "id": "cardiovascular-780d7b911f",
+   "page": 32,
+   "stem": "Las venas ácigos y hemiácigos se sitúan en el mediastino:",
+   "options": [
+    "Posterior",
+    "Anterior",
+    "Superior exclusivamente",
+    "Medio exclusivamente",
+    "Fuera del mediastino"
+   ],
+   "answer": 0,
+   "explanation": "El temario sitúa las venas ácigos y hemiácigos en el mediastino posterior."
+  },
+  {
+   "id": "cardiovascular-0ce9967be6",
+   "page": 37,
+   "stem": "¿Cuál es la capa más externa que envuelve al corazón?",
+   "options": [
+    "Pericardio fibroso",
+    "Pericardio seroso",
+    "Epicardio",
+    "Endocardio",
+    "Miocardio"
+   ],
+   "answer": 0,
+   "explanation": "El pericardio fibroso es la capa más externa que envuelve al corazón."
+  },
+  {
+   "id": "cardiovascular-f9d5e9e1d1",
+   "page": 37,
+   "stem": "¿A qué estructura se une la base del pericardio fibroso?",
+   "options": [
+    "Al tendón central del diafragma",
+    "Al esternón directamente",
+    "Al cartílago tiroides",
+    "A la columna vertebral",
+    "Al timo"
+   ],
+   "answer": 0,
+   "explanation": "La base del pericardio fibroso se une al tendón central del diafragma."
+  },
+  {
+   "id": "cardiovascular-5936681a6a",
+   "page": 37,
+   "stem": "¿Qué une el pericardio fibroso a la cara posterior del esternón?",
+   "options": [
+    "Los ligamentos esternopericárdicos",
+    "El ligamento arterioso",
+    "El tendón central",
+    "Los ligamentos coronarios",
+    "El ligamento venoso"
+   ],
+   "answer": 0,
+   "explanation": "Los ligamentos esternopericárdicos unen el pericardio a la cara posterior del esternón."
+  },
+  {
+   "id": "cardiovascular-222ac26b79",
+   "page": 37,
+   "stem": "¿Qué nervio somático inerva el pericardio fibroso?",
+   "options": [
+    "Nervio frénico (C3-C5)",
+    "Nervio intercostal",
+    "Nervio laríngeo recurrente",
+    "Nervio hipogloso",
+    "Nervio pudendo"
+   ],
+   "answer": 0,
+   "explanation": "El pericardio fibroso está inervado por el frénico (C3-C5), el vago y los troncos simpáticos."
+  },
+  {
+   "id": "cardiovascular-f6b51f9c35",
+   "page": 37,
+   "stem": "¿De qué arteria son ramas las arterias pericardiofrénica y musculofrénica?",
+   "options": [
+    "A. torácica interna",
+    "Aorta torácica",
+    "A. subclavia directamente",
+    "A. coronaria",
+    "A. intercostal"
+   ],
+   "answer": 0,
+   "explanation": "Son ramas de la a. torácica interna."
+  },
+  {
+   "id": "cardiovascular-1c2af13c00",
+   "page": 37,
+   "stem": "El epicardio corresponde a:",
+   "options": [
+    "La lámina visceral del pericardio seroso",
+    "La lámina parietal del pericardio seroso",
+    "El pericardio fibroso",
+    "El endocardio",
+    "El miocardio"
+   ],
+   "answer": 0,
+   "explanation": "El pericardio seroso tiene lámina parietal y lámina visceral o epicardio."
+  },
+  {
+   "id": "cardiovascular-65da436e3e",
+   "page": 37,
+   "stem": "¿Dónde se encuentra la cavidad pericárdica?",
+   "options": [
+    "Entre las láminas del pericardio seroso",
+    "Entre el miocardio y el endocardio",
+    "Dentro de las aurículas",
+    "Entre el esternón y el pericardio fibroso",
+    "Entre la pleura y el pulmón"
+   ],
+   "answer": 0,
+   "explanation": "La cavidad pericárdica se sitúa entre ambas láminas del pericardio seroso."
+  },
+  {
+   "id": "cardiovascular-11b60502eb",
+   "page": 39,
+   "stem": "¿Qué capa del corazón es la más interna?",
+   "options": [
+    "Endocardio",
+    "Miocardio",
+    "Epicardio",
+    "Pericardio fibroso",
+    "Pericardio seroso parietal"
+   ],
+   "answer": 0,
+   "explanation": "El endocardio es la capa más interna."
+  },
+  {
+   "id": "cardiovascular-9f6bb43ed5",
+   "page": 39,
+   "stem": "El miocardio es:",
+   "options": [
+    "Tejido muscular estriado de contracción involuntaria",
+    "Tejido muscular liso",
+    "Tejido muscular estriado voluntario",
+    "Tejido fibroso",
+    "Tejido epitelial"
+   ],
+   "answer": 0,
+   "explanation": "El miocardio es tejido muscular estriado de contracción involuntaria."
+  },
+  {
+   "id": "cardiovascular-566e2d1369",
+   "page": 39,
+   "stem": "¿Qué constituye la base del corazón?",
+   "options": [
+    "La cara posterior",
+    "La cara anterior",
+    "El vértice",
+    "La cara diafragmática",
+    "La cara pulmonar izquierda"
+   ],
+   "answer": 0,
+   "explanation": "La base del corazón constituye la cara posterior."
+  },
+  {
+   "id": "cardiovascular-eccb680808",
+   "page": 39,
+   "stem": "¿Qué cavidad forma principalmente la cara anterior (esternocostal) del corazón?",
+   "options": [
+    "Ventrículo derecho",
+    "Ventrículo izquierdo",
+    "Aurícula izquierda",
+    "Aurícula derecha",
+    "Seno coronario"
+   ],
+   "answer": 0,
+   "explanation": "La cara anterior corresponde al ventrículo derecho."
+  },
+  {
+   "id": "cardiovascular-fd5e085235",
+   "page": 39,
+   "stem": "¿Qué cavidad forma la cara pulmonar derecha?",
+   "options": [
+    "Aurícula derecha",
+    "Ventrículo izquierdo",
+    "Ventrículo derecho",
+    "Aurícula izquierda",
+    "Tronco pulmonar"
+   ],
+   "answer": 0,
+   "explanation": "La cara pulmonar derecha corresponde a la aurícula derecha."
+  },
+  {
+   "id": "cardiovascular-3b9806eda4",
+   "page": 39,
+   "stem": "¿Qué cavidad forma la cara pulmonar izquierda?",
+   "options": [
+    "Ventrículo izquierdo",
+    "Aurícula derecha",
+    "Ventrículo derecho",
+    "Aurícula izquierda",
+    "Vena cava superior"
+   ],
+   "answer": 0,
+   "explanation": "La cara pulmonar izquierda corresponde al ventrículo izquierdo."
+  },
+  {
+   "id": "cardiovascular-6e7cc01ddf",
+   "page": 40,
+   "stem": "¿Qué estructura une el arco aórtico con la arteria pulmonar izquierda en la cara anterior del corazón?",
+   "options": [
+    "Ligamento arterioso",
+    "Ligamento venoso",
+    "Surco coronario",
+    "Tronco braquiocefálico",
+    "Seno transverso"
+   ],
+   "answer": 0,
+   "explanation": "En la lámina se señala el ligamento arterioso entre el arco aórtico y la pulmonar."
+  },
+  {
+   "id": "cardiovascular-b873755400",
+   "page": 40,
+   "stem": "¿Qué surco separa ambos ventrículos en la cara anterior del corazón?",
+   "options": [
+    "Surco interventricular anterior",
+    "Surco coronario",
+    "Surco terminal",
+    "Surco interauricular",
+    "Surco bulboventricular"
+   ],
+   "answer": 0,
+   "explanation": "El surco interventricular anterior separa ventrículo derecho e izquierdo en la cara anterior."
+  },
+  {
+   "id": "cardiovascular-1ecbd45c17",
+   "page": 40,
+   "stem": "¿Cuál es la primera rama del arco aórtico en la lámina de la cara anterior?",
+   "options": [
+    "Tronco braquiocefálico",
+    "A. carótida común izquierda",
+    "A. subclavia izquierda",
+    "A. pulmonar derecha",
+    "A. coronaria derecha"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra tronco braquiocefálico, carótida común izquierda y subclavia izquierda."
+  },
+  {
+   "id": "cardiovascular-ba0d8d460f",
+   "page": 42,
+   "stem": "¿Qué estructura de la aurícula derecha se destaca en la diapositiva?",
+   "options": [
+    "Orejuela derecha",
+    "Válvula mitral",
+    "Trabéculas del VI",
+    "Orejuela izquierda",
+    "Válvula aórtica"
+   ],
+   "answer": 0,
+   "explanation": "La diapositiva de la aurícula derecha destaca la orejuela derecha."
+  },
+  {
+   "id": "cardiovascular-64e2983ee4",
+   "page": 43,
+   "stem": "¿Qué válvula separa la aurícula derecha del ventrículo derecho?",
+   "options": [
+    "Válvula tricúspide",
+    "Válvula mitral",
+    "Válvula aórtica",
+    "Válvula pulmonar",
+    "Válvula del foramen oval"
+   ],
+   "answer": 0,
+   "explanation": "La diapositiva del ventrículo derecho señala la válvula tricúspide."
+  },
+  {
+   "id": "cardiovascular-0f230b92f5",
+   "page": 45,
+   "stem": "Respecto al ventrículo izquierdo comparado con el derecho, es correcto que:",
+   "options": [
+    "Su miocardio es más grueso",
+    "Su miocardio es más fino",
+    "Sus trabéculas carnosas son más gruesas",
+    "Tiene válvula tricúspide",
+    "Forma la cara esternocostal"
+   ],
+   "answer": 0,
+   "explanation": "El VI tiene miocardio más grueso que el VD y trabéculas carnosas más finas."
+  },
+  {
+   "id": "cardiovascular-44044de8fa",
+   "page": 45,
+   "stem": "¿Qué válvula se encuentra en el ventrículo izquierdo?",
+   "options": [
+    "Válvula mitral",
+    "Válvula tricúspide",
+    "Válvula pulmonar",
+    "Válvula de Eustaquio",
+    "Válvula del seno coronario"
+   ],
+   "answer": 0,
+   "explanation": "La diapositiva del ventrículo izquierdo señala la válvula mitral."
+  },
+  {
+   "id": "cardiovascular-a58bd5cfde",
+   "page": 45,
+   "stem": "Las trabéculas carnosas del ventrículo izquierdo son:",
+   "options": [
+    "Más finas que las del VD",
+    "Más gruesas que las del VD",
+    "Iguales que las del VD",
+    "Inexistentes",
+    "Solo de la aurícula"
+   ],
+   "answer": 0,
+   "explanation": "El VI tiene trabéculas carnosas más finas que el VD."
+  },
+  {
+   "id": "cardiovascular-a3e2e4edb3",
+   "page": 46,
+   "stem": "¿Cuáles son las válvulas semilunares?",
+   "options": [
+    "Pulmonar y aórtica",
+    "Mitral y tricúspide",
+    "Mitral y aórtica",
+    "Tricúspide y pulmonar",
+    "Del foramen oval y del seno coronario"
+   ],
+   "answer": 0,
+   "explanation": "Las válvulas semilunares son la pulmonar y la aórtica."
+  },
+  {
+   "id": "cardiovascular-9451dc9079",
+   "page": 47,
+   "stem": "¿Cuál de los siguientes forma parte del esqueleto fibroso del corazón?",
+   "options": [
+    "Anillo fibroso de la válvula aórtica",
+    "Ligamento arterioso",
+    "Seno coronario",
+    "Surco coronario",
+    "Tendón central del diafragma"
+   ],
+   "answer": 0,
+   "explanation": "El esqueleto fibroso tiene los anillos de las válvulas pulmonar y aórtica y los anillos auriculoventriculares."
+  },
+  {
+   "id": "cardiovascular-4174cb7c9a",
+   "page": 48,
+   "stem": "¿Dónde se originan las arterias coronarias?",
+   "options": [
+    "En el correspondiente seno aórtico",
+    "En el tronco pulmonar",
+    "En el arco aórtico",
+    "En la aorta descendente",
+    "En el seno coronario"
+   ],
+   "answer": 0,
+   "explanation": "Las arterias coronarias se originan en el correspondiente seno aórtico."
+  },
+  {
+   "id": "cardiovascular-351fe6d731",
+   "page": 48,
+   "stem": "¿Qué arteria da habitualmente las ramas del nodo sinoauricular y auriculoventricular?",
+   "options": [
+    "Arteria coronaria derecha",
+    "Arteria coronaria izquierda",
+    "Rama circunfleja",
+    "Rama interventricular anterior",
+    "Arteria torácica interna"
+   ],
+   "answer": 0,
+   "explanation": "La coronaria derecha da las ramas del nodo SA y AV, la marginal y la interventricular posterior."
+  },
+  {
+   "id": "cardiovascular-467e564e9d",
+   "page": 48,
+   "stem": "¿Qué ramas da la arteria coronaria izquierda?",
+   "options": [
+    "Circunfleja e interventricular anterior",
+    "Marginal e interventricular posterior",
+    "Del nodo SA y AV",
+    "Pericardiofrénica",
+    "Tronco braquiocefálico y subclavia izquierda"
+   ],
+   "answer": 0,
+   "explanation": "La coronaria izquierda da la circunfleja y la interventricular anterior."
+  },
+  {
+   "id": "cardiovascular-7ccc6c209f",
+   "page": 48,
+   "stem": "Según el temario, ¿de qué arteria procede habitualmente la rama interventricular posterior?",
+   "options": [
+    "Arteria coronaria derecha",
+    "Arteria coronaria izquierda",
+    "Rama circunfleja",
+    "Arteria pulmonar",
+    "Arteria torácica interna"
+   ],
+   "answer": 0,
+   "explanation": "La rama interventricular posterior procede de la coronaria derecha."
+  },
+  {
+   "id": "cardiovascular-7a272a8e7f",
+   "page": 48,
+   "stem": "A veces, el nodo SA está irrigado por:",
+   "options": [
+    "La arteria coronaria izquierda",
+    "La arteria pulmonar",
+    "La arteria torácica interna",
+    "La aorta torácica",
+    "La vena cava superior"
+   ],
+   "answer": 0,
+   "explanation": "A veces el nodo SA está irrigado por la ACI (coronaria izquierda)."
+  },
+  {
+   "id": "cardiovascular-c2bbc46629",
+   "page": 49,
+   "stem": "¿Dónde drena la sangre venosa del corazón?",
+   "options": [
+    "En el seno coronario",
+    "En la vena cava inferior directamente",
+    "En la vena ácigos",
+    "En las venas pulmonares",
+    "En el seno transverso"
+   ],
+   "answer": 0,
+   "explanation": "Drena en el seno coronario, situado en la cara posterior del surco coronario."
+  },
+  {
+   "id": "cardiovascular-f1b3db4c44",
+   "page": 49,
+   "stem": "¿Dónde se sitúa el seno coronario?",
+   "options": [
+    "En la cara posterior del surco coronario",
+    "En el surco interventricular anterior",
+    "En la cara anterior del ventrículo derecho",
+    "En el vértice",
+    "En el arco aórtico"
+   ],
+   "answer": 0,
+   "explanation": "El seno coronario está en la cara posterior del surco coronario."
+  },
+  {
+   "id": "cardiovascular-f636683265",
+   "page": 50,
+   "stem": "¿Con qué comienza el ciclo cardíaco según el temario?",
+   "options": [
+    "Con el cierre de las válvulas aórtica y pulmonar y el llenado ventricular",
+    "Con el cierre de la mitral y la tricúspide",
+    "Con la contracción ventricular",
+    "Con la apertura de la válvula aórtica",
+    "Con la contracción auricular aislada"
+   ],
+   "answer": 0,
+   "explanation": "Comienza con el cierre de las válvulas aórtica y pulmonar y el llenado ventricular (diástole)."
+  },
+  {
+   "id": "cardiovascular-a2244e5742",
+   "page": 50,
+   "stem": "Durante la sístole ventricular:",
+   "options": [
+    "Se cierran las válvulas tricúspide y mitral",
+    "Se cierran las válvulas aórtica y pulmonar",
+    "Se llenan los ventrículos",
+    "Se abre la válvula mitral",
+    "Se relajan los ventrículos"
+   ],
+   "answer": 0,
+   "explanation": "En la sístole se cierran tricúspide y mitral y los ventrículos se contraen y vacían."
+  },
+  {
+   "id": "cardiovascular-1cfa6eb434",
+   "page": 50,
+   "stem": "La fase de llenado ventricular se denomina:",
+   "options": [
+    "Diástole",
+    "Sístole",
+    "Fibrilación",
+    "Taquicardia",
+    "Despolarización auricular"
+   ],
+   "answer": 0,
+   "explanation": "El llenado ventricular corresponde a la diástole."
+  },
+  {
+   "id": "cardiovascular-7858be2190",
+   "page": 51,
+   "stem": "¿Cuál es el marcapasos del corazón?",
+   "options": [
+    "El nodo SA",
+    "El nodo AV",
+    "El fascículo AV",
+    "Las fibras de Purkinje",
+    "El seno coronario"
+   ],
+   "answer": 0,
+   "explanation": "El nodo SA es el marcapasos del corazón."
+  },
+  {
+   "id": "cardiovascular-b284961571",
+   "page": 51,
+   "stem": "¿Cuál es el recorrido correcto del impulso cardiaco?",
+   "options": [
+    "Nodo SA → nodo AV → fascículo AV → ramas → fibras de Purkinje",
+    "Nodo AV → nodo SA → Purkinje → fascículo AV",
+    "Fascículo AV → nodo SA → nodo AV → Purkinje",
+    "Purkinje → nodo AV → nodo SA → fascículo",
+    "Nodo SA → Purkinje → nodo AV → fascículo AV"
+   ],
+   "answer": 0,
+   "explanation": "El impulso va del nodo SA al nodo AV, el fascículo AV y sus ramas, que dan las fibras de Purkinje."
+  },
+  {
+   "id": "cardiovascular-09fd3ed2e0",
+   "page": 51,
+   "stem": "¿Cómo se llaman las ramas subendocárdicas del sistema de conducción?",
+   "options": [
+    "Fibras de Purkinje",
+    "Fascículo AV",
+    "Nodo AV",
+    "Músculos papilares",
+    "Trabéculas carnosas"
+   ],
+   "answer": 0,
+   "explanation": "Las ramas subendocárdicas son las fibras de Purkinje."
+  },
+  {
+   "id": "cardiovascular-afddbcac65",
+   "page": 51,
+   "stem": "¿Por dónde pasan las ramas derecha e izquierda del fascículo AV?",
+   "options": [
+    "A cada lado del tabique interventricular",
+    "Por el surco coronario",
+    "Por la aurícula izquierda",
+    "Por el seno coronario",
+    "Por la cara posterior del VI"
+   ],
+   "answer": 0,
+   "explanation": "Las ramas pasan por cada lado del TIV (tabique interventricular)."
+  },
+  {
+   "id": "cardiovascular-f16189272b",
+   "page": 53,
+   "stem": "¿Qué efecto tiene la inervación simpática sobre la frecuencia cardiaca?",
+   "options": [
+    "La aumenta",
+    "La disminuye",
+    "No la modifica",
+    "La detiene",
+    "Solo afecta a la noche"
+   ],
+   "answer": 0,
+   "explanation": "El simpático aumenta la frecuencia cardiaca, la fuerza de contracción y la conducción."
+  },
+  {
+   "id": "cardiovascular-2103312433",
+   "page": 53,
+   "stem": "¿Qué efecto tiene la inervación parasimpática sobre los vasos coronarios?",
+   "options": [
+    "Vasoconstricción",
+    "Vasodilatación",
+    "Ninguno",
+    "Trombosis",
+    "Aumento del flujo"
+   ],
+   "answer": 0,
+   "explanation": "El parasimpático produce VC de las arterias coronarias; el simpático aumenta el flujo coronario."
+  },
+  {
+   "id": "cardiovascular-3424965108",
+   "page": 53,
+   "stem": "La inervación simpática sobre los vasos sanguíneos (excepto coronarias) produce:",
+   "options": [
+    "Vasoconstricción",
+    "Vasodilatación",
+    "Ningún efecto",
+    "Trombosis",
+    "Hemorragia"
+   ],
+   "answer": 0,
+   "explanation": "El simpático produce VC sobre los vasos sanguíneos, excepto las coronarias, donde aumenta el flujo."
+  },
+  {
+   "id": "cardiovascular-59f8376d03",
+   "page": 54,
+   "stem": "¿Qué receptores adrenérgicos predominan en los vasos coronarios?",
+   "options": [
+    "Receptores β2",
+    "Receptores α1",
+    "Receptores muscarínicos",
+    "Receptores β1",
+    "Receptores nicotínicos"
+   ],
+   "answer": 0,
+   "explanation": "La mayor parte de los receptores adrenérgicos coronarios son β2."
+  },
+  {
+   "id": "cardiovascular-3dc39e30f3",
+   "page": 54,
+   "stem": "¿Qué efecto produce la activación de los receptores β2 de los vasos coronarios?",
+   "options": [
+    "Dilatación de las arterias coronarias",
+    "Vasoconstricción coronaria",
+    "Bradicardia",
+    "Disminución de la contractilidad",
+    "Cierre de la válvula aórtica"
+   ],
+   "answer": 0,
+   "explanation": "Producen relajación del músculo liso vascular y dilatación de las arterias, aportando más oxígeno al miocardio."
+  },
+  {
+   "id": "cardiovascular-51f1b972ee",
+   "page": 54,
+   "stem": "La estimulación adrenérgica del nodo SA:",
+   "options": [
+    "Aumenta la frecuencia y la conducción AV",
+    "Disminuye la frecuencia",
+    "Bloquea la conducción AV",
+    "No tiene efecto",
+    "Produce vasoconstricción coronaria"
+   ],
+   "answer": 0,
+   "explanation": "La estimulación adrenérgica del nodo SA aumenta la frecuencia y la conducción AV."
+  },
+  {
+   "id": "cardiovascular-2bce64fe1b",
+   "page": 55,
+   "stem": "¿Qué neurotransmisor liberan las fibras parasimpáticas postsinápticas del corazón?",
+   "options": [
+    "Acetilcolina",
+    "Noradrenalina",
+    "Adrenalina",
+    "Dopamina",
+    "Serotonina"
+   ],
+   "answer": 0,
+   "explanation": "Liberan acetilcolina, que actúa sobre receptores muscarínicos."
+  },
+  {
+   "id": "cardiovascular-dce58e82d6",
+   "page": 55,
+   "stem": "¿Qué efecto tiene la acetilcolina sobre los receptores muscarínicos cardiacos?",
+   "options": [
+    "Enlentece la despolarización del marcapasos y la conducción AV",
+    "Aumenta la frecuencia cardiaca",
+    "Aumenta la contractilidad auricular",
+    "Dilata las coronarias por β2",
+    "Acelera la conducción AV"
+   ],
+   "answer": 0,
+   "explanation": "La ACh enlentece la despolarización de las células marcapasos y la conducción AV y disminuye la contractilidad auricular."
+  },
+  {
+   "id": "cardiovascular-ccf4c539f0",
+   "page": 58,
+   "stem": "¿Cuántas zonas de auscultación valvular se muestran en la diapositiva?",
+   "options": [
+    "Cuatro",
+    "Dos",
+    "Tres",
+    "Cinco",
+    "Seis"
+   ],
+   "answer": 0,
+   "explanation": "Se muestran las zonas de auscultación de las válvulas aórtica, pulmonar, tricúspide y mitral."
+  },
+  {
+   "id": "cardiovascular-722ee8174d",
+   "page": 58,
+   "stem": "¿Qué zona de auscultación se sitúa más abajo y a la izquierda del paciente, hacia el vértice del corazón?",
+   "options": [
+    "Zona de la válvula mitral",
+    "Zona de la válvula aórtica",
+    "Zona de la válvula pulmonar",
+    "Zona de la válvula tricúspide",
+    "Zona del seno coronario"
+   ],
+   "answer": 0,
+   "explanation": "En la lámina, la zona mitral está abajo a la izquierda del paciente, hacia el vértice."
+  }
+ ]
+}
