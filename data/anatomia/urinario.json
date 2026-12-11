@@ -1,0 +1,2315 @@
+{
+ "topicId": "urinario",
+ "questions": [
+  {
+   "id": "urinario-93d60e4612",
+   "page": 3,
+   "stem": "¿De qué estructura embrionaria se desarrollan tanto el sistema urinario como el sistema genital?",
+   "options": [
+    "Mesodermo intermedio",
+    "Mesodermo paraxial",
+    "Endodermo",
+    "Ectodermo superficial",
+    "Mesodermo de la placa lateral"
+   ],
+   "answer": 0,
+   "explanation": "Ambos sistemas del aparato urogenital se desarrollan a partir del mesodermo intermedio."
+  },
+  {
+   "id": "urinario-99e788439c",
+   "page": 3,
+   "stem": "¿Qué parte de la cresta urogenital da lugar al sistema urinario?",
+   "options": [
+    "El cordón nefrogénico",
+    "La cresta gonadal",
+    "El seno urogenital",
+    "La yema ureteral",
+    "La alantoides"
+   ],
+   "answer": 0,
+   "explanation": "La cresta urogenital tiene dos partes: el cordón nefrogénico (sistema urinario) y la cresta gonadal (sistema genital)."
+  },
+  {
+   "id": "urinario-e649b68110",
+   "page": 3,
+   "stem": "¿Qué parte de la cresta urogenital da lugar al sistema genital?",
+   "options": [
+    "La cresta gonadal",
+    "El cordón nefrogénico",
+    "El mesonefros",
+    "El tabique urorrectal",
+    "El metanefros"
+   ],
+   "answer": 0,
+   "explanation": "La cresta gonadal origina el sistema genital; el cordón nefrogénico, el urinario."
+  },
+  {
+   "id": "urinario-4fde2a5eda",
+   "page": 3,
+   "stem": "Funcionalmente, el aparato urogenital se divide en:",
+   "options": [
+    "Sistema urinario y sistema genital",
+    "Sistema colector y sistema excretor",
+    "Pronefros y metanefros",
+    "Seno urogenital y recto",
+    "Vejiga y uretra"
+   ],
+   "answer": 0,
+   "explanation": "El aparato urogenital se divide funcionalmente en sistema urinario y sistema genital."
+  },
+  {
+   "id": "urinario-f8721e2a00",
+   "page": 4,
+   "stem": "¿Cuál de las siguientes estructuras corresponde al riñón definitivo?",
+   "options": [
+    "Metanefros",
+    "Pronefros",
+    "Mesonefros",
+    "Cordón nefrogénico",
+    "Cresta gonadal"
+   ],
+   "answer": 0,
+   "explanation": "El metanefros (desde la 5ª semana) es el riñón definitivo, con sistema colector y excretor."
+  },
+  {
+   "id": "urinario-0745c6c561",
+   "page": 4,
+   "stem": "¿En qué semana aparece el metanefros?",
+   "options": [
+    "5ª semana",
+    "3ª semana",
+    "2º mes",
+    "12ª semana",
+    "8ª semana"
+   ],
+   "answer": 0,
+   "explanation": "El metanefros, riñón definitivo, aparece en la 5ª semana."
+  },
+  {
+   "id": "urinario-2102e248a3",
+   "page": 4,
+   "stem": "¿Cuál es el orden de aparición de los sistemas renales embrionarios?",
+   "options": [
+    "Pronefros, mesonefros, metanefros",
+    "Mesonefros, pronefros, metanefros",
+    "Metanefros, mesonefros, pronefros",
+    "Pronefros, metanefros, mesonefros",
+    "Mesonefros, metanefros, pronefros"
+   ],
+   "answer": 0,
+   "explanation": "Pronefros (4ª sem), mesonefros (4ª sem - 2º mes) y metanefros (5ª sem)."
+  },
+  {
+   "id": "urinario-c789c91d06",
+   "page": 4,
+   "stem": "¿Qué conducto persiste en el varón?",
+   "options": [
+    "El conducto mesonéfrico",
+    "El conducto pronéfrico",
+    "El uraco",
+    "La alantoides",
+    "El conducto paramesonéfrico del pronefros"
+   ],
+   "answer": 0,
+   "explanation": "En el varón persiste el conducto mesonéfrico; en la mujer no."
+  },
+  {
+   "id": "urinario-3933b2be9a",
+   "page": 5,
+   "stem": "¿En qué estructura embrionaria se forman la cápsula de Bowman y el corpúsculo renal?",
+   "options": [
+    "Mesonefros",
+    "Pronefros",
+    "Yema ureteral",
+    "Seno urogenital",
+    "Alantoides"
+   ],
+   "answer": 0,
+   "explanation": "El mesonefros (5ª-11ª semana) forma la cápsula de Bowman y el corpúsculo renal."
+  },
+  {
+   "id": "urinario-091c7bd016",
+   "page": 5,
+   "stem": "Respecto al conducto mesonéfrico, es correcto que:",
+   "options": [
+    "Persiste en el hombre pero no en la mujer",
+    "Persiste en la mujer pero no en el hombre",
+    "Desaparece en ambos sexos",
+    "Persiste en ambos sexos",
+    "Forma el uréter en ambos sexos"
+   ],
+   "answer": 0,
+   "explanation": "El conducto mesonéfrico persiste en el hombre pero no en la mujer."
+  },
+  {
+   "id": "urinario-256d40e2cc",
+   "page": 6,
+   "stem": "¿Qué origina la yema ureteral?",
+   "options": [
+    "Uréter, pelvis renal, cálices y túbulos colectores",
+    "Las nefronas",
+    "La vejiga urinaria",
+    "La cápsula de Bowman",
+    "La glándula suprarrenal"
+   ],
+   "answer": 0,
+   "explanation": "La yema ureteral forma el sistema colector: uréter, pelvis renal, cálices mayores y menores y los túbulos colectores."
+  },
+  {
+   "id": "urinario-b8c643b98c",
+   "page": 6,
+   "stem": "¿Cuántos túbulos colectores se originan aproximadamente a partir de la yema ureteral?",
+   "options": [
+    "Entre 1 y 3 millones",
+    "Entre 10.000 y 30.000",
+    "Unos 100.000",
+    "Entre 10 y 30 millones",
+    "Unos 500"
+   ],
+   "answer": 0,
+   "explanation": "La yema ureteral origina entre 1 y 3 millones de túbulos colectores."
+  },
+  {
+   "id": "urinario-decc04931b",
+   "page": 6,
+   "stem": "Los cálices mayores y menores derivan de:",
+   "options": [
+    "La yema ureteral",
+    "El mesodermo metanéfrico",
+    "El mesonefros",
+    "El seno urogenital",
+    "La alantoides"
+   ],
+   "answer": 0,
+   "explanation": "Los cálices forman parte del sistema colector, que procede de la yema ureteral."
+  },
+  {
+   "id": "urinario-352e2d87a4",
+   "page": 7,
+   "stem": "Las unidades excretoras (nefronas) del riñón derivan de:",
+   "options": [
+    "Mesodermo metanéfrico",
+    "Yema ureteral",
+    "Endodermo del seno urogenital",
+    "Conducto mesonéfrico",
+    "Cresta gonadal"
+   ],
+   "answer": 0,
+   "explanation": "El mesodermo metanéfrico forma las unidades excretoras; la yema ureteral, el sistema colector."
+  },
+  {
+   "id": "urinario-ea3ecc03a3",
+   "page": 7,
+   "stem": "¿En qué semana se inicia la producción de orina?",
+   "options": [
+    "Semana 12",
+    "Semana 5",
+    "Semana 8",
+    "Semana 20",
+    "Semana 30"
+   ],
+   "answer": 0,
+   "explanation": "La producción de orina se inicia en la semana 12."
+  },
+  {
+   "id": "urinario-4cf42c5abd",
+   "page": 7,
+   "stem": "¿Hasta cuándo se siguen formando nefronas?",
+   "options": [
+    "Hasta el nacimiento",
+    "Hasta la semana 12",
+    "Hasta la semana 20",
+    "Hasta los 2 años",
+    "Hasta la pubertad"
+   ],
+   "answer": 0,
+   "explanation": "Las nefronas se siguen formando hasta el nacimiento."
+  },
+  {
+   "id": "urinario-e50f1fe932",
+   "page": 7,
+   "stem": "¿Cuáles son las dos fuentes de las que se desarrolla el riñón?",
+   "options": [
+    "Mesodermo metanéfrico y yema ureteral",
+    "Pronefros y mesonefros",
+    "Endodermo y ectodermo",
+    "Cresta gonadal y alantoides",
+    "Seno urogenital y cloaca"
+   ],
+   "answer": 0,
+   "explanation": "El riñón procede del mesodermo metanéfrico (excretor) y de la yema ureteral (colector)."
+  },
+  {
+   "id": "urinario-2587331215",
+   "page": 8,
+   "stem": "Durante su desarrollo, el riñón:",
+   "options": [
+    "Asciende y rota",
+    "Desciende a la pelvis",
+    "Permanece a nivel sacro",
+    "Desciende y se fusiona con el contralateral",
+    "No cambia de posición"
+   ],
+   "answer": 0,
+   "explanation": "El riñón sufre un ascenso y una rotación durante el desarrollo."
+  },
+  {
+   "id": "urinario-c1844048b8",
+   "page": 8,
+   "stem": "Durante el ascenso renal, la irrigación del riñón pasa de las arterias ilíacas comunes a:",
+   "options": [
+    "La aorta",
+    "Las arterias ilíacas internas",
+    "Las arterias umbilicales",
+    "Las arterias mesentéricas",
+    "Las arterias suprarrenales"
+   ],
+   "answer": 0,
+   "explanation": "En el ascenso, la irrigación pasa de las A. ilíacas comunes a la aorta."
+  },
+  {
+   "id": "urinario-4b6e48950e",
+   "page": 8,
+   "stem": "¿Qué ocurre con la orina fetal?",
+   "options": [
+    "Se expulsa a la cavidad amniótica y se mezcla con el líquido amniótico",
+    "Se acumula en la vejiga hasta el nacimiento",
+    "Se elimina por la placenta directamente",
+    "Se elimina por el cordón umbilical",
+    "Se reabsorbe totalmente en el riñón"
+   ],
+   "answer": 0,
+   "explanation": "La orina fetal se expulsa a la cavidad amniótica; el feto deglute el líquido y se recicla por los riñones."
+  },
+  {
+   "id": "urinario-73e99e925e",
+   "page": 8,
+   "stem": "¿Desde qué semana es funcional el riñón?",
+   "options": [
+    "Semana 12",
+    "Semana 5",
+    "Semana 8",
+    "Semana 24",
+    "Semana 36"
+   ],
+   "answer": 0,
+   "explanation": "El riñón es funcional a partir de la semana 12."
+  },
+  {
+   "id": "urinario-9903a69d6b",
+   "page": 9,
+   "stem": "¿Qué estructura divide la cloaca en dos cavidades?",
+   "options": [
+    "El tabique urorrectal",
+    "El uraco",
+    "El tubérculo genital",
+    "La membrana cloacal",
+    "El cordón nefrogénico"
+   ],
+   "answer": 0,
+   "explanation": "El mesodermo divide la cloaca mediante el tabique urorrectal: seno urogenital anterior y recto posterior."
+  },
+  {
+   "id": "urinario-d57f660375",
+   "page": 9,
+   "stem": "La punta del tabique urorrectal formará:",
+   "options": [
+    "El cuerpo perineal",
+    "La vejiga",
+    "El uraco",
+    "El tubérculo genital",
+    "La uretra prostática"
+   ],
+   "answer": 0,
+   "explanation": "La punta del tabique urorrectal forma el cuerpo perineal."
+  },
+  {
+   "id": "urinario-9c7cecf812",
+   "page": 9,
+   "stem": "Tras la división de la cloaca, la cavidad anterior es:",
+   "options": [
+    "El seno urogenital",
+    "El recto",
+    "La alantoides",
+    "El uraco",
+    "El conducto mesonéfrico"
+   ],
+   "answer": 0,
+   "explanation": "La cavidad anterior es el seno urogenital y la posterior, el recto."
+  },
+  {
+   "id": "urinario-0b8a18a70b",
+   "page": 9,
+   "stem": "¿Qué parte del seno urogenital forma la vejiga?",
+   "options": [
+    "Parte vesical",
+    "Parte pélvica",
+    "Parte fálica",
+    "Parte perineal",
+    "Parte uretral"
+   ],
+   "answer": 0,
+   "explanation": "La parte vesical forma la vejiga y se continúa con la alantoides."
+  },
+  {
+   "id": "urinario-615529c9ea",
+   "page": 9,
+   "stem": "La parte pélvica del seno urogenital forma en la mujer:",
+   "options": [
+    "La uretra completa",
+    "La vejiga",
+    "El clítoris",
+    "El uraco",
+    "El uréter"
+   ],
+   "answer": 0,
+   "explanation": "La parte pélvica forma la uretra prostática y membranosa en el hombre y la uretra completa en la mujer."
+  },
+  {
+   "id": "urinario-4f3ace90aa",
+   "page": 9,
+   "stem": "La parte fálica del seno urogenital crece hacia:",
+   "options": [
+    "El tubérculo genital",
+    "La alantoides",
+    "El cuerpo perineal",
+    "El recto",
+    "El ombligo"
+   ],
+   "answer": 0,
+   "explanation": "La parte fálica crece hacia el tubérculo genital, primordio del pene o el clítoris."
+  },
+  {
+   "id": "urinario-de35e111c2",
+   "page": 10,
+   "stem": "¿En qué se convierte el uraco en el adulto?",
+   "options": [
+    "Ligamento umbilical medio",
+    "Ligamento umbilical medial",
+    "Ligamento redondo",
+    "Ligamento pubovesical",
+    "Cuerpo perineal"
+   ],
+   "answer": 0,
+   "explanation": "La alantoides se constriñe formando el uraco, que en el adulto es el ligamento umbilical medio."
+  },
+  {
+   "id": "urinario-569d840ab3",
+   "page": 10,
+   "stem": "En los niños, los conductos mesonéfricos que se introducen en la uretra prostática forman:",
+   "options": [
+    "Los conductos eyaculadores",
+    "Los uréteres",
+    "El uraco",
+    "Las glándulas bulbouretrales",
+    "El utrículo prostático"
+   ],
+   "answer": 0,
+   "explanation": "En los niños, los conductos mesonéfricos entran en la uretra prostática y forman los conductos eyaculadores."
+  },
+  {
+   "id": "urinario-0651ebd530",
+   "page": 10,
+   "stem": "En las niñas, los extremos distales de los conductos mesonéfricos:",
+   "options": [
+    "Degeneran",
+    "Forman la uretra",
+    "Forman los uréteres",
+    "Forman el uraco",
+    "Forman el clítoris"
+   ],
+   "answer": 0,
+   "explanation": "En las niñas, los extremos distales de los conductos mesonéfricos degeneran."
+  },
+  {
+   "id": "urinario-8d25900a7c",
+   "page": 10,
+   "stem": "El uraco procede de:",
+   "options": [
+    "La alantoides",
+    "La yema ureteral",
+    "El conducto mesonéfrico",
+    "El tabique urorrectal",
+    "El tubérculo genital"
+   ],
+   "answer": 0,
+   "explanation": "La alantoides se constriñe y forma el uraco."
+  },
+  {
+   "id": "urinario-fffd6ff279",
+   "page": 11,
+   "stem": "El epitelio de la vejiga deriva del:",
+   "options": [
+    "Endodermo",
+    "Mesodermo",
+    "Ectodermo",
+    "Mesodermo intermedio",
+    "Mesodermo metanéfrico"
+   ],
+   "answer": 0,
+   "explanation": "El epitelio vesical procede del endodermo; el resto de capas de la pared, del mesodermo."
+  },
+  {
+   "id": "urinario-e9cb71e934",
+   "page": 11,
+   "stem": "Las capas de la pared vesical distintas del epitelio derivan del:",
+   "options": [
+    "Mesodermo",
+    "Endodermo",
+    "Ectodermo",
+    "Neuroectodermo",
+    "Mesodermo metanéfrico exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "El resto de capas de la pared vesical procede del mesodermo."
+  },
+  {
+   "id": "urinario-1ca38f68ba",
+   "page": 11,
+   "stem": "El epitelio de la uretra en ambos sexos se origina a partir del:",
+   "options": [
+    "Endodermo",
+    "Mesodermo",
+    "Ectodermo",
+    "Mesodermo intermedio",
+    "Conducto mesonéfrico"
+   ],
+   "answer": 0,
+   "explanation": "El epitelio uretral se origina del endodermo en ambos sexos."
+  },
+  {
+   "id": "urinario-7070ca5be1",
+   "page": 12,
+   "stem": "¿Cuál de las siguientes es una duplicación del tracto urinario?",
+   "options": [
+    "Uréter bífido",
+    "Riñón en herradura",
+    "Riñón pélvico",
+    "Ectopia renal cruzada",
+    "Agenesia renal unilateral"
+   ],
+   "answer": 0,
+   "explanation": "Las duplicaciones del tracto urinario incluyen el uréter bífido y el riñón supernumerario."
+  },
+  {
+   "id": "urinario-c101021e45",
+   "page": 12,
+   "stem": "Los riñones pélvicos y la ectopia renal cruzada son ejemplos de:",
+   "options": [
+    "Riñones ectópicos",
+    "Duplicaciones del tracto urinario",
+    "Rotación renal anómala",
+    "Uréteres ectópicos",
+    "Arterias renales accesorias"
+   ],
+   "answer": 0,
+   "explanation": "Ambos son tipos de riñones ectópicos, con o sin fusión."
+  },
+  {
+   "id": "urinario-ac626b09ef",
+   "page": 12,
+   "stem": "El riñón supernumerario se clasifica como:",
+   "options": [
+    "Duplicación del tracto urinario",
+    "Riñón ectópico",
+    "Rotación anómala",
+    "Uréter ectópico",
+    "Agenesia renal"
+   ],
+   "answer": 0,
+   "explanation": "El uréter bífido y el riñón supernumerario son duplicaciones del tracto urinario."
+  },
+  {
+   "id": "urinario-6db99008ca",
+   "page": 13,
+   "stem": "Respecto al riñón «en herradura», es correcto que:",
+   "options": [
+    "No suele causar sintomatología",
+    "Siempre obstruye el uréter",
+    "Es una agenesia renal",
+    "Es una duplicación del uréter",
+    "Siempre se asocia a uréter ectópico"
+   ],
+   "answer": 0,
+   "explanation": "El riñón en herradura no suele causar sintomatología."
+  },
+  {
+   "id": "urinario-e6425796a2",
+   "page": 13,
+   "stem": "¿Qué es un uréter ectópico?",
+   "options": [
+    "Un uréter que no se introduce en la vejiga",
+    "Un uréter duplicado",
+    "Un uréter que pasa por delante de la arteria renal",
+    "Un uréter sin pelvis renal",
+    "Un uréter que se abre en el riñón contralateral"
+   ],
+   "answer": 0,
+   "explanation": "En el uréter ectópico, el uréter no se introduce en la vejiga."
+  },
+  {
+   "id": "urinario-fc3dcc7d4d",
+   "page": 13,
+   "stem": "En el varón, un uréter ectópico se puede abrir en:",
+   "options": [
+    "La parte prostática de la uretra",
+    "La vagina",
+    "El vestíbulo vaginal",
+    "El recto",
+    "El ombligo"
+   ],
+   "answer": 0,
+   "explanation": "En el varón puede abrirse en el cuello vesical, la uretra prostática, el conducto deferente, el utrículo prostático o la glándula seminal."
+  },
+  {
+   "id": "urinario-be1d3a62d1",
+   "page": 13,
+   "stem": "En la mujer, un uréter ectópico se puede abrir en:",
+   "options": [
+    "La vagina",
+    "El conducto deferente",
+    "La glándula seminal",
+    "El utrículo prostático",
+    "La uretra prostática"
+   ],
+   "answer": 0,
+   "explanation": "En la mujer puede abrirse en el cuello vesical, la uretra, la vagina o el vestíbulo vaginal."
+  },
+  {
+   "id": "urinario-00a26b5be3",
+   "page": 14,
+   "stem": "Una arteria renal accesoria que entra en el polo inferior (arteria renal polar) puede:",
+   "options": [
+    "Pasar por delante del uréter y obstruirlo",
+    "Causar un riñón en herradura",
+    "Originar un uréter bífido",
+    "Producir agenesia renal",
+    "Drenar en la vena cava"
+   ],
+   "answer": 0,
+   "explanation": "La arteria renal polar inferior puede pasar por delante del uréter y obstruirlo."
+  },
+  {
+   "id": "urinario-c633dafef7",
+   "page": 14,
+   "stem": "¿De dónde nacen las arterias renales accesorias?",
+   "options": [
+    "De la aorta, por encima o por debajo de la arteria renal principal",
+    "De la arteria mesentérica superior",
+    "De la arteria ilíaca externa",
+    "De la arteria suprarrenal media",
+    "De la arteria testicular"
+   ],
+   "answer": 0,
+   "explanation": "Las arterias accesorias nacen de la aorta por encima o por debajo de la arteria renal principal."
+  },
+  {
+   "id": "urinario-830977fd32",
+   "page": 14,
+   "stem": "Respecto a la incidencia de vasos renales accesorios:",
+   "options": [
+    "Las arterias accesorias son aproximadamente el doble que las venas accesorias",
+    "Las venas accesorias son el doble que las arterias",
+    "Ambas tienen la misma incidencia",
+    "Las arterias accesorias no existen",
+    "Las venas accesorias son diez veces más frecuentes"
+   ],
+   "answer": 0,
+   "explanation": "La incidencia de arterias accesorias es aproximadamente el doble que la de venas accesorias."
+  },
+  {
+   "id": "urinario-b3ae41daa0",
+   "page": 16,
+   "stem": "En la región posterior del abdomen, ¿qué glándula se sitúa sobre el polo superior del riñón izquierdo?",
+   "options": [
+    "Glándula suprarrenal izquierda",
+    "Páncreas (cuerpo)",
+    "Bazo",
+    "Tiroides",
+    "Glándula vesiculosa"
+   ],
+   "answer": 0,
+   "explanation": "La lámina de la región posterior del abdomen muestra la glándula suprarrenal izquierda sobre el riñón izquierdo."
+  },
+  {
+   "id": "urinario-3f3c47ada0",
+   "page": 16,
+   "stem": "En el corte transversal del abdomen, ¿qué estructura se señala junto al riñón izquierdo, en el ángulo entre duodeno y yeyuno?",
+   "options": [
+    "Flexura duodenoyeyunal",
+    "Vesícula biliar",
+    "Colon sigmoideo",
+    "Fondo de saco de Douglas",
+    "Trígono vesical"
+   ],
+   "answer": 0,
+   "explanation": "En el corte se destaca la flexura duodenoyeyunal, además de duodeno, yeyuno, hígado y riñones."
+  },
+  {
+   "id": "urinario-e841bb3d78",
+   "page": 16,
+   "stem": "¿Qué fascia rodea al riñón en el corte transversal de la región posterior del abdomen?",
+   "options": [
+    "Fascia de Gerota",
+    "Fascia de Denonvilliers",
+    "Fascia lata",
+    "Fascia de Scarpa",
+    "Fascia de Colles"
+   ],
+   "answer": 0,
+   "explanation": "En el corte se señalan la fascia de Gerota y la fascia de Zuckerkandl en relación con el riñón."
+  },
+  {
+   "id": "urinario-760f192737",
+   "page": 17,
+   "stem": "¿Qué estructura cierra inferiormente la cavidad pélvica?",
+   "options": [
+    "El diafragma pélvico",
+    "La línea terminal",
+    "El ala del ilion",
+    "La sínfisis del pubis",
+    "El disco L5-S1"
+   ],
+   "answer": 0,
+   "explanation": "La lámina de la cavidad pélvica muestra el diafragma pélvico como límite inferior."
+  },
+  {
+   "id": "urinario-3c1edb42c6",
+   "page": 17,
+   "stem": "¿Qué estructura separa la pelvis mayor de la pelvis menor?",
+   "options": [
+    "La línea terminal",
+    "El diafragma pélvico",
+    "La membrana obturatriz",
+    "El músculo obturador interno",
+    "La fosa isquioanal"
+   ],
+   "answer": 0,
+   "explanation": "La línea terminal marca el límite entre pelvis mayor y pelvis menor."
+  },
+  {
+   "id": "urinario-30c5b4a5eb",
+   "page": 17,
+   "stem": "¿Qué disco intervertebral se señala en la vista medial (A) de la cavidad pélvica?",
+   "options": [
+    "L5-S1",
+    "L1-L2",
+    "T12-L1",
+    "L3-L4",
+    "S1-S2"
+   ],
+   "answer": 0,
+   "explanation": "En la vista medial se destaca el disco intervertebral L5-S1."
+  },
+  {
+   "id": "urinario-8f8ca91e4d",
+   "page": 18,
+   "stem": "¿Cómo se llama el fondo de saco peritoneal entre el recto y el útero?",
+   "options": [
+    "Fondo de saco rectouterino (de Douglas)",
+    "Fondo de saco vesicouterino",
+    "Fondo de saco rectovesical",
+    "Espacio prevesical",
+    "Fosa isquioanal"
+   ],
+   "answer": 0,
+   "explanation": "En la pelvis femenina, el fondo de saco rectouterino (de Douglas) está entre recto y útero."
+  },
+  {
+   "id": "urinario-3c43e7dee1",
+   "page": 18,
+   "stem": "¿Qué fondo de saco peritoneal se forma entre la vejiga y el útero?",
+   "options": [
+    "Fondo de saco vesicouterino",
+    "Fondo de saco rectouterino",
+    "Fondo de saco rectovesical",
+    "Fosa paravesical",
+    "Receso duodenal"
+   ],
+   "answer": 0,
+   "explanation": "Entre la vejiga y el útero se sitúa el fondo de saco vesicouterino."
+  },
+  {
+   "id": "urinario-44070c61d9",
+   "page": 18,
+   "stem": "En la pelvis masculina, el fondo de saco peritoneal entre recto y vejiga es el:",
+   "options": [
+    "Fondo de saco rectovesical",
+    "Fondo de saco de Douglas",
+    "Fondo de saco vesicouterino",
+    "Fondo de saco rectouterino",
+    "Espacio de Retzius"
+   ],
+   "answer": 0,
+   "explanation": "En el varón, el fondo de saco rectovesical se sitúa entre recto y vejiga."
+  },
+  {
+   "id": "urinario-744ebd9a17",
+   "page": 20,
+   "stem": "Las glándulas suprarrenales constan de:",
+   "options": [
+    "Una corteza externa y una médula interna",
+    "Una médula externa y una corteza interna",
+    "Solo corteza",
+    "Pirámides y columnas",
+    "Cápsula y glomérulos"
+   ],
+   "answer": 0,
+   "explanation": "Las glándulas suprarrenales tienen una corteza externa y una médula interna."
+  },
+  {
+   "id": "urinario-ad308b7a77",
+   "page": 20,
+   "stem": "¿Qué forma tiene la glándula suprarrenal derecha?",
+   "options": [
+    "De pirámide",
+    "De semiluna",
+    "De herradura",
+    "Ovalada",
+    "De riñón"
+   ],
+   "answer": 0,
+   "explanation": "La glándula derecha tiene forma de pirámide; la izquierda, de semiluna."
+  },
+  {
+   "id": "urinario-3b7adb485b",
+   "page": 20,
+   "stem": "Respecto a la glándula suprarrenal izquierda, es correcto que:",
+   "options": [
+    "Tiene forma de semiluna y es más grande",
+    "Tiene forma de pirámide y es más pequeña",
+    "Tiene forma de pirámide y es más grande",
+    "Tiene forma de semiluna y es más pequeña",
+    "Es igual que la derecha"
+   ],
+   "answer": 0,
+   "explanation": "La izquierda tiene forma de semiluna y es más grande que la derecha."
+  },
+  {
+   "id": "urinario-21d5278a43",
+   "page": 21,
+   "stem": "Respecto al peritoneo, los riñones son:",
+   "options": [
+    "Retroperitoneales",
+    "Intraperitoneales",
+    "Subperitoneales pélvicos",
+    "Mesentéricos",
+    "Intraperitoneales con meso propio"
+   ],
+   "answer": 0,
+   "explanation": "Los riñones son órganos retroperitoneales."
+  },
+  {
+   "id": "urinario-fc639f42ca",
+   "page": 21,
+   "stem": "En decúbito supino, los riñones se extienden desde la vértebra:",
+   "options": [
+    "TXII hasta LIII",
+    "TX hasta LI",
+    "LI hasta LV",
+    "TVIII hasta TXII",
+    "LII hasta SI"
+   ],
+   "answer": 0,
+   "explanation": "En decúbito supino van de TXII superiormente a LIII inferiormente."
+  },
+  {
+   "id": "urinario-5344ca3b35",
+   "page": 21,
+   "stem": "¿Cuál de los riñones está algo más bajo?",
+   "options": [
+    "El derecho",
+    "El izquierdo",
+    "Están siempre a la misma altura",
+    "Depende del sexo",
+    "El que tenga más arterias accesorias"
+   ],
+   "answer": 0,
+   "explanation": "El riñón derecho está un poco más bajo que el izquierdo."
+  },
+  {
+   "id": "urinario-c926007d38",
+   "page": 21,
+   "stem": "Respecto al riñón izquierdo comparado con el derecho, es correcto que:",
+   "options": [
+    "Es algo más largo y estrecho, y más cercano a la línea media",
+    "Es más corto y ancho",
+    "Está más bajo",
+    "Está más alejado de la línea media",
+    "Es intraperitoneal"
+   ],
+   "answer": 0,
+   "explanation": "El riñón izquierdo es discretamente más largo y estrecho y está más cerca de la línea media."
+  },
+  {
+   "id": "urinario-14f70d26ba",
+   "page": 22,
+   "stem": "Según la lámina de relaciones, ¿qué órgano se relaciona con el riñón izquierdo?",
+   "options": [
+    "Estómago",
+    "Hígado",
+    "Colon ascendente",
+    "Recto",
+    "Vejiga urinaria"
+   ],
+   "answer": 0,
+   "explanation": "En la lámina, el estómago y el bazo se relacionan con el riñón izquierdo; el hígado con el derecho."
+  },
+  {
+   "id": "urinario-a4082542db",
+   "page": 22,
+   "stem": "Según la lámina de relaciones, el riñón derecho se relaciona superiormente con:",
+   "options": [
+    "El hígado",
+    "El bazo",
+    "El estómago",
+    "El colon descendente",
+    "El colon sigmoideo"
+   ],
+   "answer": 0,
+   "explanation": "El hígado se sitúa sobre el riñón derecho en la lámina de relaciones."
+  },
+  {
+   "id": "urinario-cdd9bfe2a4",
+   "page": 22,
+   "stem": "¿Qué músculos se relacionan con la cara posterior de los riñones?",
+   "options": [
+    "Psoas mayor, cuadrado lumbar y transverso del abdomen",
+    "Recto del abdomen y oblicuo externo",
+    "Dorsal ancho y trapecio",
+    "Iliaco y obturador interno",
+    "Elevador del ano y coccígeo"
+   ],
+   "answer": 0,
+   "explanation": "La cara posterior del riñón se relaciona con el diafragma, psoas mayor, cuadrado lumbar y transverso del abdomen."
+  },
+  {
+   "id": "urinario-f4c727d1e7",
+   "page": 23,
+   "stem": "¿Qué envoltura del riñón se sitúa por fuera de la cápsula fibrosa?",
+   "options": [
+    "Cápsula adiposa",
+    "Corteza renal",
+    "Médula renal",
+    "Seno renal",
+    "Pelvis renal"
+   ],
+   "answer": 0,
+   "explanation": "La lámina del riñón muestra la cápsula adiposa y, por dentro, la cápsula fibrosa del riñón."
+  },
+  {
+   "id": "urinario-fa585bc82c",
+   "page": 23,
+   "stem": "¿Por dónde entran y salen los vasos renales y la pelvis renal?",
+   "options": [
+    "Por el hilio renal",
+    "Por el polo superior",
+    "Por el borde lateral",
+    "Por la cara posterior",
+    "Por el polo inferior"
+   ],
+   "answer": 0,
+   "explanation": "En el hilio renal, en el borde medial, se sitúan la A. renal, la V. renal y la pelvis renal."
+  },
+  {
+   "id": "urinario-991b968760",
+   "page": 23,
+   "stem": "¿Qué arteria suprarrenal se señala en la lámina naciendo cerca del hilio renal?",
+   "options": [
+    "A. suprarrenal inferior",
+    "A. suprarrenal superior",
+    "A. suprarrenal media",
+    "A. frénica superior",
+    "A. mesentérica inferior"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra la A. suprarrenal inferior, próxima al hilio, además de la media y las superiores."
+  },
+  {
+   "id": "urinario-75a08721f9",
+   "page": 24,
+   "stem": "¿Cómo se llama el vértice de la pirámide renal que se abre al cáliz menor?",
+   "options": [
+    "Papila renal",
+    "Columna renal",
+    "Seno renal",
+    "Radiación medular",
+    "Hilio renal"
+   ],
+   "answer": 0,
+   "explanation": "La papila renal es el vértice de la pirámide renal y desemboca en un cáliz menor."
+  },
+  {
+   "id": "urinario-db45dddc11",
+   "page": 24,
+   "stem": "¿Qué nombre recibe la prolongación de corteza que se sitúa entre las pirámides renales?",
+   "options": [
+    "Columna renal",
+    "Radio medular",
+    "Papila renal",
+    "Cáliz menor",
+    "Seno renal"
+   ],
+   "answer": 0,
+   "explanation": "Entre las pirámides se encuentran las columnas renales, formadas por corteza."
+  },
+  {
+   "id": "urinario-33bf5c1a5f",
+   "page": 24,
+   "stem": "¿Qué orden sigue la orina desde la papila hasta el uréter?",
+   "options": [
+    "Cáliz menor → cáliz mayor → pelvis renal → uréter",
+    "Cáliz mayor → cáliz menor → pelvis renal → uréter",
+    "Pelvis renal → cáliz menor → cáliz mayor → uréter",
+    "Cáliz menor → pelvis renal → cáliz mayor → uréter",
+    "Seno renal → papila → cáliz mayor → uréter"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra papila, cáliz menor, cáliz mayor, pelvis renal y uréter."
+  },
+  {
+   "id": "urinario-0015705ae5",
+   "page": 24,
+   "stem": "¿En qué zona del riñón se sitúan las pirámides renales?",
+   "options": [
+    "Médula renal",
+    "Corteza renal",
+    "Seno renal",
+    "Cápsula adiposa",
+    "Hilio renal"
+   ],
+   "answer": 0,
+   "explanation": "Las pirámides renales forman la médula renal."
+  },
+  {
+   "id": "urinario-a1d5fe4774",
+   "page": 25,
+   "stem": "¿Qué arterias discurren en la base de las pirámides renales?",
+   "options": [
+    "A. arqueadas",
+    "A. interlobulillares corticales radiadas",
+    "A. segmentarias",
+    "A. suprarrenales",
+    "A. rectas"
+   ],
+   "answer": 0,
+   "explanation": "Las A. arqueadas se sitúan en la base de las pirámides, entre médula y corteza."
+  },
+  {
+   "id": "urinario-035a04ffcb",
+   "page": 25,
+   "stem": "¿Qué estructura de la nefrona se encuentra entre las arteriolas aferente y eferente, en contacto con el túbulo distal?",
+   "options": [
+    "Mácula densa",
+    "Papila renal",
+    "Área cribosa",
+    "Conducto colector",
+    "Asa de Henle, parte delgada"
+   ],
+   "answer": 0,
+   "explanation": "La mácula densa del túbulo distal está en contacto con las arteriolas glomerulares aferente y eferente."
+  },
+  {
+   "id": "urinario-85eba37f1b",
+   "page": 25,
+   "stem": "¿Dónde desembocan los conductos colectores?",
+   "options": [
+    "En la papila renal (área cribosa)",
+    "En la cápsula de Bowman",
+    "En el túbulo proximal",
+    "En la arteria arqueada",
+    "En la corteza subcapsular"
+   ],
+   "answer": 0,
+   "explanation": "Los conductos colectores desembocan en la papila renal, en el área cribosa."
+  },
+  {
+   "id": "urinario-3571b7a7f2",
+   "page": 25,
+   "stem": "¿Qué segmento de la nefrona se identifica en la lámina como parte gruesa del asa de Henle?",
+   "options": [
+    "Túbulo proximal, porción recta",
+    "Túbulo distal, porción contorneada",
+    "Conducto colector",
+    "Túbulo de conexión",
+    "Mácula densa"
+   ],
+   "answer": 0,
+   "explanation": "La lámina identifica el túbulo proximal, porción recta, como la parte gruesa del asa de Henle."
+  },
+  {
+   "id": "urinario-9c39ef8dcd",
+   "page": 26,
+   "stem": "El corpúsculo renal está formado por:",
+   "options": [
+    "El glomérulo y la cápsula de Bowman",
+    "El túbulo proximal y el distal",
+    "La mácula densa y el asa de Henle",
+    "La pirámide y la papila",
+    "El conducto colector y la papila"
+   ],
+   "answer": 0,
+   "explanation": "Corpúsculo renal = glomérulo + cápsula de Bowman."
+  },
+  {
+   "id": "urinario-798d81b881",
+   "page": 26,
+   "stem": "¿Qué arteriola lleva sangre al glomérulo?",
+   "options": [
+    "Arteriola glomerular aferente",
+    "Arteriola glomerular eferente",
+    "Arteriola recta",
+    "Vénula recta",
+    "A. arqueada"
+   ],
+   "answer": 0,
+   "explanation": "La arteriola aferente entra al glomérulo y la eferente sale de él."
+  },
+  {
+   "id": "urinario-1b9faa4fd5",
+   "page": 26,
+   "stem": "¿Qué estructura comienza en el polo urinario del glomérulo?",
+   "options": [
+    "El túbulo proximal, porción convoluta",
+    "El túbulo distal, porción recta",
+    "La arteriola eferente",
+    "El conducto colector",
+    "La mácula densa"
+   ],
+   "answer": 0,
+   "explanation": "En el polo urinario se inicia el túbulo proximal, porción convoluta."
+  },
+  {
+   "id": "urinario-b50c4d6d01",
+   "page": 26,
+   "stem": "¿Qué células forman el almohadón polar de la arteriola aferente?",
+   "options": [
+    "Células mioepiteliales",
+    "Podocitos",
+    "Células mesangiales intraglomerulares",
+    "Células de la mácula densa",
+    "Células del urotelio"
+   ],
+   "answer": 0,
+   "explanation": "El almohadón polar está formado por células mioepiteliales de la arteriola glomerular aferente."
+  },
+  {
+   "id": "urinario-2b9d2fedd2",
+   "page": 26,
+   "stem": "La pared interna de la cápsula glomerular está formada por:",
+   "options": [
+    "Asas capilares con podocitos",
+    "Células de la mácula densa",
+    "Células mioepiteliales",
+    "Epitelio del túbulo distal",
+    "Células mesangiales extraglomerulares"
+   ],
+   "answer": 0,
+   "explanation": "La pared interna de la cápsula glomerular corresponde a las asas capilares con podocitos."
+  },
+  {
+   "id": "urinario-3123f9c2e7",
+   "page": 27,
+   "stem": "¿Dónde desemboca en general la vena suprarrenal izquierda?",
+   "options": [
+    "En la vena renal izquierda",
+    "En la vena cava inferior directamente",
+    "En la vena porta",
+    "En la vena frénica superior",
+    "En la vena ilíaca común"
+   ],
+   "answer": 0,
+   "explanation": "La V. suprarrenal izquierda desemboca en general en la V. renal izquierda."
+  },
+  {
+   "id": "urinario-aa6fecda26",
+   "page": 27,
+   "stem": "¿Dónde desemboca en general la vena suprarrenal derecha?",
+   "options": [
+    "Directamente en la vena cava inferior",
+    "En la vena renal derecha",
+    "En la vena renal izquierda",
+    "En la vena porta",
+    "En la vena testicular derecha"
+   ],
+   "answer": 0,
+   "explanation": "La V. suprarrenal derecha desemboca en general directamente en la V. cava inferior."
+  },
+  {
+   "id": "urinario-386b7ddcaf",
+   "page": 27,
+   "stem": "Respecto a la arteria renal derecha, es correcto que:",
+   "options": [
+    "Discurre por detrás de la vena cava inferior",
+    "Discurre por delante de la vena cava inferior",
+    "Nace de la arteria mesentérica superior",
+    "Es más corta que la izquierda",
+    "Desemboca en la vena renal"
+   ],
+   "answer": 0,
+   "explanation": "La A. renal derecha discurre dorsal a la V. cava inferior."
+  },
+  {
+   "id": "urinario-4e6647a0aa",
+   "page": 30,
+   "stem": "¿De qué arteria proceden las arterias suprarrenales superiores?",
+   "options": [
+    "A. frénica inferior",
+    "A. renal",
+    "Aorta directamente",
+    "Tronco celiaco",
+    "A. mesentérica superior"
+   ],
+   "answer": 0,
+   "explanation": "En el esquema de irrigación, la A. frénica inferior da las Aa. suprarrenales superiores."
+  },
+  {
+   "id": "urinario-9ee127a8d2",
+   "page": 30,
+   "stem": "¿Qué arteria nace de la arteria renal para irrigar la glándula suprarrenal?",
+   "options": [
+    "A. suprarrenal inferior",
+    "A. suprarrenal superior",
+    "A. suprarrenal media",
+    "A. frénica inferior",
+    "A. testicular"
+   ],
+   "answer": 0,
+   "explanation": "La A. suprarrenal inferior procede de la A. renal; la media de la aorta y las superiores de la frénica inferior."
+  },
+  {
+   "id": "urinario-923ad1d8be",
+   "page": 27,
+   "stem": "¿Cuál de las siguientes NO es una arteria segmentaria del riñón señalada en la lámina?",
+   "options": [
+    "A. segmentaria lateral",
+    "A. segmentaria superior",
+    "A. segmentaria anterosuperior",
+    "A. segmentaria anteroinferior",
+    "A. segmentaria inferior"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra las A. segmentarias superior, anterosuperior, anteroinferior, inferior y la rama posterior."
+  },
+  {
+   "id": "urinario-fcaf2bf954",
+   "page": 28,
+   "stem": "¿A qué ganglios drena la linfa del riñón derecho y la glándula suprarrenal derecha?",
+   "options": [
+    "Ganglios lumbares derechos",
+    "Ganglios lumbares izquierdos",
+    "Ganglios ilíacos externos",
+    "Ganglios inguinales",
+    "Ganglios mesentéricos superiores"
+   ],
+   "answer": 0,
+   "explanation": "El riñón derecho y su suprarrenal drenan a los ganglios lumbares derechos (laterales de la cava, precavos, retrocavos)."
+  },
+  {
+   "id": "urinario-ff63c72afd",
+   "page": 28,
+   "stem": "¿A qué tronco llega finalmente la linfa del riñón izquierdo?",
+   "options": [
+    "Tronco lumbar izquierdo",
+    "Tronco lumbar derecho",
+    "Tronco intestinal",
+    "Conducto linfático derecho",
+    "Tronco broncomediastínico"
+   ],
+   "answer": 0,
+   "explanation": "El riñón izquierdo drena a los ganglios lumbares izquierdos y luego al tronco lumbar izquierdo."
+  },
+  {
+   "id": "urinario-ccd5603192",
+   "page": 28,
+   "stem": "Los ganglios aórticos laterales, preaórticos y retroaórticos reciben la linfa de:",
+   "options": [
+    "Riñón izquierdo y glándula suprarrenal izquierda",
+    "Riñón derecho y glándula suprarrenal derecha",
+    "Vejiga urinaria",
+    "Uretra femenina",
+    "Porción inferior del uréter"
+   ],
+   "answer": 0,
+   "explanation": "Son los ganglios lumbares izquierdos, que drenan el riñón y la suprarrenal izquierdos."
+  },
+  {
+   "id": "urinario-7c2fea0952",
+   "page": 29,
+   "stem": "¿Qué forman las fibras simpáticas de los ganglios aorticorrenales junto con las parasimpáticas del tronco vagal posterior?",
+   "options": [
+    "El plexo renal",
+    "El plexo hipogástrico inferior",
+    "El plexo vesical",
+    "El plexo sacro",
+    "El plexo celíaco"
+   ],
+   "answer": 0,
+   "explanation": "Estas fibras forman el plexo renal, que va al riñón."
+  },
+  {
+   "id": "urinario-2f4c84500c",
+   "page": 29,
+   "stem": "¿De dónde proceden las fibras parasimpáticas del plexo renal?",
+   "options": [
+    "Tronco vagal posterior",
+    "Nervios esplácnicos lumbares",
+    "Nervio pudendo",
+    "Tronco simpático",
+    "Nervio frénico"
+   ],
+   "answer": 0,
+   "explanation": "Las fibras parasimpáticas del plexo renal proceden del tronco vagal posterior."
+  },
+  {
+   "id": "urinario-b8395e6980",
+   "page": 29,
+   "stem": "¿De dónde surgen las fibras simpáticas preganglionares del riñón?",
+   "options": [
+    "Nervios esplácnicos torácicos",
+    "Nervios esplácnicos pélvicos",
+    "Nervio vago",
+    "Nervio pudendo",
+    "Nervio genitofemoral"
+   ],
+   "answer": 0,
+   "explanation": "Las fibras simpáticas preganglionares surgen de los nervios esplácnicos torácicos."
+  },
+  {
+   "id": "urinario-7555452f61",
+   "page": 29,
+   "stem": "Los ramos del plexo renal que se dirigen a la porción abdominal del uréter forman el:",
+   "options": [
+    "Plexo ureteral",
+    "Plexo vesical",
+    "Plexo hipogástrico superior",
+    "Plexo prostático",
+    "Plexo sacro"
+   ],
+   "answer": 0,
+   "explanation": "Del plexo renal parten ramos que, como plexo ureteral, van al uréter abdominal."
+  },
+  {
+   "id": "urinario-a76bd55223",
+   "page": 30,
+   "stem": "Según el esquema resumen, la arteria suprarrenal media nace de:",
+   "options": [
+    "La aorta abdominal",
+    "La A. renal",
+    "La A. frénica inferior",
+    "El tronco celiaco",
+    "La A. mesentérica superior"
+   ],
+   "answer": 0,
+   "explanation": "En el resumen, la aorta abdominal da la A. suprarrenal media directamente."
+  },
+  {
+   "id": "urinario-1504e928d4",
+   "page": 30,
+   "stem": "Según el esquema resumen, la vena renal izquierda recibe:",
+   "options": [
+    "La vena suprarrenal izquierda",
+    "La vena suprarrenal derecha",
+    "La vena porta",
+    "La vena frénica derecha",
+    "La vena ilíaca interna"
+   ],
+   "answer": 0,
+   "explanation": "La V. suprarrenal izquierda drena en la V. renal izquierda, que va a la V. cava inferior."
+  },
+  {
+   "id": "urinario-c4b388c795",
+   "page": 30,
+   "stem": "Según el esquema de inervación, ¿qué nervios esplácnicos llegan a los ganglios aorticorrenales?",
+   "options": [
+    "Esplácnicos mayor, menor e inferior",
+    "Esplácnicos pélvicos S2-4",
+    "Esplácnicos lumbares L1-2",
+    "Nervio pudendo",
+    "Nervio vago"
+   ],
+   "answer": 0,
+   "explanation": "Los esplácnicos mayor, menor e inferior aportan la inervación simpática a través de los ganglios aorticorrenales."
+  },
+  {
+   "id": "urinario-e1e94dc5a3",
+   "page": 30,
+   "stem": "En el esquema resumen, ¿qué nervios aportan la inervación parasimpática además del tronco vagal posterior?",
+   "options": [
+    "Nervios esplácnicos pélvicos S2-4",
+    "Nervios esplácnicos mayor y menor",
+    "Nervio esplácnico inferior",
+    "Nervio frénico",
+    "Nervio genitofemoral"
+   ],
+   "answer": 0,
+   "explanation": "El esquema muestra el tronco vagal posterior y los nervios esplácnicos pélvicos S2-4 como vía parasimpática."
+  },
+  {
+   "id": "urinario-236a0c687e",
+   "page": 32,
+   "stem": "¿Cuál es el primer punto de estrechamiento del uréter?",
+   "options": [
+    "Paso por el polo inferior del riñón (porción abdominal)",
+    "Cruce por encima de los vasos ilíacos externos",
+    "Paso por la pared de la vejiga",
+    "Cruce por debajo de los vasos testiculares",
+    "Unión con la uretra"
+   ],
+   "answer": 0,
+   "explanation": "El 1.º punto de estrechamiento es a su paso por el polo inferior del riñón, en la porción abdominal."
+  },
+  {
+   "id": "urinario-d52be1bc65",
+   "page": 32,
+   "stem": "¿Dónde se sitúa el segundo punto de estrechamiento del uréter?",
+   "options": [
+    "Cruce por encima de los vasos ilíacos externos",
+    "Paso por el polo inferior del riñón",
+    "Paso por la pared vesical",
+    "Salida de la pelvis renal",
+    "Cruce con la arteria renal"
+   ],
+   "answer": 0,
+   "explanation": "El 2.º punto de estrechamiento es el cruce por encima de los vasos ilíacos externos (porción pélvica)."
+  },
+  {
+   "id": "urinario-80558e8295",
+   "page": 32,
+   "stem": "El tercer punto de estrechamiento del uréter corresponde a:",
+   "options": [
+    "Paso por la pared de la vejiga (porción intramural)",
+    "Cruce con los vasos ilíacos",
+    "Polo inferior del riñón",
+    "Cruce con los vasos testiculares",
+    "Unión con el conducto deferente"
+   ],
+   "answer": 0,
+   "explanation": "El 3.º es el paso por la pared de la vejiga urinaria (porción intramural)."
+  },
+  {
+   "id": "urinario-39da65e760",
+   "page": 32,
+   "stem": "¿Qué cruce del uréter es solo ocasionalmente un punto de estrechamiento?",
+   "options": [
+    "Cruce por debajo de los vasos testiculares u ováricos",
+    "Paso por la pared vesical",
+    "Cruce sobre los vasos ilíacos externos",
+    "Paso por el polo inferior del riñón",
+    "Ninguno, todos son constantes"
+   ],
+   "answer": 0,
+   "explanation": "El cruce por debajo de los vasos testiculares/ováricos es ocasionalmente un punto de estrechamiento."
+  },
+  {
+   "id": "urinario-780335c914",
+   "page": 33,
+   "stem": "¿A qué ganglios drena la porción superior del uréter?",
+   "options": [
+    "Nódulos aórticos laterales (lumbares)",
+    "Nódulos ilíacos internos",
+    "Nódulos inguinales",
+    "Nódulos de los vasos ilíacos primitivos",
+    "Nódulos sacros"
+   ],
+   "answer": 0,
+   "explanation": "La porción superior drena a los nódulos aórticos laterales (lumbares)."
+  },
+  {
+   "id": "urinario-dfb705f3b7",
+   "page": 33,
+   "stem": "¿A qué ganglios drena la porción media del uréter?",
+   "options": [
+    "Nódulos de los vasos ilíacos primitivos",
+    "Nódulos aórticos laterales",
+    "Nódulos ilíacos internos y externos",
+    "Nódulos inguinales superficiales",
+    "Nódulos paravesicales"
+   ],
+   "answer": 0,
+   "explanation": "La porción media drena a los nódulos de los vasos ilíacos primitivos (comunes)."
+  },
+  {
+   "id": "urinario-db3c484a90",
+   "page": 33,
+   "stem": "La porción inferior del uréter drena su linfa a:",
+   "options": [
+    "Nódulos de los vasos ilíacos internos y externos",
+    "Nódulos aórticos laterales",
+    "Nódulos de los vasos ilíacos primitivos",
+    "Nódulos mesentéricos",
+    "Nódulos preaórticos"
+   ],
+   "answer": 0,
+   "explanation": "La porción inferior drena a los nódulos linfáticos ilíacos internos y externos."
+  },
+  {
+   "id": "urinario-67cd81e794",
+   "page": 34,
+   "stem": "¿De dónde proceden las fibras parasimpáticas del uréter?",
+   "options": [
+    "Nervios esplácnicos de la pelvis (S2-4)",
+    "Nervio vago exclusivamente",
+    "Nervios esplácnicos lumbares",
+    "Nervio pudendo",
+    "Ganglio celiaco"
+   ],
+   "answer": 0,
+   "explanation": "Las fibras parasimpáticas del uréter proceden de los nervios esplácnicos de la pelvis (S2-4)."
+  },
+  {
+   "id": "urinario-ed07e3dc8b",
+   "page": 34,
+   "stem": "Las fibras simpáticas del uréter llegan, entre otras vías, a través de:",
+   "options": [
+    "El ganglio celiaco y los ganglios aorticorrenales",
+    "El nervio pudendo",
+    "Los nervios esplácnicos pélvicos",
+    "El nervio obturador",
+    "El nervio femoral"
+   ],
+   "answer": 0,
+   "explanation": "Proceden de los esplácnicos menor o inferior vía ganglio celiaco y aorticorrenales, y de los esplácnicos lumbares vía plexo hipogástrico inferior."
+  },
+  {
+   "id": "urinario-ed0c3f2068",
+   "page": 34,
+   "stem": "Los nervios esplácnicos lumbares llegan al uréter a través de:",
+   "options": [
+    "El plexo hipogástrico inferior",
+    "El plexo renal exclusivamente",
+    "El nervio pudendo",
+    "El plexo braquial",
+    "El tronco vagal posterior"
+   ],
+   "answer": 0,
+   "explanation": "Los esplácnicos lumbares llegan al uréter a través del plexo hipogástrico inferior."
+  },
+  {
+   "id": "urinario-b904d6ed9d",
+   "page": 36,
+   "stem": "¿Qué partes describe la diapositiva en la vejiga urinaria?",
+   "options": [
+    "Un vértice, una base, una superficie superior y dos inferolaterales",
+    "Un vértice, dos bases y una superficie posterior",
+    "Un polo superior, un polo inferior y un hilio",
+    "Una cara anterior, una posterior y dos bordes",
+    "Un fondo, un cuello y un hilio"
+   ],
+   "answer": 0,
+   "explanation": "La vejiga posee un vértice, una base, una superficie superior y dos superficies inferolaterales."
+  },
+  {
+   "id": "urinario-e53eca2c1e",
+   "page": 36,
+   "stem": "¿Qué ligamento se inserta en el vértice vesical?",
+   "options": [
+    "Ligamento umbilical medio",
+    "Ligamento pubovesical",
+    "Ligamento puboprostático",
+    "Ligamento redondo",
+    "Ligamento propio del ovario"
+   ],
+   "answer": 0,
+   "explanation": "El ligamento umbilical medio (vestigio del uraco) se fija al vértice vesical."
+  },
+  {
+   "id": "urinario-f2803dd6b2",
+   "page": 36,
+   "stem": "¿Qué ligamento de fijación vesical aparece en el varón?",
+   "options": [
+    "Ligamento puboprostático",
+    "Ligamento pubovesical",
+    "Ligamento redondo del útero",
+    "Ligamento umbilical medial",
+    "Ligamento ancho"
+   ],
+   "answer": 0,
+   "explanation": "En el varón se señala el ligamento puboprostático; en la mujer, el pubovesical."
+  },
+  {
+   "id": "urinario-a0ac105a08",
+   "page": 36,
+   "stem": "¿Qué ligamento de fijación vesical aparece en la mujer?",
+   "options": [
+    "Ligamento pubovesical",
+    "Ligamento puboprostático",
+    "Ligamento umbilical medial",
+    "Ligamento uterosacro",
+    "Ligamento redondo"
+   ],
+   "answer": 0,
+   "explanation": "En la mujer se señala el ligamento pubovesical."
+  },
+  {
+   "id": "urinario-5c878c6715",
+   "page": 37,
+   "stem": "¿Qué músculo vacía la vejiga?",
+   "options": [
+    "M. detrusor de la vejiga",
+    "M. esfínter de la vejiga",
+    "M. esfínter de la uretra",
+    "M. elevador del ano",
+    "M. bulboesponjoso"
+   ],
+   "answer": 0,
+   "explanation": "El M. detrusor de la vejiga realiza el vaciado vesical."
+  },
+  {
+   "id": "urinario-fb4a67ee90",
+   "page": 37,
+   "stem": "El músculo esfínter de la vejiga también se denomina:",
+   "options": [
+    "Esfínter «interno»",
+    "Esfínter «externo»",
+    "Detrusor",
+    "Dilatador de la uretra",
+    "Pubovesical"
+   ],
+   "answer": 0,
+   "explanation": "El M. esfínter de la vejiga es el músculo de cierre vesical, también llamado «interno»."
+  },
+  {
+   "id": "urinario-99eae38ffe",
+   "page": 37,
+   "stem": "El músculo esfínter de la uretra también se denomina:",
+   "options": [
+    "Esfínter «externo»",
+    "Esfínter «interno»",
+    "Detrusor",
+    "Músculo trigonal",
+    "Pubovesical"
+   ],
+   "answer": 0,
+   "explanation": "El M. esfínter de la uretra es el músculo de cierre uretral, también llamado «externo»."
+  },
+  {
+   "id": "urinario-e64202ee3a",
+   "page": 37,
+   "stem": "¿Cuáles son los dos músculos de la uretra que se citan en la diapositiva?",
+   "options": [
+    "M. dilatador de la uretra y M. esfínter de la uretra",
+    "M. detrusor y M. esfínter de la vejiga",
+    "M. bulboesponjoso e isquiocavernoso",
+    "M. elevador del ano y coccígeo",
+    "M. pubovesical y detrusor"
+   ],
+   "answer": 0,
+   "explanation": "En la uretra se citan el M. dilatador de la uretra y el M. esfínter de la uretra."
+  },
+  {
+   "id": "urinario-108cd1b06c",
+   "page": 38,
+   "stem": "¿De qué arteria proceden las arterias de la vejiga urinaria?",
+   "options": [
+    "Ramas de la arteria ilíaca interna",
+    "Ramas de la arteria ilíaca externa",
+    "Ramas de la arteria renal",
+    "Ramas de la arteria mesentérica inferior",
+    "Ramas de la arteria femoral"
+   ],
+   "answer": 0,
+   "explanation": "Las arterias vesicales son ramas de la arteria ilíaca interna."
+  },
+  {
+   "id": "urinario-e5683036fb",
+   "page": 38,
+   "stem": "Las venas de la vejiga drenan en la:",
+   "options": [
+    "Vena ilíaca interna",
+    "Vena ilíaca externa",
+    "Vena renal",
+    "Vena porta",
+    "Vena femoral"
+   ],
+   "answer": 0,
+   "explanation": "Las venas vesicales drenan en la vena ilíaca interna."
+  },
+  {
+   "id": "urinario-9e7bbe08b8",
+   "page": 39,
+   "stem": "¿Cómo se denominan en conjunto los ganglios vesicales laterales, prevesicales y retrovesicales?",
+   "options": [
+    "Ganglios paravesicales",
+    "Ganglios lumbares",
+    "Ganglios inguinales",
+    "Ganglios preaórticos",
+    "Ganglios sacros"
+   ],
+   "answer": 0,
+   "explanation": "En conjunto se denominan ganglios paravesicales."
+  },
+  {
+   "id": "urinario-9a7f9718fe",
+   "page": 39,
+   "stem": "Desde los ganglios paravesicales, la linfa de la vejiga llega finalmente a:",
+   "options": [
+    "Ganglios lumbares y troncos lumbares",
+    "Conducto linfático derecho directamente",
+    "Ganglios inguinales superficiales",
+    "Ganglios axilares",
+    "Tronco intestinal"
+   ],
+   "answer": 0,
+   "explanation": "La linfa fluye hacia ganglios laterales a la aorta y la cava (lumbares) y de ahí a los troncos lumbares."
+  },
+  {
+   "id": "urinario-dd7e2f36ad",
+   "page": 40,
+   "stem": "¿Qué nervio controla el esfínter externo voluntario de la uretra?",
+   "options": [
+    "N. pudendo",
+    "N. esplácnico de la pelvis",
+    "Plexo hipogástrico superior",
+    "N. vago",
+    "N. genitofemoral"
+   ],
+   "answer": 0,
+   "explanation": "El N. pudendo controla el esfínter externo voluntario de la uretra."
+  },
+  {
+   "id": "urinario-44b0a395ec",
+   "page": 40,
+   "stem": "¿Qué nervios aportan la inervación parasimpática de la vejiga?",
+   "options": [
+    "Nn. esplácnicos pélvicos (S2-4)",
+    "Nn. esplácnicos lumbares (L1-2)",
+    "Nn. esplácnicos sacros",
+    "N. pudendo",
+    "Tronco simpático torácico"
+   ],
+   "answer": 0,
+   "explanation": "En la lámina, los Nn. esplácnicos pélvicos (S2-4) son la vía parasimpática."
+  },
+  {
+   "id": "urinario-93bc5ed8c2",
+   "page": 40,
+   "stem": "¿Qué nervios simpáticos se señalan en la inervación vesical?",
+   "options": [
+    "Nn. esplácnicos lumbares (L1-2) y sacros",
+    "Nn. esplácnicos pélvicos S2-4",
+    "N. pudendo",
+    "N. vago",
+    "N. obturador"
+   ],
+   "answer": 0,
+   "explanation": "La lámina destaca los Nn. esplácnicos lumbares (L1-2) y sacros como vía simpática."
+  },
+  {
+   "id": "urinario-0b9a4248a7",
+   "page": 40,
+   "stem": "¿Qué plexo se señala por encima de la bifurcación aórtica en el esquema de inervación vesical?",
+   "options": [
+    "Plexo hipogástrico superior",
+    "Plexo vesical",
+    "Plexo prostático",
+    "Plexo sacro",
+    "Plexo renal"
+   ],
+   "answer": 0,
+   "explanation": "El plexo hipogástrico superior se sitúa en la bifurcación aórtica."
+  },
+  {
+   "id": "urinario-8b8f459646",
+   "page": 41,
+   "stem": "¿Qué ocurre con el músculo detrusor durante la micción?",
+   "options": [
+    "Se contrae",
+    "Se relaja",
+    "No interviene",
+    "Se contrae solo el trígono",
+    "Se relaja junto con el dilatador"
+   ],
+   "answer": 0,
+   "explanation": "En la micción se contrae el M. detrusor de la vejiga."
+  },
+  {
+   "id": "urinario-fcc7536328",
+   "page": 41,
+   "stem": "Durante la micción, ¿qué ocurre con los orificios ureterales?",
+   "options": [
+    "Se cierran por la musculatura del trígono",
+    "Se abren por la musculatura del trígono",
+    "Se cierran por el detrusor relajado",
+    "Se abren por el esfínter de la uretra",
+    "No cambian"
+   ],
+   "answer": 0,
+   "explanation": "Durante el vaciado se cierran simultáneamente ambos orificios ureterales por la musculatura del trígono."
+  },
+  {
+   "id": "urinario-e6cf99f133",
+   "page": 41,
+   "stem": "¿Dónde se sitúa el centro que se activa para iniciar la micción?",
+   "options": [
+    "En el tronco encefálico",
+    "En el hipotálamo",
+    "En el cerebelo",
+    "En la médula torácica",
+    "En el ganglio mesentérico inferior"
+   ],
+   "answer": 0,
+   "explanation": "El vaciado vesical comienza con la activación del centro de micción del tronco encefálico."
+  },
+  {
+   "id": "urinario-ff26af6e21",
+   "page": 41,
+   "stem": "Durante la micción, el M. esfínter de la uretra:",
+   "options": [
+    "Se relaja",
+    "Se contrae",
+    "Se contrae junto con el detrusor",
+    "Permanece cerrado",
+    "Cierra los orificios ureterales"
+   ],
+   "answer": 0,
+   "explanation": "En la micción se relaja el M. esfínter de la uretra y la vejiga se vacía."
+  },
+  {
+   "id": "urinario-b86661996a",
+   "page": 41,
+   "stem": "Durante la micción, ¿qué músculos se contraen junto con la relajación del esfínter de la vejiga?",
+   "options": [
+    "M. dilatador de la uretra y M. pubovesical",
+    "M. esfínter de la uretra y M. elevador del ano",
+    "M. bulboesponjoso e isquiocavernoso",
+    "M. detrusor exclusivamente",
+    "M. trigonal y esfínter de la uretra"
+   ],
+   "answer": 0,
+   "explanation": "Se relaja el M. esfínter de la vejiga y se contraen los Mm. dilatador de la uretra y pubovesical."
+  },
+  {
+   "id": "urinario-0cf636b4ce",
+   "page": 43,
+   "stem": "Durante el cierre vesical (continencia), el M. detrusor:",
+   "options": [
+    "Se relaja",
+    "Se contrae",
+    "Se contrae junto con el dilatador",
+    "Cierra los orificios ureterales",
+    "Abre el cuello vesical"
+   ],
+   "answer": 0,
+   "explanation": "En la continencia se relaja el M. detrusor y se llena la vejiga."
+  },
+  {
+   "id": "urinario-42d0b0ca7c",
+   "page": 43,
+   "stem": "Durante la continencia, ¿qué ocurre con los orificios ureterales?",
+   "options": [
+    "Se abren por la musculatura del trígono",
+    "Se cierran por la musculatura del trígono",
+    "Se cierran por el esfínter de la uretra",
+    "Se ocluyen por el detrusor",
+    "Se cierran por el pubovesical"
+   ],
+   "answer": 0,
+   "explanation": "En el cierre vesical se abren ambos orificios ureterales y la vejiga se llena."
+  },
+  {
+   "id": "urinario-ccdb6c7696",
+   "page": 43,
+   "stem": "Durante la continencia, el M. esfínter de la vejiga:",
+   "options": [
+    "Se contrae",
+    "Se relaja",
+    "Se relaja junto con el esfínter de la uretra",
+    "No interviene",
+    "Se relaja y el detrusor se contrae"
+   ],
+   "answer": 0,
+   "explanation": "En el cierre vesical se contrae el M. esfínter de la vejiga y se relajan el dilatador y el pubovesical."
+  },
+  {
+   "id": "urinario-7ee3364385",
+   "page": 44,
+   "stem": "¿Qué sistema es responsable de la CONTINENCIA?",
+   "options": [
+    "Simpático",
+    "Parasimpático",
+    "Somático",
+    "Ninguno, es un reflejo local",
+    "Sistema nervioso entérico"
+   ],
+   "answer": 0,
+   "explanation": "El simpático relaja el detrusor y contrae el cuello vesical: continencia."
+  },
+  {
+   "id": "urinario-1347a1d005",
+   "page": 44,
+   "stem": "¿Qué sistema produce la MICCIÓN contrayendo el detrusor y relajando el cuello vesical?",
+   "options": [
+    "Parasimpático",
+    "Simpático",
+    "Somático",
+    "Sistema nervioso entérico",
+    "Sistema endocrino"
+   ],
+   "answer": 0,
+   "explanation": "El parasimpático contrae el detrusor y relaja el cuello vesical: micción."
+  },
+  {
+   "id": "urinario-f36c810cea",
+   "page": 44,
+   "stem": "¿Qué sistema «DECIDE CUÁNDO» contrayendo o relajando el esfínter externo?",
+   "options": [
+    "Somático",
+    "Simpático",
+    "Parasimpático",
+    "Entérico",
+    "Ninguno"
+   ],
+   "answer": 0,
+   "explanation": "El sistema somático contrae o relaja el esfínter externo (esfínter de la uretra): decide cuándo."
+  },
+  {
+   "id": "urinario-8b4df88950",
+   "page": 44,
+   "stem": "El sistema simpático actúa sobre la vejiga:",
+   "options": [
+    "Relajando el detrusor y contrayendo el cuello vesical",
+    "Contrayendo el detrusor y relajando el cuello",
+    "Relajando el esfínter externo",
+    "Contrayendo el detrusor y el cuello",
+    "Relajando el detrusor y el cuello"
+   ],
+   "answer": 0,
+   "explanation": "El simpático relaja el M. detrusor y contrae el cuello vesical (continencia)."
+  },
+  {
+   "id": "urinario-cf3942dde5",
+   "page": 46,
+   "stem": "¿Cuál de las siguientes es una porción de la uretra masculina?",
+   "options": [
+    "Porción membranosa",
+    "Porción vesicular",
+    "Porción pélvica",
+    "Porción trigonal",
+    "Porción ureteral"
+   ],
+   "answer": 0,
+   "explanation": "La uretra masculina tiene porción intramural, prostática, membranosa y esponjosa."
+  },
+  {
+   "id": "urinario-d636eb0031",
+   "page": 46,
+   "stem": "¿En qué porción de la uretra masculina se encuentra el colículo seminal con la desembocadura del conducto eyaculador?",
+   "options": [
+    "Porción prostática",
+    "Porción membranosa",
+    "Porción esponjosa",
+    "Fosa navicular",
+    "Porción intramural"
+   ],
+   "answer": 0,
+   "explanation": "El colículo seminal, con la desembocadura de los conductos eyaculadores, está en la uretra prostática."
+  },
+  {
+   "id": "urinario-06b0098f53",
+   "page": 46,
+   "stem": "¿Cómo se llama la dilatación de la uretra esponjosa dentro del glande?",
+   "options": [
+    "Fosa navicular",
+    "Ampolla uretral",
+    "Colículo seminal",
+    "Utrículo prostático",
+    "Bulbo del pene"
+   ],
+   "answer": 0,
+   "explanation": "La fosa navicular de la uretra se sitúa en el glande, antes del orificio externo."
+  },
+  {
+   "id": "urinario-4821fba562",
+   "page": 46,
+   "stem": "¿En qué orden recorre la orina la uretra masculina?",
+   "options": [
+    "Intramural → prostática → membranosa → esponjosa",
+    "Prostática → intramural → esponjosa → membranosa",
+    "Membranosa → prostática → esponjosa → intramural",
+    "Esponjosa → membranosa → prostática → intramural",
+    "Intramural → membranosa → prostática → esponjosa"
+   ],
+   "answer": 0,
+   "explanation": "Desde la vejiga: porción intramural, prostática, membranosa y esponjosa hasta el orificio externo."
+  },
+  {
+   "id": "urinario-67b978d245",
+   "page": 47,
+   "stem": "En la uretra femenina, ¿qué se encuentra en el cuello de la vejiga?",
+   "options": [
+    "La úvula vesical en el orificio uretral interno",
+    "El colículo seminal",
+    "La fosa navicular",
+    "El utrículo prostático",
+    "El orificio vaginal"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra el cuello de la vejiga con la úvula vesical en el orificio uretral interno."
+  },
+  {
+   "id": "urinario-3a395b9ae6",
+   "page": 47,
+   "stem": "¿Dónde se sitúa el orificio uretral externo femenino?",
+   "options": [
+    "Entre el clítoris y el orificio vaginal",
+    "Por detrás del orificio vaginal",
+    "Sobre el monte del pubis",
+    "En el labio mayor",
+    "Junto al ano"
+   ],
+   "answer": 0,
+   "explanation": "En la vista externa, el orificio uretral externo queda entre el clítoris y el orificio vaginal."
+  },
+  {
+   "id": "urinario-9d8e732077",
+   "page": 47,
+   "stem": "¿Qué músculo rodea la porción membranosa de la uretra femenina?",
+   "options": [
+    "M. esfínter de la uretra",
+    "M. detrusor",
+    "M. isquiocavernoso",
+    "M. bulboesponjoso",
+    "M. obturador interno"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra el M. esfínter de la uretra rodeando la porción membranosa."
+  },
+  {
+   "id": "urinario-8051295b7a",
+   "page": 48,
+   "stem": "¿De qué arteria es rama la arteria uretral?",
+   "options": [
+    "A. pudenda interna",
+    "A. ilíaca externa",
+    "A. femoral",
+    "A. obturatriz",
+    "A. mesentérica inferior"
+   ],
+   "answer": 0,
+   "explanation": "La A. uretral es rama de la A. pudenda interna."
+  },
+  {
+   "id": "urinario-b169c0ec79",
+   "page": 48,
+   "stem": "En el hombre, ¿qué otras arterias irrigan la uretra además de la A. uretral?",
+   "options": [
+    "Ramas de la A. prostática",
+    "A. rectal media y vesical inferior",
+    "A. ovárica",
+    "A. renal",
+    "A. testicular"
+   ],
+   "answer": 0,
+   "explanation": "En el hombre, ramas de la A. prostática; en la mujer, de la A. vesical inferior y la A. rectal media."
+  },
+  {
+   "id": "urinario-069e371881",
+   "page": 48,
+   "stem": "En la mujer, las venas de la uretra drenan en:",
+   "options": [
+    "El plexo vesical",
+    "El plexo prostático",
+    "La vena renal",
+    "La vena porta",
+    "La vena ovárica"
+   ],
+   "answer": 0,
+   "explanation": "En la mujer drenan en el plexo vesical; en el hombre, en los plexos vesical y prostático."
+  },
+  {
+   "id": "urinario-c34a08c6fd",
+   "page": 48,
+   "stem": "La inervación parasimpática de la uretra procede de:",
+   "options": [
+    "Nervios esplácnicos de la pelvis",
+    "Nervios esplácnicos sacros",
+    "Nervio vago",
+    "Nervios esplácnicos torácicos",
+    "Nervio genitofemoral"
+   ],
+   "answer": 0,
+   "explanation": "Parasimpático: nervios esplácnicos de la pelvis; simpático: nervios esplácnicos sacros."
+  },
+  {
+   "id": "urinario-72cd847faa",
+   "page": 48,
+   "stem": "La inervación simpática de la uretra procede de:",
+   "options": [
+    "Nervios esplácnicos sacros",
+    "Nervios esplácnicos de la pelvis",
+    "Nervio pudendo",
+    "Nervio vago",
+    "Nervio obturador"
+   ],
+   "answer": 0,
+   "explanation": "La inervación simpática de la uretra procede de los nervios esplácnicos sacros."
+  },
+  {
+   "id": "urinario-3670beb0e8",
+   "page": 52,
+   "stem": "En la vista posterior de anatomía de superficie, ¿qué costilla se señala junto al riñón derecho?",
+   "options": [
+    "Costilla XII",
+    "Costilla X",
+    "Costilla VIII",
+    "Costilla IX",
+    "Costilla VII"
+   ],
+   "answer": 0,
+   "explanation": "En la lámina, la costilla XII (Rib XII) se señala junto al riñón derecho."
+  },
+  {
+   "id": "urinario-7d7e3b648b",
+   "page": 52,
+   "stem": "Según la diapositiva de anatomía de superficie, ¿qué costillas son la referencia para proyectar los riñones?",
+   "options": [
+    "Costillas XI y XII",
+    "Costillas VII y VIII",
+    "Costillas IX y X",
+    "Costillas V y VI",
+    "Costillas I y II"
+   ],
+   "answer": 0,
+   "explanation": "La diapositiva indica «Costilla XI/XII» como referencia de los riñones."
+  },
+  {
+   "id": "urinario-667be9629a",
+   "page": 53,
+   "stem": "¿Por qué los riñones están solapados por las cavidades pleurales?",
+   "options": [
+    "Por la forma abovedada del diafragma",
+    "Porque son intraperitoneales",
+    "Porque están a nivel sacro",
+    "Porque se sitúan por delante del hígado",
+    "Porque el izquierdo está más bajo"
+   ],
+   "answer": 0,
+   "explanation": "Los riñones están solapados por las cavidades pleurales a causa de la forma abovedada del diafragma."
+  },
+  {
+   "id": "urinario-f80d4e650d",
+   "page": 53,
+   "stem": "Durante la respiración, los riñones:",
+   "options": [
+    "Se mueven pasivamente con el diafragma",
+    "Permanecen fijos",
+    "Se mueven activamente por su musculatura",
+    "Ascienden en la inspiración",
+    "Rotan sobre su eje"
+   ],
+   "answer": 0,
+   "explanation": "Durante la respiración se mueven pasivamente con el diafragma."
+  },
+  {
+   "id": "urinario-3eb7c8f363",
+   "page": 53,
+   "stem": "¿Qué rótulo aparece en la diapositiva junto al dibujo del riñón desplazado hacia abajo?",
+   "options": [
+    "Riñón errante",
+    "Riñón en herradura",
+    "Riñón supernumerario",
+    "Riñón pélvico",
+    "Riñón ectópico cruzado"
+   ],
+   "answer": 0,
+   "explanation": "La diapositiva rotula ese dibujo como «Riñón errante»."
+  },
+  {
+   "id": "urinario-23d7030f9c",
+   "page": 55,
+   "stem": "¿De qué están formados los cálculos renales?",
+   "options": [
+    "Agregados policristalinos de calcio, fósforo, ácido úrico y otras sales en una matriz orgánica",
+    "Exclusivamente de colesterol",
+    "Bilirrubina y sales biliares",
+    "Proteínas sin componente mineral",
+    "Glucógeno cristalizado"
+   ],
+   "answer": 0,
+   "explanation": "Los cálculos (litiasis) están formados por agregados policristalinos de calcio, fósforo, ácido úrico y otras sales solubles, en una matriz orgánica."
+  },
+  {
+   "id": "urinario-d7f6b7147a",
+   "page": 56,
+   "stem": "¿Dónde se localizan con frecuencia los cálculos en el sistema urinario?",
+   "options": [
+    "En los estrechamientos del uréter",
+    "En la corteza renal",
+    "En la fosa navicular",
+    "En el fondo vesical",
+    "En las columnas renales"
+   ],
+   "answer": 0,
+   "explanation": "La localización frecuente de los cálculos coincide con los estrechamientos del uréter."
+  },
+  {
+   "id": "urinario-027e3e5dc5",
+   "page": 57,
+   "stem": "¿Cuál es el tipo más frecuente de tumor renal?",
+   "options": [
+    "Carcinoma de células renales",
+    "Carcinoma de células de transición",
+    "Adenocarcinoma de vejiga",
+    "Linfoma renal",
+    "Tumor suprarrenal"
+   ],
+   "answer": 0,
+   "explanation": "La mayoría de los tumores renales son carcinomas de células renales."
+  },
+  {
+   "id": "urinario-890c18cac7",
+   "page": 57,
+   "stem": "¿Dónde se origina el carcinoma de células de transición?",
+   "options": [
+    "En el urotelio",
+    "En la corteza suprarrenal",
+    "En el glomérulo",
+    "En la cápsula adiposa",
+    "En el músculo detrusor"
+   ],
+   "answer": 0,
+   "explanation": "El carcinoma de células de transición se origina en el urotelio."
+  },
+  {
+   "id": "urinario-f0e8c2bb06",
+   "page": 57,
+   "stem": "¿Por qué un tumor de células de transición en la vejiga puede acompañarse de otros tumores más altos?",
+   "options": [
+    "Porque el urotelio va de los cálices a la uretra y se comporta como una «unidad»",
+    "Porque la vejiga drena linfa al riñón",
+    "Porque el uréter es retroperitoneal",
+    "Porque las arterias renales son terminales",
+    "Porque la vejiga deriva del mesodermo"
+   ],
+   "answer": 0,
+   "explanation": "El urotelio se extiende de los cálices a la uretra y se comporta como una unidad."
+  },
+  {
+   "id": "urinario-954920aef5",
+   "page": 57,
+   "stem": "¿Desde dónde hasta dónde se extiende el urotelio?",
+   "options": [
+    "De los cálices a la uretra",
+    "Del glomérulo a la papila",
+    "De la corteza a la médula",
+    "De la pelvis renal al uréter solamente",
+    "De la vejiga al ano"
+   ],
+   "answer": 0,
+   "explanation": "El urotelio se extiende de los cálices hasta la uretra."
+  },
+  {
+   "id": "urinario-b03fab0484",
+   "page": 58,
+   "stem": "¿Cuál es el lugar ideal para colocar un riñón trasplantado?",
+   "options": [
+    "La fosa ilíaca derecha o izquierda",
+    "La fosa lumbar",
+    "El espacio subdiafragmático",
+    "El fondo de saco de Douglas",
+    "La cavidad torácica"
+   ],
+   "answer": 0,
+   "explanation": "El lugar ideal es la fosa ilíaca derecha o izquierda."
+  },
+  {
+   "id": "urinario-64fd032673",
+   "page": 58,
+   "stem": "En algunos trasplantes renales, ¿qué arteria del receptor se anastomosa termino-terminal con la arteria renal del donante?",
+   "options": [
+    "A. ilíaca interna",
+    "A. ilíaca externa",
+    "A. femoral",
+    "A. mesentérica inferior",
+    "Aorta abdominal"
+   ],
+   "answer": 0,
+   "explanation": "En algunos casos se moviliza la A. ilíaca interna del receptor y se anastomosa con la A. renal del donante."
+  },
+  {
+   "id": "urinario-e4f3f55e20",
+   "page": 59,
+   "stem": "¿Por qué las mujeres son más susceptibles a la infección vesical?",
+   "options": [
+    "Por la longitud relativamente corta de su uretra",
+    "Por tener la vejiga más grande",
+    "Por la ausencia de esfínter interno",
+    "Porque su uretra deriva del mesodermo",
+    "Por la posición del riñón derecho"
+   ],
+   "answer": 0,
+   "explanation": "La uretra femenina, relativamente corta, hace a las mujeres más susceptibles a la infección vesical."
+  },
+  {
+   "id": "urinario-b0056c95ec",
+   "page": 59,
+   "stem": "¿Cómo se llama la inflamación de la vejiga urinaria?",
+   "options": [
+    "Cistitis",
+    "Pielonefritis",
+    "Uretritis",
+    "Nefritis",
+    "Litiasis"
+   ],
+   "answer": 0,
+   "explanation": "La cistitis es la inflamación de la vejiga urinaria."
+  },
+  {
+   "id": "urinario-77e5160c1e",
+   "page": 59,
+   "stem": "La pielonefritis aguda es una infección urinaria:",
+   "options": [
+    "Alta",
+    "Baja",
+    "Exclusivamente uretral",
+    "Exclusivamente vesical",
+    "Crónica siempre"
+   ],
+   "answer": 0,
+   "explanation": "Las infecciones urinarias pueden ser bajas (cistitis aguda) o altas (pielonefritis aguda)."
+  },
+  {
+   "id": "urinario-4ffb7a41b7",
+   "page": 59,
+   "stem": "¿Qué significa disuria?",
+   "options": [
+    "Dolor al orinar",
+    "Sangre en la orina",
+    "Aumento de la frecuencia miccional",
+    "Ausencia de orina",
+    "Orina turbia"
+   ],
+   "answer": 0,
+   "explanation": "La diapositiva define la disuria como dolor al orinar."
+  },
+  {
+   "id": "urinario-dd6c5a853d",
+   "page": 59,
+   "stem": "¿Cuál de las siguientes NO es una manifestación de la cistitis aguda citada en la diapositiva?",
+   "options": [
+    "Fiebre alta con dolor lumbar",
+    "Polaquiuria",
+    "Tenesmo",
+    "Urgencia miccional",
+    "Hematuria"
+   ],
+   "answer": 0,
+   "explanation": "Las manifestaciones citadas son disuria, polaquiuria, tenesmo, urgencia miccional, dolor suprapúbico o hematuria."
+  },
+  {
+   "id": "urinario-7cbfb0fdde",
+   "page": 59,
+   "stem": "Respecto a la cistitis, es correcto que:",
+   "options": [
+    "Puede ser aguda (más frecuente) o crónica",
+    "Siempre es crónica",
+    "Es una infección urinaria alta",
+    "Afecta a la pelvis renal",
+    "Es más frecuente en varones"
+   ],
+   "answer": 0,
+   "explanation": "La cistitis puede ser aguda (más frecuente) o crónica, y es una infección urinaria baja."
+  }
+ ]
+}

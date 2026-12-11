@@ -1,0 +1,2049 @@
+{
+ "topicId": "respiratorio",
+ "questions": [
+  {
+   "id": "respiratorio-e24629f361",
+   "page": 2,
+   "stem": "¿Cuál de las siguientes es una función del aparato respiratorio citada en el temario?",
+   "options": [
+    "Regulación del pH sanguíneo",
+    "Producción de bilis",
+    "Síntesis de eritropoyetina",
+    "Filtración glomerular",
+    "Absorción de nutrientes"
+   ],
+   "answer": 0,
+   "explanation": "Entre sus funciones: filtrar, calentar, humidificar y distribuir el aire, intercambio gaseoso, regulación del pH, olfato y producción del sonido."
+  },
+  {
+   "id": "respiratorio-1553ffa5e9",
+   "page": 2,
+   "stem": "¿Cuál de las siguientes estructuras pertenece al tracto respiratorio inferior?",
+   "options": [
+    "Tráquea",
+    "Laringe",
+    "Faringe",
+    "Senos paranasales",
+    "Cavidades nasales"
+   ],
+   "answer": 0,
+   "explanation": "El tracto inferior comprende tráquea, bronquios, bronquiolos, alvéolos y pulmones."
+  },
+  {
+   "id": "respiratorio-352ccc97c8",
+   "page": 2,
+   "stem": "¿Cuál de las siguientes estructuras pertenece al tracto respiratorio superior?",
+   "options": [
+    "Laringe",
+    "Tráquea",
+    "Bronquios principales",
+    "Alvéolos",
+    "Pulmones"
+   ],
+   "answer": 0,
+   "explanation": "El tracto superior incluye nariz, cavidades nasales, senos paranasales, faringe y laringe."
+  },
+  {
+   "id": "respiratorio-3874bccb20",
+   "page": 2,
+   "stem": "¿Qué patología se asocia en el temario al tracto respiratorio superior?",
+   "options": [
+    "Resfriado",
+    "Neumonía",
+    "Enfisema",
+    "EPOC",
+    "Neumotórax"
+   ],
+   "answer": 0,
+   "explanation": "La diapositiva asocia el resfriado al tracto superior y la neumonía al inferior."
+  },
+  {
+   "id": "respiratorio-6f91acd1db",
+   "page": 4,
+   "stem": "¿Cuándo comienza a dividirse el mesodermo de la placa lateral?",
+   "options": [
+    "Al final de la 3ª semana",
+    "En la 5ª semana",
+    "En la 8ª semana",
+    "Al inicio de la 2ª semana",
+    "En el 3er mes"
+   ],
+   "answer": 0,
+   "explanation": "Al final de la 3ª semana el mesodermo de la placa lateral comienza a dividirse en dos capas."
+  },
+  {
+   "id": "respiratorio-8cdd18bbc4",
+   "page": 4,
+   "stem": "La capa parietal del mesodermo de la placa lateral se denomina también:",
+   "options": [
+    "Hoja somática",
+    "Hoja esplácnica",
+    "Hoja visceral",
+    "Endodermo",
+    "Mesodermo paraxial"
+   ],
+   "answer": 0,
+   "explanation": "La capa parietal, próxima al ectodermo, es la hoja somática; la visceral, próxima al endodermo, es la hoja esplácnica."
+  },
+  {
+   "id": "respiratorio-85da74fd3a",
+   "page": 4,
+   "stem": "¿Qué forma el espacio entre las capas parietal y visceral del mesodermo de la placa lateral?",
+   "options": [
+    "La cavidad corporal primitiva",
+    "El tubo intestinal",
+    "La cavidad amniótica",
+    "El saco vitelino",
+    "El celoma extraembrionario de la placenta"
+   ],
+   "answer": 0,
+   "explanation": "El espacio que se forma entre ellas formará la cavidad corporal primitiva."
+  },
+  {
+   "id": "respiratorio-3be2ee550c",
+   "page": 4,
+   "stem": "La hoja esplácnica del mesodermo de la placa lateral se sitúa próxima al:",
+   "options": [
+    "Endodermo",
+    "Ectodermo",
+    "Amnios",
+    "Notocorda",
+    "Tubo neural"
+   ],
+   "answer": 0,
+   "explanation": "La capa visceral (hoja esplácnica) está próxima al endodermo."
+  },
+  {
+   "id": "respiratorio-35d7f011c1",
+   "page": 5,
+   "stem": "¿Qué ocurre en la 4ª semana con los pliegues laterales del embrión?",
+   "options": [
+    "Crecen hasta cerrarse formando la cavidad corporal",
+    "Se separan formando las yemas pulmonares",
+    "Desaparecen",
+    "Forman la laringe",
+    "Forman el tabique traqueoesofágico"
+   ],
+   "answer": 0,
+   "explanation": "En la 4ª semana los pliegues laterales crecen hasta cerrarse y forman la cavidad corporal; el endodermo forma el tubo intestinal."
+  },
+  {
+   "id": "respiratorio-09dc6cecaf",
+   "page": 5,
+   "stem": "Al cerrarse los pliegues laterales, el endodermo forma:",
+   "options": [
+    "El tubo intestinal",
+    "La pleura parietal",
+    "La cavidad corporal",
+    "La pared corporal",
+    "El pedículo de fijación"
+   ],
+   "answer": 0,
+   "explanation": "El endodermo se cierra para formar el tubo intestinal."
+  },
+  {
+   "id": "respiratorio-def4e26049",
+   "page": 6,
+   "stem": "¿Qué parte de la pared corporal no llega a cerrarse por completo?",
+   "options": [
+    "La zona del pedículo de fijación",
+    "La región torácica",
+    "La región cefálica",
+    "La región sacra",
+    "La región lumbar"
+   ],
+   "answer": 0,
+   "explanation": "El cierre es casi completo salvo por la parte del pedículo de fijación."
+  },
+  {
+   "id": "respiratorio-dc908c6435",
+   "page": 8,
+   "stem": "El revestimiento interno de la laringe se origina a partir del:",
+   "options": [
+    "Endodermo",
+    "Ectodermo",
+    "Mesodermo paraxial",
+    "Mesénquima del primer arco",
+    "Mesodermo somático"
+   ],
+   "answer": 0,
+   "explanation": "El revestimiento interno de la laringe procede del endodermo."
+  },
+  {
+   "id": "respiratorio-69f009406c",
+   "page": 8,
+   "stem": "Los cartílagos y músculos de la laringe derivan del mesénquima de los arcos faríngeos:",
+   "options": [
+    "Cuarto y sexto",
+    "Primero y segundo",
+    "Segundo y tercero",
+    "Tercero y cuarto",
+    "Primero y sexto"
+   ],
+   "answer": 0,
+   "explanation": "Proceden del mesénquima del cuarto y sexto arcos faríngeos."
+  },
+  {
+   "id": "respiratorio-6c4a8c2723",
+   "page": 8,
+   "stem": "¿Qué nervio inerva todos los músculos de la laringe?",
+   "options": [
+    "Nervio vago (X par)",
+    "Nervio glosofaríngeo (IX par)",
+    "Nervio hipogloso (XII par)",
+    "Nervio facial (VII par)",
+    "Nervio trigémino (V par)"
+   ],
+   "answer": 0,
+   "explanation": "Todos los músculos de la laringe están inervados por ramas del X par, el vago."
+  },
+  {
+   "id": "respiratorio-5fef913496",
+   "page": 8,
+   "stem": "¿Qué cartílagos laríngeos se citan como derivados del mesénquima de los arcos?",
+   "options": [
+    "Tiroides, cricoides y aritenoides",
+    "Hioides, estribo y yunque",
+    "Martillo, yunque y estribo",
+    "Meckel, Reichert y hioides",
+    "Costales, esternal y xifoides"
+   ],
+   "answer": 0,
+   "explanation": "El mesénquima de los arcos 4 y 6 forma los cartílagos tiroides, cricoides y aritenoides."
+  },
+  {
+   "id": "respiratorio-6977ad3f00",
+   "page": 9,
+   "stem": "¿Cuándo aparece el divertículo respiratorio (yema pulmonar)?",
+   "options": [
+    "A las 4 semanas",
+    "A las 2 semanas",
+    "A las 8 semanas",
+    "A las 16 semanas",
+    "Al 7º mes"
+   ],
+   "answer": 0,
+   "explanation": "A las 4 semanas aparece el divertículo respiratorio."
+  },
+  {
+   "id": "respiratorio-e2ebeb3713",
+   "page": 9,
+   "stem": "¿Qué estructura divide el intestino anterior en esófago y tráquea?",
+   "options": [
+    "El tabique traqueoesofágico",
+    "El tabique urorrectal",
+    "El septo transverso",
+    "El orificio laríngeo",
+    "La membrana bucofaríngea"
+   ],
+   "answer": 0,
+   "explanation": "La fusión de las crestas traqueoesofágicas forma el tabique traqueoesofágico."
+  },
+  {
+   "id": "respiratorio-2a4926720d",
+   "page": 9,
+   "stem": "Tras la división del intestino anterior, la tráquea corresponde a la porción:",
+   "options": [
+    "Ventral",
+    "Dorsal",
+    "Lateral derecha",
+    "Lateral izquierda",
+    "Caudal"
+   ],
+   "answer": 0,
+   "explanation": "El intestino anterior se divide en una porción dorsal (esófago) y otra ventral (tráquea)."
+  },
+  {
+   "id": "respiratorio-7b3714d559",
+   "page": 9,
+   "stem": "Al inicio, la yema pulmonar tiene comunicación con:",
+   "options": [
+    "El intestino anterior",
+    "El intestino medio",
+    "El saco vitelino",
+    "La alantoides",
+    "La cavidad amniótica"
+   ],
+   "answer": 0,
+   "explanation": "Al inicio la yema pulmonar comunica con el intestino anterior."
+  },
+  {
+   "id": "respiratorio-631f877683",
+   "page": 10,
+   "stem": "El epitelio que reviste la tráquea, los bronquios y los pulmones es de origen:",
+   "options": [
+    "Endodérmico",
+    "Ectodérmico",
+    "Mesodérmico somático",
+    "Mesodérmico paraxial",
+    "Neuroectodérmico"
+   ],
+   "answer": 0,
+   "explanation": "El epitelio de laringe, tráquea, bronquios y pulmones es por completo de origen endodérmico."
+  },
+  {
+   "id": "respiratorio-a69382f7a6",
+   "page": 10,
+   "stem": "Los componentes cartilaginoso, muscular y conectivo de la tráquea y pulmones derivan del:",
+   "options": [
+    "Mesodermo visceral (esplácnico) que rodea al intestino anterior",
+    "Endodermo",
+    "Ectodermo",
+    "Mesodermo somático",
+    "Mesodermo intermedio"
+   ],
+   "answer": 0,
+   "explanation": "Derivan del mesodermo visceral (hoja esplácnica) que rodea al intestino anterior."
+  },
+  {
+   "id": "respiratorio-1cb6b1bb8a",
+   "page": 10,
+   "stem": "¿Por medio de qué estructura mantiene el primordio respiratorio su comunicación con la faringe?",
+   "options": [
+    "El orificio laríngeo",
+    "Las coanas",
+    "La trompa auditiva",
+    "El tabique traqueoesofágico",
+    "Las narinas"
+   ],
+   "answer": 0,
+   "explanation": "El primordio respiratorio comunica con la faringe por el orificio laríngeo."
+  },
+  {
+   "id": "respiratorio-98863d65d0",
+   "page": 11,
+   "stem": "¿Cuántos bronquios secundarios genera el bronquio primario derecho?",
+   "options": [
+    "Tres",
+    "Dos",
+    "Cuatro",
+    "Diez",
+    "Ocho"
+   ],
+   "answer": 0,
+   "explanation": "El bronquio derecho genera tres bronquios secundarios y el izquierdo dos."
+  },
+  {
+   "id": "respiratorio-c474ed838a",
+   "page": 11,
+   "stem": "¿Cuántos bronquios segmentarios (terciarios) se forman en el pulmón izquierdo?",
+   "options": [
+    "Ocho",
+    "Diez",
+    "Dos",
+    "Tres",
+    "Doce"
+   ],
+   "answer": 0,
+   "explanation": "Se forman 10 bronquios terciarios en el pulmón derecho y 8 en el izquierdo."
+  },
+  {
+   "id": "respiratorio-5aac0d749e",
+   "page": 11,
+   "stem": "¿Cuántos bronquios segmentarios (terciarios) se forman en el pulmón derecho?",
+   "options": [
+    "Diez",
+    "Ocho",
+    "Tres",
+    "Dos",
+    "Seis"
+   ],
+   "answer": 0,
+   "explanation": "El pulmón derecho tiene 10 bronquios terciarios (segmentarios)."
+  },
+  {
+   "id": "respiratorio-2b81a6956d",
+   "page": 11,
+   "stem": "¿En qué se convierte el mesodermo que cubre el exterior del pulmón?",
+   "options": [
+    "Pleura visceral",
+    "Pleura parietal",
+    "Cavidad pleural",
+    "Diafragma",
+    "Pericardio"
+   ],
+   "answer": 0,
+   "explanation": "El mesodermo que cubre el exterior del pulmón se convierte en la pleura visceral."
+  },
+  {
+   "id": "respiratorio-ad2e40e620",
+   "page": 11,
+   "stem": "La pleura parietal procede de:",
+   "options": [
+    "La capa de mesodermo somático que cubre el interior de la pared corporal",
+    "El mesodermo que cubre el pulmón",
+    "El endodermo",
+    "El ectodermo",
+    "El mesodermo intermedio"
+   ],
+   "answer": 0,
+   "explanation": "La pleura parietal se forma a partir del mesodermo somático de la pared corporal."
+  },
+  {
+   "id": "respiratorio-8c31821436",
+   "page": 11,
+   "stem": "¿En qué semana las yemas forman los bronquios primarios derecho e izquierdo?",
+   "options": [
+    "5ª semana",
+    "3ª semana",
+    "8ª semana",
+    "16ª semana",
+    "28ª semana"
+   ],
+   "answer": 0,
+   "explanation": "En la 5ª semana cada yema forma un bronquio primario."
+  },
+  {
+   "id": "respiratorio-d69675339f",
+   "page": 12,
+   "stem": "¿Hasta qué momento se ha completado la formación de los elementos importantes del pulmón salvo los del intercambio gaseoso (fase seudoglandular)?",
+   "options": [
+    "16 semanas",
+    "4 semanas",
+    "7º mes",
+    "Nacimiento",
+    "8 semanas"
+   ],
+   "answer": 0,
+   "explanation": "A las 16 semanas ya se han formado todos los elementos importantes salvo los del intercambio de gases."
+  },
+  {
+   "id": "respiratorio-2ff46019fb",
+   "page": 12,
+   "stem": "¿Qué fase se caracteriza por la división continua de los bronquiolos hasta el 7º mes?",
+   "options": [
+    "Fase canalicular",
+    "Fase seudoglandular",
+    "Fase sacular",
+    "Fase alveolar",
+    "Fase embrionaria"
+   ],
+   "answer": 0,
+   "explanation": "Hasta el 7º mes los bronquiolos se dividen de forma continua: fase canalicular."
+  },
+  {
+   "id": "respiratorio-fe3d511438",
+   "page": 12,
+   "stem": "¿Qué células sintetizan surfactante?",
+   "options": [
+    "Neumocitos tipo II",
+    "Neumocitos tipo I",
+    "Macrófagos alveolares",
+    "Células caliciformes",
+    "Células ciliadas"
+   ],
+   "answer": 0,
+   "explanation": "Los neumocitos tipo II sintetizan surfactante."
+  },
+  {
+   "id": "respiratorio-1e0da9c39e",
+   "page": 12,
+   "stem": "¿Qué función tiene el surfactante?",
+   "options": [
+    "Disminuir la tensión superficial en la interfase alveolocapilar",
+    "Aumentar la tensión superficial",
+    "Producir moco",
+    "Transportar oxígeno",
+    "Formar la pleura"
+   ],
+   "answer": 0,
+   "explanation": "El surfactante, rico en fosfolípidos, disminuye la tensión superficial alveolocapilar."
+  },
+  {
+   "id": "respiratorio-e2de7b79c3",
+   "page": 12,
+   "stem": "¿A partir de cuándo sería posible un intercambio gaseoso adecuado?",
+   "options": [
+    "Al final del 7º mes",
+    "A las 16 semanas",
+    "A las 4 semanas",
+    "Al final del 5º mes",
+    "Solo tras el nacimiento"
+   ],
+   "answer": 0,
+   "explanation": "Al final del 7º mes sería posible garantizar un intercambio gaseoso adecuado."
+  },
+  {
+   "id": "respiratorio-9597bbe5bf",
+   "page": 12,
+   "stem": "El contacto íntimo entre neumocitos tipo I y capilares constituye:",
+   "options": [
+    "La barrera alveolocapilar",
+    "El surfactante",
+    "La pleura visceral",
+    "El saco terminal",
+    "La fase canalicular"
+   ],
+   "answer": 0,
+   "explanation": "Los neumocitos tipo I se adelgazan y los capilares protruyen: barrera alveolocapilar."
+  },
+  {
+   "id": "respiratorio-2bcd656561",
+   "page": 12,
+   "stem": "En la fase sacular, los bronquiolos terminales forman:",
+   "options": [
+    "Los sacos terminales (alvéolos primitivos)",
+    "Los bronquios segmentarios",
+    "La tráquea",
+    "Las yemas pulmonares",
+    "La pleura"
+   ],
+   "answer": 0,
+   "explanation": "Los bronquiolos terminales se dividen para constituir los sacos terminales (alveolos primitivos)."
+  },
+  {
+   "id": "respiratorio-1bd6f7c888",
+   "page": 14,
+   "stem": "¿Qué estructura del tracto respiratorio superior contiene el órgano periférico del olfato?",
+   "options": [
+    "La nariz",
+    "La laringe",
+    "La faringe",
+    "Los senos paranasales",
+    "La tráquea"
+   ],
+   "answer": 0,
+   "explanation": "La nariz es la parte superior al paladar duro y contiene el órgano periférico del olfato."
+  },
+  {
+   "id": "respiratorio-92c364f0d5",
+   "page": 14,
+   "stem": "¿Qué estructura dirige el alimento hacia el esófago junto con los músculos constrictores de la faringe?",
+   "options": [
+    "La epiglotis",
+    "Las coanas",
+    "Los cornetes",
+    "La úvula vesical",
+    "Las cuerdas vocales"
+   ],
+   "answer": 0,
+   "explanation": "Los músculos constrictores, ayudados por la epiglotis, dirigen el alimento al esófago."
+  },
+  {
+   "id": "respiratorio-936b69f0d9",
+   "page": 14,
+   "stem": "¿Qué órgano es el responsable de la voz?",
+   "options": [
+    "Laringe",
+    "Faringe",
+    "Tráquea",
+    "Nariz",
+    "Senos paranasales"
+   ],
+   "answer": 0,
+   "explanation": "La laringe es el órgano responsable de la voz."
+  },
+  {
+   "id": "respiratorio-4a4d87fe7a",
+   "page": 15,
+   "stem": "¿Cómo se llaman los pelos rígidos del vestíbulo nasal que filtran el polvo?",
+   "options": [
+    "Vibrisas",
+    "Cilios",
+    "Microvellosidades",
+    "Pestañas",
+    "Estereocilios"
+   ],
+   "answer": 0,
+   "explanation": "El vestíbulo nasal posee pelos rígidos (vibrisas) que filtran las partículas de polvo."
+  },
+  {
+   "id": "respiratorio-7f317187a9",
+   "page": 15,
+   "stem": "¿Qué limita lateralmente las narinas?",
+   "options": [
+    "Las alas de la nariz",
+    "El tabique nasal",
+    "Los cornetes",
+    "Las coanas",
+    "El dorso de la nariz"
+   ],
+   "answer": 0,
+   "explanation": "Las narinas están limitadas lateralmente por las alas de la nariz."
+  },
+  {
+   "id": "respiratorio-1722e5fa67",
+   "page": 15,
+   "stem": "El dorso de la nariz se extiende desde:",
+   "options": [
+    "La raíz de la nariz hasta el ápice",
+    "Las narinas hasta las coanas",
+    "El vómer hasta el etmoides",
+    "El ala hasta la mejilla",
+    "El ápice hasta las narinas"
+   ],
+   "answer": 0,
+   "explanation": "El dorso va desde la raíz de la nariz hasta el ápice (punta)."
+  },
+  {
+   "id": "respiratorio-d0ccd9a6d5",
+   "page": 15,
+   "stem": "¿Cuál de las siguientes NO es una función de la nariz citada en el temario?",
+   "options": [
+    "Producción de la voz",
+    "Olfacción",
+    "Filtración del polvo",
+    "Humidificación del aire inspirado",
+    "Eliminación de secreciones de los senos paranasales"
+   ],
+   "answer": 0,
+   "explanation": "Las funciones citadas son olfacción, respiración, filtración, humidificación y recepción/eliminación de secreciones."
+  },
+  {
+   "id": "respiratorio-9588f89464",
+   "page": 16,
+   "stem": "¿De qué tejidos se compone el esqueleto de la nariz?",
+   "options": [
+    "Hueso y cartílago hialino",
+    "Hueso y cartílago elástico",
+    "Solo cartílago fibroso",
+    "Solo hueso",
+    "Cartílago elástico y fibroso"
+   ],
+   "answer": 0,
+   "explanation": "El esqueleto nasal se compone de hueso y cartílago hialino."
+  },
+  {
+   "id": "respiratorio-5d4bdd10da",
+   "page": 16,
+   "stem": "¿Cuántos cartílagos principales forman la porción cartilaginosa de la nariz?",
+   "options": [
+    "Cinco",
+    "Tres",
+    "Siete",
+    "Dos",
+    "Nueve"
+   ],
+   "answer": 0,
+   "explanation": "Cinco cartílagos principales: dos laterales, dos alares y uno del septo."
+  },
+  {
+   "id": "respiratorio-79daa38c16",
+   "page": 16,
+   "stem": "¿Cuál de los siguientes forma parte de la porción ósea de la nariz?",
+   "options": [
+    "Huesos nasales",
+    "Cartílagos alares",
+    "Cartílago del septo",
+    "Cartílagos laterales",
+    "Cartílago tiroides"
+   ],
+   "answer": 0,
+   "explanation": "La porción ósea incluye huesos nasales, procesos frontales de los maxilares, porción nasal del frontal y porciones óseas del septo."
+  },
+  {
+   "id": "respiratorio-59185fc872",
+   "page": 17,
+   "stem": "¿Qué estructuras componen el tabique nasal?",
+   "options": [
+    "Lámina perpendicular del etmoides, vómer y cartílago del septo",
+    "Huesos nasales y cartílagos alares",
+    "Cornetes superior, medio e inferior",
+    "Apófisis palatina del maxilar y palatino",
+    "Esfenoides y frontal"
+   ],
+   "answer": 0,
+   "explanation": "El septo nasal está formado por la lámina perpendicular del etmoides, el vómer y el cartílago del septo."
+  },
+  {
+   "id": "respiratorio-b58beb45b8",
+   "page": 17,
+   "stem": "¿Qué función tiene el tabique nasal?",
+   "options": [
+    "Dividir la nariz en dos cavidades nasales",
+    "Separar la nariz de la boca",
+    "Filtrar el aire",
+    "Drenar los senos paranasales",
+    "Separar la nasofaringe de la orofaringe"
+   ],
+   "answer": 0,
+   "explanation": "El tabique nasal divide la nariz en dos cavidades nasales."
+  },
+  {
+   "id": "respiratorio-ba649a282a",
+   "page": 18,
+   "stem": "¿Por dónde se abren posteriormente las cavidades nasales a la nasofaringe?",
+   "options": [
+    "Por las coanas",
+    "Por las narinas",
+    "Por los meatos",
+    "Por el receso esfenoetmoidal",
+    "Por la trompa auditiva"
+   ],
+   "answer": 0,
+   "explanation": "Las cavidades nasales se abren posteriormente en la nasofaringe por las coanas."
+  },
+  {
+   "id": "respiratorio-2ed97cabe5",
+   "page": 18,
+   "stem": "¿Qué proporción de la mucosa nasal forma el área olfatoria?",
+   "options": [
+    "El tercio superior",
+    "Los dos tercios inferiores",
+    "La mitad anterior",
+    "El tercio inferior",
+    "Toda la mucosa"
+   ],
+   "answer": 0,
+   "explanation": "Los dos tercios inferiores forman el área respiratoria y el tercio superior la olfatoria."
+  },
+  {
+   "id": "respiratorio-4bd0fd7d99",
+   "page": 18,
+   "stem": "¿Cuál es la dirección correcta del aire en las fosas nasales?",
+   "options": [
+    "Narinas, vestíbulo, meatos, coanas, nasofaringe",
+    "Coanas, meatos, vestíbulo, narinas, nasofaringe",
+    "Narinas, coanas, meatos, vestíbulo, nasofaringe",
+    "Vestíbulo, narinas, coanas, meatos, nasofaringe",
+    "Narinas, meatos, vestíbulo, nasofaringe, coanas"
+   ],
+   "answer": 0,
+   "explanation": "Dirección del aire: narinas, vestíbulo, meatos, coanas, nasofaringe."
+  },
+  {
+   "id": "respiratorio-f122deecf4",
+   "page": 19,
+   "stem": "¿Por qué se hace burbujear el oxígeno suplementario a través de agua?",
+   "options": [
+    "Porque el oxígeno seco elimina agua de la mucosa y la irrita",
+    "Para enfriarlo",
+    "Para eliminar bacterias",
+    "Para aumentar su concentración",
+    "Para añadirle surfactante"
+   ],
+   "answer": 0,
+   "explanation": "El oxígeno seco elimina agua de la mucosa y produce irritación; por eso se humidifica."
+  },
+  {
+   "id": "respiratorio-183a8d3a21",
+   "page": 19,
+   "stem": "La mucosa respiratoria que tapiza el árbol respiratorio está cubierta de:",
+   "options": [
+    "Moco",
+    "Surfactante",
+    "Queratina",
+    "Líquido pleural",
+    "Esmalte"
+   ],
+   "answer": 0,
+   "explanation": "La mucosa respiratoria está cubierta de moco."
+  },
+  {
+   "id": "respiratorio-1384d4b1cf",
+   "page": 21,
+   "stem": "¿Qué elementos forman la pared inferior de las cavidades nasales?",
+   "options": [
+    "Apófisis palatina del maxilar y lámina horizontal del palatino",
+    "Lámina cribosa del etmoides",
+    "Vómer y cartílago del septo",
+    "Huesos nasales",
+    "Cornete nasal inferior"
+   ],
+   "answer": 0,
+   "explanation": "La pared inferior la forman la apófisis palatina del maxilar y la lámina horizontal del palatino."
+  },
+  {
+   "id": "respiratorio-3c764be67e",
+   "page": 21,
+   "stem": "¿Qué estructura ósea de la pared superior de las cavidades nasales pertenece al etmoides?",
+   "options": [
+    "Lámina cribosa",
+    "Lámina perpendicular",
+    "Cornete inferior",
+    "Apófisis pterigoides",
+    "Lámina horizontal"
+   ],
+   "answer": 0,
+   "explanation": "La pared superior incluye la lámina cribosa del etmoides, además de huesos nasales, espina nasal del frontal y cuerpo del esfenoides."
+  },
+  {
+   "id": "respiratorio-583a23c2c4",
+   "page": 21,
+   "stem": "¿Qué estructura forma la pared medial de las cavidades nasales?",
+   "options": [
+    "El tabique nasal",
+    "El cornete nasal inferior",
+    "La lámina cribosa",
+    "La apófisis palatina",
+    "El hueso lagrimal"
+   ],
+   "answer": 0,
+   "explanation": "La pared medial es el tabique: vómer, lámina perpendicular del etmoides y cartílago del tabique."
+  },
+  {
+   "id": "respiratorio-cc1a699885",
+   "page": 21,
+   "stem": "¿Cuál de los siguientes forma parte de la pared lateral de las cavidades nasales?",
+   "options": [
+    "Cornete nasal inferior",
+    "Vómer",
+    "Lámina cribosa del etmoides",
+    "Huesos nasales",
+    "Lámina horizontal del palatino"
+   ],
+   "answer": 0,
+   "explanation": "La pared lateral incluye maxilar, lagrimal, etmoides con sus cornetes superior y medio, palatino, pterigoides y cornete inferior."
+  },
+  {
+   "id": "respiratorio-fd29d1cadf",
+   "page": 21,
+   "stem": "¿Qué forma la abertura posterior de las cavidades nasales?",
+   "options": [
+    "Las coanas",
+    "Las narinas",
+    "Los meatos",
+    "El receso esfenoetmoidal",
+    "El vestíbulo"
+   ],
+   "answer": 0,
+   "explanation": "La abertura anterior son las narinas y la posterior las coanas."
+  },
+  {
+   "id": "respiratorio-63f49e946f",
+   "page": 22,
+   "stem": "¿Para qué sirven los cornetes nasales?",
+   "options": [
+    "Aumentan la superficie mucosa para calentar y humidificar el aire",
+    "Producen surfactante",
+    "Separan las dos cavidades nasales",
+    "Drenan las lágrimas",
+    "Inervan la mucosa olfatoria"
+   ],
+   "answer": 0,
+   "explanation": "Los cornetes aumentan la superficie mucosa y la eficiencia para calentar y humidificar el aire."
+  },
+  {
+   "id": "respiratorio-917e5369a4",
+   "page": 22,
+   "stem": "¿En cuántos espacios dividen los cornetes la cavidad nasal?",
+   "options": [
+    "Cinco",
+    "Tres",
+    "Dos",
+    "Cuatro",
+    "Seis"
+   ],
+   "answer": 0,
+   "explanation": "Cinco espacios: receso esfenoetmoidal, meatos superior, medio e inferior y meato nasal común."
+  },
+  {
+   "id": "respiratorio-19a7cadcb9",
+   "page": 22,
+   "stem": "¿Qué espacio se sitúa por encima del cornete superior?",
+   "options": [
+    "Receso esfenoetmoidal",
+    "Meato medio",
+    "Meato inferior",
+    "Meato común",
+    "Vestíbulo nasal"
+   ],
+   "answer": 0,
+   "explanation": "El receso esfenoetmoidal está por encima del cornete superior."
+  },
+  {
+   "id": "respiratorio-58ac099260",
+   "page": 22,
+   "stem": "¿Qué meato queda por debajo del cornete inferior?",
+   "options": [
+    "Meato inferior",
+    "Meato medio",
+    "Meato superior",
+    "Receso esfenoetmoidal",
+    "Coana"
+   ],
+   "answer": 0,
+   "explanation": "Cada meato se sitúa bajo su cornete: el meato inferior bajo el cornete inferior."
+  },
+  {
+   "id": "respiratorio-2c801373ce",
+   "page": 23,
+   "stem": "¿Dónde vierten su secreción los senos paranasales?",
+   "options": [
+    "En los meatos de las cavidades nasales",
+    "En la nasofaringe directamente",
+    "En la orofaringe",
+    "En la laringe",
+    "En el conducto nasolagrimal"
+   ],
+   "answer": 0,
+   "explanation": "Los senos paranasales vierten su secreción hacia los meatos."
+  },
+  {
+   "id": "respiratorio-2bc1609001",
+   "page": 23,
+   "stem": "¿Cuál de los siguientes NO es un seno paranasal?",
+   "options": [
+    "Seno temporal",
+    "Seno frontal",
+    "Seno maxilar",
+    "Seno esfenoidal",
+    "Celdillas etmoidales"
+   ],
+   "answer": 0,
+   "explanation": "Los senos paranasales son frontal, maxilar, esfenoidal y celdillas etmoidales."
+  },
+  {
+   "id": "respiratorio-5d29a01530",
+   "page": 23,
+   "stem": "Los senos paranasales son cavidades:",
+   "options": [
+    "Llenas de aire y revestidas de mucosa, dentro de huesos del cráneo o la cara",
+    "Llenas de líquido cefalorraquídeo",
+    "Rellenas de médula ósea",
+    "Llenas de linfa",
+    "Musculares"
+   ],
+   "answer": 0,
+   "explanation": "Son cavidades con aire, revestidas de mucosa, dentro de huesos del cráneo o de la cara."
+  },
+  {
+   "id": "respiratorio-2625c1e851",
+   "page": 24,
+   "stem": "¿Cómo se llama la inflamación de los senos paranasales mencionada en la diapositiva?",
+   "options": [
+    "Sinusitis",
+    "Rinitis",
+    "Faringitis",
+    "Laringitis",
+    "Otitis"
+   ],
+   "answer": 0,
+   "explanation": "La diapositiva de senos paranasales menciona la sinusitis."
+  },
+  {
+   "id": "respiratorio-3581cb69be",
+   "page": 26,
+   "stem": "¿De qué arteria procede la arteria esfenopalatina?",
+   "options": [
+    "Arteria maxilar",
+    "Arteria oftálmica",
+    "Arteria facial",
+    "Arteria carótida interna directamente",
+    "Arteria tiroidea superior"
+   ],
+   "answer": 0,
+   "explanation": "La A. esfenopalatina procede de la A. maxilar, rama de la carótida externa."
+  },
+  {
+   "id": "respiratorio-c823599297",
+   "page": 26,
+   "stem": "Las arterias etmoidales anterior y posterior proceden de:",
+   "options": [
+    "Arteria oftálmica (carótida interna)",
+    "Arteria maxilar (carótida externa)",
+    "Arteria facial",
+    "Arteria palatina mayor",
+    "Arteria lingual"
+   ],
+   "answer": 0,
+   "explanation": "Las A. etmoidales anterior y posterior son ramas de la A. oftálmica, de la carótida interna."
+  },
+  {
+   "id": "respiratorio-8c132349db",
+   "page": 26,
+   "stem": "¿Qué cuadro clínico se relaciona con la zona de anastomosis de las arterias del septo?",
+   "options": [
+    "Epistaxis",
+    "Sinusitis",
+    "Rinitis",
+    "Amigdalitis",
+    "Neumotórax"
+   ],
+   "answer": 0,
+   "explanation": "La diapositiva relaciona la zona de anastomosis de las arterias del septo con la epistaxis."
+  },
+  {
+   "id": "respiratorio-0b6f892c6a",
+   "page": 26,
+   "stem": "¿De qué arteria procede la arteria palatina mayor?",
+   "options": [
+    "Arteria maxilar",
+    "Arteria oftálmica",
+    "Arteria etmoidal anterior",
+    "Arteria carótida interna",
+    "Arteria facial"
+   ],
+   "answer": 0,
+   "explanation": "La A. palatina mayor procede de la A. maxilar (carótida externa)."
+  },
+  {
+   "id": "respiratorio-651c59929e",
+   "page": 27,
+   "stem": "La sangre venosa de la nariz drena principalmente en:",
+   "options": [
+    "La vena facial",
+    "La vena yugular interna directamente",
+    "La vena oftálmica exclusivamente",
+    "La vena subclavia",
+    "La vena maxilar"
+   ],
+   "answer": 0,
+   "explanation": "Drena principalmente en la vena facial, a través de las venas angular y nasal lateral."
+  },
+  {
+   "id": "respiratorio-da2268326c",
+   "page": 27,
+   "stem": "¿Qué función se atribuye al plexo venoso submucoso nasal?",
+   "options": [
+    "Sistema termorregulador: calienta el aire antes de llegar a los pulmones",
+    "Producir moco",
+    "Filtrar el polvo",
+    "Inervar la mucosa",
+    "Producir surfactante"
+   ],
+   "answer": 0,
+   "explanation": "El plexo venoso submucoso actúa como sistema termorregulador y calienta el aire."
+  },
+  {
+   "id": "respiratorio-919fa62e27",
+   "page": 28,
+   "stem": "¿Qué nervio inerva la porción posteroinferior de la mucosa nasal?",
+   "options": [
+    "Nervio maxilar (NC V2)",
+    "Nervio oftálmico (NC V1)",
+    "Nervio olfatorio (NC I)",
+    "Nervio facial (NC VII)",
+    "Nervio mandibular (NC V3)"
+   ],
+   "answer": 0,
+   "explanation": "La porción posteroinferior está inervada por el nervio maxilar (V2)."
+  },
+  {
+   "id": "respiratorio-bb8ff3a617",
+   "page": 28,
+   "stem": "¿Qué nervio inerva la porción anterosuperior de la mucosa nasal?",
+   "options": [
+    "Nervio oftálmico (NC V1)",
+    "Nervio maxilar (NC V2)",
+    "Nervio olfatorio (NC I)",
+    "Nervio vago (NC X)",
+    "Nervio glosofaríngeo (NC IX)"
+   ],
+   "answer": 0,
+   "explanation": "La porción anterosuperior la inerva el nervio oftálmico (V1)."
+  },
+  {
+   "id": "respiratorio-e0dd559c36",
+   "page": 28,
+   "stem": "¿Qué estructura atraviesan las prolongaciones del nervio olfatorio?",
+   "options": [
+    "La lámina cribosa",
+    "El agujero redondo",
+    "La fisura orbitaria superior",
+    "El conducto óptico",
+    "El agujero oval"
+   ],
+   "answer": 0,
+   "explanation": "Las prolongaciones del nervio olfatorio atraviesan la lámina cribosa y terminan en el bulbo olfatorio."
+  },
+  {
+   "id": "respiratorio-d41f355330",
+   "page": 28,
+   "stem": "Los nervios oftálmico y maxilar son ramas del:",
+   "options": [
+    "Nervio trigémino (NC V)",
+    "Nervio facial (NC VII)",
+    "Nervio vago (NC X)",
+    "Nervio olfatorio (NC I)",
+    "Nervio glosofaríngeo (NC IX)"
+   ],
+   "answer": 0,
+   "explanation": "V1 y V2 son ramas del nervio trigémino."
+  },
+  {
+   "id": "respiratorio-b33f34450f",
+   "page": 29,
+   "stem": "¿Qué porción de la faringe se sitúa posterior a la nariz y superior al paladar blando?",
+   "options": [
+    "Nasofaringe",
+    "Orofaringe",
+    "Laringofaringe",
+    "Hipofaringe esofágica",
+    "Vestíbulo laríngeo"
+   ],
+   "answer": 0,
+   "explanation": "La nasofaringe es posterior a la nariz y superior al paladar blando."
+  },
+  {
+   "id": "respiratorio-8d11196146",
+   "page": 29,
+   "stem": "¿Qué porción de la faringe es posterior a la laringe?",
+   "options": [
+    "Laringofaringe",
+    "Nasofaringe",
+    "Orofaringe",
+    "Rinofaringe",
+    "Bucofaringe"
+   ],
+   "answer": 0,
+   "explanation": "La laringofaringe se sitúa posterior a la laringe."
+  },
+  {
+   "id": "respiratorio-ac98daf34c",
+   "page": 29,
+   "stem": "La faringe es:",
+   "options": [
+    "Lugar de paso común para los tractos respiratorio y digestivo",
+    "Exclusivamente respiratoria",
+    "Exclusivamente digestiva",
+    "Parte del tracto respiratorio inferior",
+    "Un seno paranasal"
+   ],
+   "answer": 0,
+   "explanation": "La faringe es lugar de paso común para los tractos respiratorio y digestivo."
+  },
+  {
+   "id": "respiratorio-981463eb6a",
+   "page": 30,
+   "stem": "¿Dónde se encuentra la amígdala faríngea («vegetaciones»)?",
+   "options": [
+    "En el techo y la pared posterior de la nasofaringe",
+    "Entre los arcos palatinos",
+    "En la laringofaringe",
+    "En la base de la lengua",
+    "En el vestíbulo laríngeo"
+   ],
+   "answer": 0,
+   "explanation": "La tonsila faríngea está en la mucosa del techo y pared posterior de la nasofaringe."
+  },
+  {
+   "id": "respiratorio-36a3c9d075",
+   "page": 30,
+   "stem": "¿Qué conecta la trompa auditiva (de Eustaquio)?",
+   "options": [
+    "El oído medio con la nasofaringe",
+    "El oído interno con la orofaringe",
+    "La nariz con los senos paranasales",
+    "La laringe con la tráquea",
+    "El ojo con la nariz"
+   ],
+   "answer": 0,
+   "explanation": "La trompa auditiva conecta el oído medio con la nasofaringe."
+  },
+  {
+   "id": "respiratorio-c3b90b8f3e",
+   "page": 30,
+   "stem": "¿Por qué una inflamación de la nasofaringe puede producir infecciones del oído medio?",
+   "options": [
+    "Porque comparten el revestimiento a través de la trompa auditiva",
+    "Porque comparten irrigación con la carótida interna",
+    "Porque el oído medio drena en la laringe",
+    "Por la lámina cribosa",
+    "Por las coanas"
+   ],
+   "answer": 0,
+   "explanation": "Dado que el revestimiento es común, una inflamación de la nasofaringe puede infectar el oído medio."
+  },
+  {
+   "id": "respiratorio-34b1ae5965",
+   "page": 30,
+   "stem": "¿Qué función tiene la nasofaringe?",
+   "options": [
+    "Respiratoria",
+    "Digestiva",
+    "Fonatoria",
+    "Olfatoria exclusivamente",
+    "Endocrina"
+   ],
+   "answer": 0,
+   "explanation": "La nasofaringe tiene una función respiratoria."
+  },
+  {
+   "id": "respiratorio-bd3970ce66",
+   "page": 31,
+   "stem": "¿Dónde se sitúan las amígdalas palatinas?",
+   "options": [
+    "A cada lado de la bucofaringe, entre los arcos palatinos",
+    "En el techo de la nasofaringe",
+    "En la laringofaringe",
+    "En los senos paranasales",
+    "En el vestíbulo nasal"
+   ],
+   "answer": 0,
+   "explanation": "Las amígdalas palatinas («anginas») están a cada lado de la bucofaringe, entre los arcos palatinos."
+  },
+  {
+   "id": "respiratorio-1982d6044d",
+   "page": 31,
+   "stem": "¿Qué función tiene la bucofaringe (orofaringe)?",
+   "options": [
+    "Digestiva",
+    "Respiratoria exclusiva",
+    "Fonatoria",
+    "Olfatoria",
+    "Termorreguladora"
+   ],
+   "answer": 0,
+   "explanation": "La bucofaringe tiene una función digestiva."
+  },
+  {
+   "id": "respiratorio-22638115e6",
+   "page": 32,
+   "stem": "¿A través de qué se comunica la laringofaringe con la laringe?",
+   "options": [
+    "La entrada de la laringe, en su pared anterior",
+    "Las coanas",
+    "La trompa auditiva",
+    "El istmo de las fauces",
+    "El orificio esofágico"
+   ],
+   "answer": 0,
+   "explanation": "La laringofaringe comunica con la laringe a través de la entrada de la laringe, en su pared anterior."
+  },
+  {
+   "id": "respiratorio-42aa6cefa4",
+   "page": 33,
+   "stem": "¿Entre qué vértebras se localiza la laringe?",
+   "options": [
+    "C3 y C6",
+    "C1 y C2",
+    "C6 y T1",
+    "T4 y T5",
+    "C7 y T2"
+   ],
+   "answer": 0,
+   "explanation": "La laringe se localiza entre C3 y C6."
+  },
+  {
+   "id": "respiratorio-797692a6e5",
+   "page": 33,
+   "stem": "La laringe se extiende desde:",
+   "options": [
+    "El hueso hioides hasta el extremo superior de la tráquea",
+    "Las coanas hasta el hioides",
+    "La epiglotis hasta la carina",
+    "C6 hasta T4",
+    "El paladar blando hasta el esófago"
+   ],
+   "answer": 0,
+   "explanation": "Desde el hueso hioides al extremo superior de la tráquea."
+  },
+  {
+   "id": "respiratorio-b3ab6ea402",
+   "page": 33,
+   "stem": "¿Cuál de las siguientes es una función de la laringe?",
+   "options": [
+    "Proporcionar un mecanismo para sellar temporalmente la vía aérea",
+    "Producir surfactante",
+    "Humidificar el aire",
+    "Captar olores",
+    "Intercambio gaseoso"
+   ],
+   "answer": 0,
+   "explanation": "La laringe dirige el aire, actúa como «válvula» que sella temporalmente la vía y produce la voz."
+  },
+  {
+   "id": "respiratorio-d27003ed8c",
+   "page": 34,
+   "stem": "¿Cuántos cartílagos componen la laringe?",
+   "options": [
+    "Nueve",
+    "Seis",
+    "Tres",
+    "Doce",
+    "Cinco"
+   ],
+   "answer": 0,
+   "explanation": "La laringe se compone de nueve cartílagos."
+  },
+  {
+   "id": "respiratorio-0afce4263d",
+   "page": 34,
+   "stem": "¿Cuál de los siguientes cartílagos laríngeos es impar?",
+   "options": [
+    "Cricoides",
+    "Aritenoides",
+    "Corniculado",
+    "Cuneiforme",
+    "Ninguno"
+   ],
+   "answer": 0,
+   "explanation": "Impares: tiroides, cricoides y epiglótico; pares: aritenoides, corniculados y cuneiformes."
+  },
+  {
+   "id": "respiratorio-7f676e7b06",
+   "page": 34,
+   "stem": "¿Cuál de los siguientes cartílagos laríngeos es par?",
+   "options": [
+    "Aritenoides",
+    "Tiroides",
+    "Cricoides",
+    "Epiglótico",
+    "Hioides"
+   ],
+   "answer": 0,
+   "explanation": "Los aritenoides, corniculados y cuneiformes son pares."
+  },
+  {
+   "id": "respiratorio-6aee2540a1",
+   "page": 35,
+   "stem": "¿Dónde se inserta posteriormente el ligamento vocal?",
+   "options": [
+    "En la apófisis vocal del cartílago aritenoides",
+    "En el cartílago cricoides",
+    "En la epiglotis",
+    "En el hueso hioides",
+    "En el cartílago corniculado"
+   ],
+   "answer": 0,
+   "explanation": "La apófisis vocal del aritenoides proporciona la inserción posterior del ligamento vocal."
+  },
+  {
+   "id": "respiratorio-fe304247a5",
+   "page": 35,
+   "stem": "Los ligamentos vocales son el borde superior libre engrosado de:",
+   "options": [
+    "El cono elástico (membrana cricovocal)",
+    "La membrana tirohioidea",
+    "El ligamento cricotraqueal",
+    "La membrana cuadrangular",
+    "La epiglotis"
+   ],
+   "answer": 0,
+   "explanation": "Son el borde superior libre engrosado del cono elástico o membrana cricovocal."
+  },
+  {
+   "id": "respiratorio-57d5bda635",
+   "page": 35,
+   "stem": "¿Qué músculos se insertan en la apófisis muscular del aritenoides?",
+   "options": [
+    "Cricoaritenoideos posterior y lateral",
+    "Cricotiroideos",
+    "Tirohioideos",
+    "Esternotiroideos",
+    "Constrictores de la faringe"
+   ],
+   "answer": 0,
+   "explanation": "La apófisis muscular actúa como palanca para los Mm. cricoaritenoideos posterior y lateral."
+  },
+  {
+   "id": "respiratorio-9eab9b25f7",
+   "page": 35,
+   "stem": "Anteriormente, los ligamentos vocales se fijan en:",
+   "options": [
+    "La unión de las láminas del cartílago tiroides",
+    "El cricoides",
+    "La epiglotis",
+    "El hioides",
+    "El primer anillo traqueal"
+   ],
+   "answer": 0,
+   "explanation": "Se extienden desde la unión de las láminas del tiroides hasta la apófisis vocal del aritenoides."
+  },
+  {
+   "id": "respiratorio-d8b1ed61d1",
+   "page": 36,
+   "stem": "¿Qué músculos mueven la laringe como un todo?",
+   "options": [
+    "Músculos extrínsecos (infrahioideos y suprahioideos)",
+    "Músculos intrínsecos",
+    "Músculos cricoaritenoideos",
+    "Músculos tiroaritenoideos",
+    "Músculos cricotiroideos"
+   ],
+   "answer": 0,
+   "explanation": "Los músculos laríngeos extrínsecos (infra y suprahioideos) mueven la laringe como un todo."
+  },
+  {
+   "id": "respiratorio-50f7b2d6a1",
+   "page": 36,
+   "stem": "¿Qué músculos actúan como tensores de los pliegues vocales?",
+   "options": [
+    "Cricotiroideos",
+    "Tiroaritenoideos",
+    "Cricoaritenoideos",
+    "Suprahioideos",
+    "Infrahioideos"
+   ],
+   "answer": 0,
+   "explanation": "Los cricotiroideos son tensores; los tiroaritenoideos, relajadores."
+  },
+  {
+   "id": "respiratorio-07868f12a2",
+   "page": 36,
+   "stem": "¿Qué músculos actúan como relajadores de los pliegues vocales?",
+   "options": [
+    "Tiroaritenoideos",
+    "Cricotiroideos",
+    "Cricoaritenoideos",
+    "Infrahioideos",
+    "Esternocleidomastoideos"
+   ],
+   "answer": 0,
+   "explanation": "Los músculos tiroaritenoideos son relajadores."
+  },
+  {
+   "id": "respiratorio-2240804a38",
+   "page": 36,
+   "stem": "Los músculos cricoaritenoideos actúan como:",
+   "options": [
+    "Aductores, abductores y esfínteres",
+    "Tensores",
+    "Relajadores",
+    "Elevadores de la laringe",
+    "Depresores de la laringe"
+   ],
+   "answer": 0,
+   "explanation": "Los cricoaritenoideos actúan como aductores y abductores y como esfínteres."
+  },
+  {
+   "id": "respiratorio-05c6cb06a8",
+   "page": 37,
+   "stem": "¿Qué espacio de la cavidad laríngea se sitúa entre los pliegues vestibulares y los vocales?",
+   "options": [
+    "Ventrículos laríngeos",
+    "Vestíbulo laríngeo",
+    "Cavidad infraglótica",
+    "Tráquea",
+    "Laringofaringe"
+   ],
+   "answer": 0,
+   "explanation": "Los ventrículos laríngeos forman la porción media de la cavidad laríngea."
+  },
+  {
+   "id": "respiratorio-6ae0cc26c3",
+   "page": 37,
+   "stem": "¿Qué porción de la cavidad laríngea continúa con la tráquea?",
+   "options": [
+    "Cavidad infraglótica",
+    "Vestíbulo laríngeo",
+    "Ventrículos laríngeos",
+    "Laringofaringe",
+    "Glotis"
+   ],
+   "answer": 0,
+   "explanation": "La cavidad infraglótica es la porción inferior que se continúa con la tráquea."
+  },
+  {
+   "id": "respiratorio-481f6e3624",
+   "page": 38,
+   "stem": "¿Qué comprende la glotis?",
+   "options": [
+    "Pliegues y apófisis vocales junto con la hendidura glótica",
+    "Pliegues vestibulares y epiglotis",
+    "El vestíbulo laríngeo",
+    "La cavidad infraglótica",
+    "Los cartílagos cuneiformes"
+   ],
+   "answer": 0,
+   "explanation": "La glotis comprende pliegues y apófisis vocales y la hendidura glótica."
+  },
+  {
+   "id": "respiratorio-ac5f55c361",
+   "page": 38,
+   "stem": "¿Qué función tienen los pliegues vestibulares?",
+   "options": [
+    "Protección; participan poco o nada en la fonación",
+    "Son los principales productores del sonido",
+    "Tensan las cuerdas vocales",
+    "Producen moco",
+    "Sellan el esófago"
+   ],
+   "answer": 0,
+   "explanation": "Los pliegues vestibulares participan poco o nada en la fonación; su función es de protección."
+  },
+  {
+   "id": "respiratorio-35035f20fe",
+   "page": 38,
+   "stem": "¿Cuándo producen vibraciones audibles los pliegues vocales?",
+   "options": [
+    "Cuando sus bordes libres se acercan mucho sin juntarse y el aire es espirado de forma intermitente",
+    "Cuando se separan al máximo",
+    "Cuando se juntan completamente",
+    "Durante la inspiración forzada",
+    "Cuando se relaja el cricotiroideo"
+   ],
+   "answer": 0,
+   "explanation": "Vibran cuando sus bordes se acercan mucho (sin juntarse) y el aire se espira de forma intermitente y forzada."
+  },
+  {
+   "id": "respiratorio-45c27db872",
+   "page": 40,
+   "stem": "Según la diapositiva, ¿de qué arteria procede la arteria laríngea superior?",
+   "options": [
+    "A. carótida externa",
+    "A. carótida interna",
+    "A. vertebral",
+    "A. subclavia",
+    "A. pulmonar"
+   ],
+   "answer": 0,
+   "explanation": "La A. laríngea superior es rama de la A. tiroidea superior, que procede de la A. carótida externa; la A. laríngea inferior procede de la A. tiroidea inferior (tronco tirocervical, A. subclavia)."
+  },
+  {
+   "id": "respiratorio-b82f49a8af",
+   "page": 41,
+   "stem": "¿Qué nervio laríngeo rodea el arco de la aorta?",
+   "options": [
+    "Nervio laríngeo recurrente izquierdo",
+    "Nervio laríngeo recurrente derecho",
+    "Nervio laríngeo superior",
+    "Ramo interno del laríngeo superior",
+    "Nervio laríngeo externo"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra el N. laríngeo recurrente izquierdo junto al arco de la aorta."
+  },
+  {
+   "id": "respiratorio-005bd170f1",
+   "page": 41,
+   "stem": "¿Qué nervio laríngeo inerva el músculo cricotiroideo?",
+   "options": [
+    "Ramo externo del N. laríngeo superior",
+    "Ramo interno del N. laríngeo superior",
+    "N. laríngeo recurrente",
+    "N. hipogloso",
+    "N. glosofaríngeo"
+   ],
+   "answer": 0,
+   "explanation": "En la lámina, el N. laríngeo externo (ramo externo del superior) llega al cricotiroideo."
+  },
+  {
+   "id": "respiratorio-07b433acb5",
+   "page": 41,
+   "stem": "¿A qué ganglios drena la linfa de la laringe según la lámina?",
+   "options": [
+    "Nódulos linfáticos cervicales profundos superiores e inferiores",
+    "Nódulos axilares",
+    "Nódulos inguinales",
+    "Nódulos mediastínicos posteriores exclusivamente",
+    "Nódulos submentonianos exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "La lámina destaca los nódulos cervicales profundos superiores e inferiores (además de pre y paratraqueales)."
+  },
+  {
+   "id": "respiratorio-5cc1b6deba",
+   "page": 41,
+   "stem": "Los nervios laríngeos superior y recurrente son ramas del:",
+   "options": [
+    "Nervio vago (NC X)",
+    "Nervio glosofaríngeo (NC IX)",
+    "Nervio hipogloso (NC XII)",
+    "Nervio frénico",
+    "Nervio accesorio (NC XI)"
+   ],
+   "answer": 0,
+   "explanation": "Ambos nervios laríngeos son ramas del vago (NC X)."
+  },
+  {
+   "id": "respiratorio-0821636056",
+   "page": 43,
+   "stem": "¿Qué estructura transporta el aire desde la faringe a los bronquios?",
+   "options": [
+    "La tráquea",
+    "La laringofaringe",
+    "Los bronquiolos",
+    "El esófago",
+    "Las coanas"
+   ],
+   "answer": 0,
+   "explanation": "La tráquea es un tubo fibrocartilaginoso que permite el paso del aire desde la faringe a los bronquios."
+  },
+  {
+   "id": "respiratorio-60ff62d784",
+   "page": 43,
+   "stem": "La tráquea es un tubo:",
+   "options": [
+    "Fibrocartilaginoso formado por arcos cartilaginosos",
+    "Muscular liso sin cartílago",
+    "Óseo",
+    "Fibroso sin cartílago",
+    "Elástico sin anillos"
+   ],
+   "answer": 0,
+   "explanation": "La tráquea es un tubo fibrocartilaginoso formado por arcos cartilaginosos."
+  },
+  {
+   "id": "respiratorio-f80f4b4c12",
+   "page": 44,
+   "stem": "¿A qué nivel termina la tráquea?",
+   "options": [
+    "Ángulo del esternón o disco T4-T5",
+    "C6",
+    "C3",
+    "T10",
+    "L1"
+   ],
+   "answer": 0,
+   "explanation": "Termina a la altura del ángulo del esternón o el disco T4-T5, donde se divide en los bronquios principales."
+  },
+  {
+   "id": "respiratorio-3026880ef8",
+   "page": 44,
+   "stem": "¿A qué nivel vertebral comienza la tráquea?",
+   "options": [
+    "C6",
+    "C3",
+    "T1",
+    "T4",
+    "C1"
+   ],
+   "answer": 0,
+   "explanation": "La tráquea se extiende desde el extremo inferior de la laringe, en C6."
+  },
+  {
+   "id": "respiratorio-0fe8e25f1f",
+   "page": 44,
+   "stem": "Los cartílagos traqueales son:",
+   "options": [
+    "Incompletos posteriormente",
+    "Anillos completos",
+    "Incompletos anteriormente",
+    "Elásticos",
+    "Óseos"
+   ],
+   "answer": 0,
+   "explanation": "Los cartílagos traqueales son incompletos posteriormente."
+  },
+  {
+   "id": "respiratorio-a7d4b76e7d",
+   "page": 44,
+   "stem": "¿Hacia dónde propulsa el epitelio traqueal el moco cargado de desechos?",
+   "options": [
+    "Hacia la faringe",
+    "Hacia los alvéolos",
+    "Hacia el esófago directamente",
+    "Hacia la pleura",
+    "Hacia los bronquiolos"
+   ],
+   "answer": 0,
+   "explanation": "El epitelio propulsa el moco hacia la faringe para su expulsión."
+  },
+  {
+   "id": "respiratorio-b759aa418b",
+   "page": 45,
+   "stem": "Respecto al bronquio principal derecho, es correcto que:",
+   "options": [
+    "Es más vertical y corto que el izquierdo",
+    "Es más horizontal y largo que el izquierdo",
+    "Tiene dos bronquios lobulares",
+    "Termina en T10",
+    "Tiene ocho bronquios segmentarios"
+   ],
+   "answer": 0,
+   "explanation": "El bronquio principal derecho es más vertical y corto que el izquierdo."
+  },
+  {
+   "id": "respiratorio-bdb4e12c2a",
+   "page": 45,
+   "stem": "¿Cuántos bronquios lobulares tiene el pulmón izquierdo?",
+   "options": [
+    "Dos",
+    "Tres",
+    "Uno",
+    "Cuatro",
+    "Diez"
+   ],
+   "answer": 0,
+   "explanation": "Bronquios lobulares: dos en el izquierdo y tres en el derecho."
+  },
+  {
+   "id": "respiratorio-152a8647fd",
+   "page": 45,
+   "stem": "¿Cuál es la unidad estructural básica de intercambio de gases en el pulmón?",
+   "options": [
+    "El alvéolo pulmonar",
+    "El bronquiolo terminal",
+    "El bronquio segmentario",
+    "El conducto alveolar",
+    "El bronquio lobular"
+   ],
+   "answer": 0,
+   "explanation": "Los alvéolos pulmonares son la unidad estructural básica de intercambio gaseoso."
+  },
+  {
+   "id": "respiratorio-9c06649212",
+   "page": 45,
+   "stem": "¿Qué estructura sigue a los bronquiolos terminales en el árbol bronquial?",
+   "options": [
+    "Bronquiolos respiratorios",
+    "Bronquios segmentarios",
+    "Bronquiolos de conducción",
+    "Bronquios lobulares",
+    "Sacos alveolares"
+   ],
+   "answer": 0,
+   "explanation": "Orden: bronquiolos de conducción, terminales, respiratorios, conductos alveolares, sacos alveolares, alvéolos."
+  },
+  {
+   "id": "respiratorio-d2ea69de1d",
+   "page": 45,
+   "stem": "¿A qué nivel se bifurca la tráquea en bronquios principales?",
+   "options": [
+    "Ángulo del esternón",
+    "Cartílago cricoides",
+    "Apófisis xifoides",
+    "Hueso hioides",
+    "Clavícula"
+   ],
+   "answer": 0,
+   "explanation": "La tráquea se bifurca a nivel del ángulo del esternón."
+  },
+  {
+   "id": "respiratorio-4cb692ebd0",
+   "page": 47,
+   "stem": "¿Qué efecto tiene la estimulación parasimpática en el árbol bronquial?",
+   "options": [
+    "Broncoconstricción y aumento de la secreción",
+    "Broncodilatación y secreción reducida",
+    "Broncodilatación y aumento de la secreción",
+    "Broncoconstricción y secreción reducida",
+    "Ningún efecto"
+   ],
+   "answer": 0,
+   "explanation": "La división parasimpática produce broncoconstricción y aumenta la secreción."
+  },
+  {
+   "id": "respiratorio-1eefcc1a23",
+   "page": 47,
+   "stem": "¿Qué efecto tiene la estimulación simpática en el árbol bronquial?",
+   "options": [
+    "Broncodilatación y secreción reducida",
+    "Broncoconstricción y aumento de la secreción",
+    "Broncoconstricción y secreción reducida",
+    "Broncodilatación y aumento de la secreción",
+    "Edema bronquial"
+   ],
+   "answer": 0,
+   "explanation": "La división simpática produce broncodilatación y reduce la secreción."
+  },
+  {
+   "id": "respiratorio-5a6045db03",
+   "page": 47,
+   "stem": "¿Qué receptores median la dilatación de los bronquiolos pulmonares?",
+   "options": [
+    "Receptores β2-adrenérgicos",
+    "Receptores α1-adrenérgicos",
+    "Receptores β1-adrenérgicos",
+    "Receptores muscarínicos",
+    "Receptores nicotínicos"
+   ],
+   "answer": 0,
+   "explanation": "La estimulación de los receptores β2-adrenérgicos produce dilatación de los bronquiolos."
+  },
+  {
+   "id": "respiratorio-e7219ac96b",
+   "page": 47,
+   "stem": "¿Qué receptores estimula la acetilcolina parasimpática en el órgano efector?",
+   "options": [
+    "Receptores muscarínicos de ACh",
+    "Receptores β2-adrenérgicos",
+    "Receptores α1-adrenérgicos",
+    "Receptores β1-adrenérgicos",
+    "Receptores de noradrenalina"
+   ],
+   "answer": 0,
+   "explanation": "La división parasimpática estimula los receptores muscarínicos de ACh."
+  },
+  {
+   "id": "respiratorio-a011166593",
+   "page": 47,
+   "stem": "La estimulación de los receptores β1-adrenérgicos produce:",
+   "options": [
+    "Aumento de la frecuencia cardiaca y la contractilidad",
+    "Dilatación de los bronquiolos",
+    "Vasoconstricción en vísceras y piel",
+    "Broncoconstricción",
+    "Aumento de la secreción bronquial"
+   ],
+   "answer": 0,
+   "explanation": "En la lámina, los β1 aumentan la frecuencia cardiaca y la contractilidad."
+  },
+  {
+   "id": "respiratorio-adc45395a3",
+   "page": 48,
+   "stem": "¿Qué caracteriza al enfisema?",
+   "options": [
+    "Ensanchamiento de alvéolos con destrucción de sus paredes",
+    "Inflamación crónica con hiperreactividad bronquial",
+    "Entrada de aire en la cavidad pleural",
+    "Sangre en la cavidad pleural",
+    "Inflamación de la pleura"
+   ],
+   "answer": 0,
+   "explanation": "El enfisema es el ensanchamiento de alvéolos con destrucción de sus paredes, lo que reduce la superficie de intercambio."
+  },
+  {
+   "id": "respiratorio-8f317c00f2",
+   "page": 48,
+   "stem": "¿Cuál es la principal causa de EPOC?",
+   "options": [
+    "El hábito de fumar",
+    "El asma infantil",
+    "La fibrosis quística",
+    "Las infecciones víricas",
+    "La contaminación acústica"
+   ],
+   "answer": 0,
+   "explanation": "La principal causa de EPOC es el hábito de fumar."
+  },
+  {
+   "id": "respiratorio-72da097a95",
+   "page": 48,
+   "stem": "El asma es:",
+   "options": [
+    "Una enfermedad inflamatoria crónica de la vía aérea con hiperreactividad bronquial",
+    "Una destrucción de paredes alveolares",
+    "Una obstrucción irreversible por bronquitis crónica",
+    "La entrada de aire en la pleura",
+    "Una infección del tracto superior"
+   ],
+   "answer": 0,
+   "explanation": "El asma es una enfermedad inflamatoria crónica de la vía aérea con hiperreactividad bronquial."
+  },
+  {
+   "id": "respiratorio-e82897fb02",
+   "page": 48,
+   "stem": "La obstrucción al flujo aéreo en la EPOC es:",
+   "options": [
+    "Crónica, progresiva e irreversible",
+    "Aguda y reversible",
+    "Intermitente y reversible",
+    "Inexistente",
+    "Solo nocturna"
+   ],
+   "answer": 0,
+   "explanation": "La EPOC se caracteriza por obstrucción crónica al flujo aéreo, progresiva e irreversible."
+  },
+  {
+   "id": "respiratorio-27720c2ba0",
+   "page": 50,
+   "stem": "¿Qué pleura cubre directamente los pulmones?",
+   "options": [
+    "Pleura visceral",
+    "Pleura parietal",
+    "Pericardio",
+    "Fascia endotorácica",
+    "Peritoneo"
+   ],
+   "answer": 0,
+   "explanation": "La pleura visceral cubre los pulmones; la parietal reviste las cavidades pulmonares."
+  },
+  {
+   "id": "respiratorio-e218fa649b",
+   "page": 50,
+   "stem": "¿Qué contiene la cavidad pleural?",
+   "options": [
+    "Líquido seroso pleural",
+    "Aire",
+    "Sangre",
+    "Surfactante",
+    "Linfa"
+   ],
+   "answer": 0,
+   "explanation": "La cavidad pleural contiene líquido seroso que lubrica y permite el deslizamiento de las hojas."
+  },
+  {
+   "id": "respiratorio-b2f9e31607",
+   "page": 50,
+   "stem": "¿Cómo se llama la inflamación de la pleura citada en la diapositiva?",
+   "options": [
+    "Pleuritis",
+    "Neumonía",
+    "Enfisema",
+    "Rinitis",
+    "Sinusitis"
+   ],
+   "answer": 0,
+   "explanation": "La diapositiva de pleuras cita la pleuritis."
+  },
+  {
+   "id": "respiratorio-0313c3f94f",
+   "page": 51,
+   "stem": "¿Qué es un neumotórax?",
+   "options": [
+    "La entrada de aire en la cavidad pleural",
+    "La entrada de sangre en la cavidad pleural",
+    "La inflamación de la pleura",
+    "La destrucción de alvéolos",
+    "La obstrucción bronquial"
+   ],
+   "answer": 0,
+   "explanation": "El neumotórax es la entrada de aire en la cavidad pleural, que provoca el colapso del pulmón."
+  },
+  {
+   "id": "respiratorio-88341a4395",
+   "page": 51,
+   "stem": "¿Cómo se llama la presencia de sangre en la cavidad pleural?",
+   "options": [
+    "Hemotórax",
+    "Neumotórax",
+    "Pleuritis",
+    "Hidrotórax",
+    "Enfisema"
+   ],
+   "answer": 0,
+   "explanation": "En una herida del tórax, la sangre puede entrar en la cavidad pleural: hemotórax."
+  },
+  {
+   "id": "respiratorio-158bd2766a",
+   "page": 51,
+   "stem": "¿Cuál es la consecuencia principal del neumotórax?",
+   "options": [
+    "El colapso del pulmón",
+    "La broncoconstricción",
+    "El aumento del surfactante",
+    "La hiperinsuflación alveolar",
+    "La parálisis diafragmática"
+   ],
+   "answer": 0,
+   "explanation": "La entrada de aire en la cavidad pleural provoca el colapso del pulmón."
+  },
+  {
+   "id": "respiratorio-3391024ba6",
+   "page": 52,
+   "stem": "¿Cuál es la función principal de los pulmones?",
+   "options": [
+    "Oxigenar la sangre",
+    "Producir la voz",
+    "Filtrar el polvo",
+    "Calentar el aire",
+    "Regular la glucemia"
+   ],
+   "answer": 0,
+   "explanation": "Su función principal es oxigenar la sangre poniendo el aire en relación con la sangre venosa de los capilares."
+  },
+  {
+   "id": "respiratorio-8d6ffcecf2",
+   "page": 52,
+   "stem": "Respecto al tamaño de los pulmones:",
+   "options": [
+    "El derecho es más grande y pesado que el izquierdo",
+    "El izquierdo es más grande y pesado",
+    "Ambos son iguales",
+    "El izquierdo tiene tres lóbulos",
+    "El derecho tiene dos lóbulos"
+   ],
+   "answer": 0,
+   "explanation": "El pulmón derecho es más grande y pesado que el izquierdo."
+  },
+  {
+   "id": "respiratorio-dc269f73ac",
+   "page": 55,
+   "stem": "¿De dónde proceden los nervios de la pleura parietal?",
+   "options": [
+    "Nervios intercostales y frénicos",
+    "Plexos pulmonares",
+    "Nervio vago exclusivamente",
+    "Tronco simpático exclusivamente",
+    "Nervio laríngeo recurrente"
+   ],
+   "answer": 0,
+   "explanation": "Los nervios de la pleura parietal derivan de los nervios intercostales y frénicos."
+  },
+  {
+   "id": "respiratorio-eb2d1f542d",
+   "page": 55,
+   "stem": "¿De dónde derivan los nervios de los pulmones y la pleura visceral?",
+   "options": [
+    "Plexos pulmonares",
+    "Nervios intercostales",
+    "Nervios frénicos",
+    "Nervio laríngeo superior",
+    "Plexo braquial"
+   ],
+   "answer": 0,
+   "explanation": "Derivan de los plexos pulmonares."
+  },
+  {
+   "id": "respiratorio-2d57de3d85",
+   "page": 55,
+   "stem": "Las fibras parasimpáticas de los plexos pulmonares proceden del:",
+   "options": [
+    "Nervio vago",
+    "Tronco simpático",
+    "Nervio frénico",
+    "Nervio intercostal",
+    "Nervio esplácnico mayor"
+   ],
+   "answer": 0,
+   "explanation": "Los plexos pulmonares contienen fibras parasimpáticas del vago, simpáticas y aferentes viscerales."
+  },
+  {
+   "id": "respiratorio-1efe9b8b3e",
+   "page": 59,
+   "stem": "¿Cuál es el músculo respiratorio principal?",
+   "options": [
+    "Diafragma",
+    "Esternocleidomastoideo",
+    "Pectoral menor",
+    "Intercostales internos",
+    "Abdominales"
+   ],
+   "answer": 0,
+   "explanation": "El diafragma es el músculo respiratorio principal."
+  },
+  {
+   "id": "respiratorio-2147e19263",
+   "page": 59,
+   "stem": "¿Cuánto se desplaza el diafragma en la respiración forzada?",
+   "options": [
+    "10-12 cm",
+    "1-2 cm",
+    "3-4 cm",
+    "20-25 cm",
+    "0,5 cm"
+   ],
+   "answer": 0,
+   "explanation": "Se desplaza 1-2 cm en respiración reposada y 10-12 cm en forzada."
+  },
+  {
+   "id": "respiratorio-259205a253",
+   "page": 59,
+   "stem": "¿Cuánto se desplaza el diafragma en la respiración reposada?",
+   "options": [
+    "1-2 cm",
+    "10-12 cm",
+    "5-6 cm",
+    "15 cm",
+    "No se desplaza"
+   ],
+   "answer": 0,
+   "explanation": "En respiración reposada el diafragma se desplaza 1-2 cm."
+  },
+  {
+   "id": "respiratorio-bb4a4ce3dd",
+   "page": 59,
+   "stem": "¿Qué músculos actúan solo en la inspiración forzada?",
+   "options": [
+    "Esternocleidomastoideos y pectorales menores",
+    "Diafragma",
+    "Intercostales internos",
+    "Abdominales",
+    "Intercostales externos exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "En la lámina, los esternocleidomastoideos y pectorales menores actúan solo en la inspiración forzada."
+  },
+  {
+   "id": "respiratorio-156eddbbb2",
+   "page": 59,
+   "stem": "¿Cómo es la espiración reposada?",
+   "options": [
+    "Pasiva",
+    "Activa por los abdominales",
+    "Activa por los intercostales internos",
+    "Activa por el diafragma",
+    "Activa por el esternocleidomastoideo"
+   ],
+   "answer": 0,
+   "explanation": "La espiración reposada es pasiva."
+  },
+  {
+   "id": "respiratorio-44c90760a0",
+   "page": 59,
+   "stem": "¿Qué músculos se contraen en la espiración forzada?",
+   "options": [
+    "Intercostales internos y abdominales",
+    "Esternocleidomastoideos",
+    "Pectorales menores",
+    "Diafragma",
+    "Intercostales externos"
+   ],
+   "answer": 0,
+   "explanation": "En la espiración forzada se contraen los intercostales internos y los músculos abdominales."
+  }
+ ]
+}
