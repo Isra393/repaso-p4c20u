@@ -1,0 +1,1881 @@
+{
+ "topicId": "cabeza1",
+ "questions": [
+  {
+   "id": "cabeza1-76c9bfb153",
+   "page": 3,
+   "stem": "¿Cómo se denomina la parte ósea del cráneo que contiene el encéfalo?",
+   "options": [
+    "Neurocráneo",
+    "Viscerocráneo",
+    "Calvaria facial",
+    "Esplacnocráneo dental",
+    "Diploe"
+   ],
+   "answer": 0,
+   "explanation": "El neurocráneo es la parte ósea que contiene el encéfalo; el viscerocráneo contiene los órganos de los sentidos."
+  },
+  {
+   "id": "cabeza1-2489a9682b",
+   "page": 3,
+   "stem": "¿Qué parte del cráneo contiene los órganos de los sentidos?",
+   "options": [
+    "Viscerocráneo",
+    "Neurocráneo",
+    "Calvaria",
+    "Fosa craneal posterior",
+    "Diploe"
+   ],
+   "answer": 0,
+   "explanation": "El viscerocráneo es la parte ósea que contiene los órganos de los sentidos."
+  },
+  {
+   "id": "cabeza1-c3691825d8",
+   "page": 3,
+   "stem": "¿Cuál de los siguientes huesos forma parte del neurocráneo según el temario?",
+   "options": [
+    "Esfenoides",
+    "Maxilar",
+    "Mandíbula",
+    "Cigomático",
+    "Nasal"
+   ],
+   "answer": 0,
+   "explanation": "Huesos del neurocráneo: frontal, parietal, esfenoides, temporal y occipital."
+  },
+  {
+   "id": "cabeza1-6005c0236c",
+   "page": 3,
+   "stem": "¿Qué tipo de articulación son las suturas del cráneo?",
+   "options": [
+    "Sinartrosis (fibrosas)",
+    "Sinoviales",
+    "Cartilaginosas",
+    "Diartrosis condíleas",
+    "Sínfisis"
+   ],
+   "answer": 0,
+   "explanation": "Las suturas son articulaciones tipo sinartrosis (fibrosas)."
+  },
+  {
+   "id": "cabeza1-d12ff74e84",
+   "page": 3,
+   "stem": "¿Qué tipo de articulación es la articulación temporomandibular (ATM)?",
+   "options": [
+    "Sinovial, tipo condílea",
+    "Sinartrosis fibrosa",
+    "Gonfosis",
+    "Sutura",
+    "Sínfisis"
+   ],
+   "answer": 0,
+   "explanation": "La ATM es una articulación sinovial tipo condílea."
+  },
+  {
+   "id": "cabeza1-af0c55804c",
+   "page": 3,
+   "stem": "¿Qué tipo de articulación es la gonfosis?",
+   "options": [
+    "Sinartrosis (fibrosa)",
+    "Sinovial condílea",
+    "Sinovial en silla de montar",
+    "Cartilaginosa",
+    "Diartrosis"
+   ],
+   "answer": 0,
+   "explanation": "La gonfosis es una articulación tipo sinartrosis (fibrosa)."
+  },
+  {
+   "id": "cabeza1-3182ecbe3c",
+   "page": 3,
+   "stem": "¿Qué sutura separa el hueso frontal de los parietales en la visión lateral?",
+   "options": [
+    "Sutura coronal",
+    "Sutura sagital",
+    "Sutura lambdoidea",
+    "Sutura metópica",
+    "Sutura escamosa occipital"
+   ],
+   "answer": 0,
+   "explanation": "En la visión lateral se señala la sutura coronal entre frontal y parietal."
+  },
+  {
+   "id": "cabeza1-77608ee451",
+   "page": 4,
+   "stem": "¿Qué sutura se observa en la visión posterior del cráneo entre parietales y occipital?",
+   "options": [
+    "Sutura lambdoidea",
+    "Sutura coronal",
+    "Sutura metópica",
+    "Sutura frontal",
+    "Sutura esfenoidal"
+   ],
+   "answer": 0,
+   "explanation": "En la visión posterior se observan la sutura sagital y la lambdoidea."
+  },
+  {
+   "id": "cabeza1-54fcea109d",
+   "page": 4,
+   "stem": "Según la lista de huesos de la visión anterior del cráneo del temario, ¿cuál de los siguientes figura en ella?",
+   "options": [
+    "Cigomáticos",
+    "Occipital",
+    "Palatinos",
+    "Temporales",
+    "Hioides"
+   ],
+   "answer": 0,
+   "explanation": "Visión anterior: frontal, cigomáticos, nasales, maxilares y mandíbula."
+  },
+  {
+   "id": "cabeza1-d543278c89",
+   "page": 4,
+   "stem": "¿Qué huesos se citan en la visión posterior del cráneo?",
+   "options": [
+    "Parietales, occipital y temporales",
+    "Frontal y nasales",
+    "Cigomáticos y nasales",
+    "Etmoides y lagrimales",
+    "Frontal y cigomáticos"
+   ],
+   "answer": 0,
+   "explanation": "Visión posterior: parietales, occipital y temporales."
+  },
+  {
+   "id": "cabeza1-f00ed519b0",
+   "page": 5,
+   "stem": "¿Cómo se denomina el punto de unión de las suturas coronal y sagital?",
+   "options": [
+    "Bregma",
+    "Pterion",
+    "Lambda",
+    "Asterion",
+    "Nasion"
+   ],
+   "answer": 0,
+   "explanation": "En la visión superior de la calvaria se señala el bregma en la unión coronal-sagital."
+  },
+  {
+   "id": "cabeza1-2977193652",
+   "page": 5,
+   "stem": "¿Cómo se llama la capa de hueso esponjoso entre las láminas externa e interna de la calvaria?",
+   "options": [
+    "Diploe",
+    "Epicráneo",
+    "Duramadre",
+    "Fosita granular",
+    "Seno frontal"
+   ],
+   "answer": 0,
+   "explanation": "La estructura del hueso de la calvaria muestra lámina externa, diploe y lámina interna."
+  },
+  {
+   "id": "cabeza1-a4f697e402",
+   "page": 5,
+   "stem": "¿Qué surco se observa en la línea media del techo de la cavidad craneal?",
+   "options": [
+    "Surco del seno sagital superior",
+    "Surco del seno transverso",
+    "Surco del seno sigmoideo",
+    "Surco de la a. meníngea media exclusivamente",
+    "Surco del seno petroso"
+   ],
+   "answer": 0,
+   "explanation": "En el techo de la cavidad craneal se señala el surco del seno sagital superior."
+  },
+  {
+   "id": "cabeza1-8fdc83b6d5",
+   "page": 5,
+   "stem": "¿Qué venas atraviesan el hueso y comunican el epicráneo con el seno de la duramadre?",
+   "options": [
+    "Venas emisarias",
+    "Venas diploicas exclusivamente",
+    "Venas yugulares",
+    "Venas oftálmicas",
+    "Venas faciales"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra la V. emisaria comunicando el epicráneo con el seno de la duramadre."
+  },
+  {
+   "id": "cabeza1-d1e79ae5f2",
+   "page": 6,
+   "stem": "¿Cuándo se cierra la fontanela anterior?",
+   "options": [
+    "A los 18 meses",
+    "A los 3 años",
+    "En el primer año de vida",
+    "A los 8 años",
+    "Al nacer"
+   ],
+   "answer": 0,
+   "explanation": "Cierre: esfenoidales y mastoideas en la lactancia, posterior el primer año, anterior a los 18 meses, sutura frontal a los 8 años."
+  },
+  {
+   "id": "cabeza1-0644fe70bd",
+   "page": 6,
+   "stem": "¿Cuándo se cierra la fontanela posterior?",
+   "options": [
+    "En el primer año de vida",
+    "A los 18 meses",
+    "A los 8 años",
+    "A los 5 años",
+    "A los 3 años"
+   ],
+   "answer": 0,
+   "explanation": "La fontanela posterior se cierra en el primer año de vida."
+  },
+  {
+   "id": "cabeza1-1df6d13fc7",
+   "page": 6,
+   "stem": "¿Cuándo se cierra la sutura frontal (metópica)?",
+   "options": [
+    "A los 8 años",
+    "A los 18 meses",
+    "En la lactancia",
+    "En el primer año",
+    "A los 20 años"
+   ],
+   "answer": 0,
+   "explanation": "La sutura frontal se cierra a los 8 años."
+  },
+  {
+   "id": "cabeza1-b9accfbb11",
+   "page": 6,
+   "stem": "Según la lámina de cierre de fontanelas, ¿qué fontanelas tienen asignado como momento de cierre «lactancia»?",
+   "options": [
+    "Esfenoidales y mastoideas",
+    "Anterior y posterior",
+    "Solo la anterior",
+    "Solo la posterior",
+    "Ninguna"
+   ],
+   "answer": 0,
+   "explanation": "Las fontanelas esfenoidales y mastoideas se cierran en la lactancia."
+  },
+  {
+   "id": "cabeza1-353299cc1e",
+   "page": 6,
+   "stem": "¿Cómo se llama también la fontanela anterolateral?",
+   "options": [
+    "Fontanela esfenoidal",
+    "Fontanela mastoidea",
+    "Fontanela posterior",
+    "Fontanela bregmática",
+    "Fontanela occipital"
+   ],
+   "answer": 0,
+   "explanation": "La fontanela anterolateral es la esfenoidal; la posterolateral, la mastoidea."
+  },
+  {
+   "id": "cabeza1-6299a0cab0",
+   "page": 6,
+   "stem": "La sutura metópica también se denomina:",
+   "options": [
+    "Sutura frontal",
+    "Sutura coronal",
+    "Sutura sagital",
+    "Sutura lambdoidea",
+    "Sutura escamosa"
+   ],
+   "answer": 0,
+   "explanation": "La sutura metópica o frontal aparece en la lámina de fontanelas."
+  },
+  {
+   "id": "cabeza1-09dd783d04",
+   "page": 7,
+   "stem": "¿Qué estructura ósea señala el límite entre la fosa craneal media y la posterior?",
+   "options": [
+    "Borde superior de la porción petrosa",
+    "Ala menor del esfenoides",
+    "Yugo esfenoidal",
+    "Cresta frontal",
+    "Lámina cribosa"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra el borde superior de la porción petrosa entre fosa media y posterior."
+  },
+  {
+   "id": "cabeza1-007a81f8af",
+   "page": 7,
+   "stem": "¿Qué estructura separa la fosa craneal anterior de la media?",
+   "options": [
+    "Ala menor del H. esfenoides",
+    "Borde superior de la porción petrosa",
+    "Foramen magno",
+    "Clivus",
+    "Surco del seno transverso"
+   ],
+   "answer": 0,
+   "explanation": "El ala menor del esfenoides separa la fosa craneal anterior de la media."
+  },
+  {
+   "id": "cabeza1-c2906aa6bc",
+   "page": 7,
+   "stem": "¿En qué fosa craneal se encuentra el foramen magno?",
+   "options": [
+    "Posterior",
+    "Anterior",
+    "Media",
+    "Ninguna",
+    "Temporal"
+   ],
+   "answer": 0,
+   "explanation": "El foramen magno se sitúa en la fosa craneal posterior."
+  },
+  {
+   "id": "cabeza1-cafacd4fbe",
+   "page": 7,
+   "stem": "¿En qué fosa craneal se encuentra la lámina cribosa del etmoides?",
+   "options": [
+    "Anterior",
+    "Media",
+    "Posterior",
+    "Infratemporal",
+    "Pterigopalatina"
+   ],
+   "answer": 0,
+   "explanation": "La lámina cribosa y la crista galli están en la fosa craneal anterior."
+  },
+  {
+   "id": "cabeza1-eea8c1c3a1",
+   "page": 7,
+   "stem": "¿Qué estructura alberga la hipófisis en la base del cráneo?",
+   "options": [
+    "Fosa hipofisaria del H. esfenoides",
+    "Fosa cerebelosa",
+    "Clivus",
+    "Conducto óptico",
+    "Foramen lacerum"
+   ],
+   "answer": 0,
+   "explanation": "En la cara interna de la base se señala la fosa hipofisaria del esfenoides."
+  },
+  {
+   "id": "cabeza1-6092e210b2",
+   "page": 8,
+   "stem": "¿Qué atraviesa los orificios de la lámina cribosa?",
+   "options": [
+    "Nervio olfatorio",
+    "Nervio óptico",
+    "Nervio maxilar",
+    "Arteria carótida interna",
+    "Nervio hipogloso"
+   ],
+   "answer": 0,
+   "explanation": "Por los orificios de la lámina cribosa pasan los filetes del nervio olfatorio."
+  },
+  {
+   "id": "cabeza1-7feb17aea7",
+   "page": 8,
+   "stem": "¿Qué nervio atraviesa el agujero redondo?",
+   "options": [
+    "Nervio maxilar (V2)",
+    "Nervio mandibular (V3)",
+    "Nervio oftálmico (V1)",
+    "Nervio facial (VII)",
+    "Nervio hipogloso (XII)"
+   ],
+   "answer": 0,
+   "explanation": "El agujero redondo da paso al nervio maxilar."
+  },
+  {
+   "id": "cabeza1-1eee9039af",
+   "page": 8,
+   "stem": "¿Qué nervio atraviesa el agujero oval?",
+   "options": [
+    "Nervio mandibular (V3)",
+    "Nervio maxilar (V2)",
+    "Nervio óptico (II)",
+    "Nervio vago (X)",
+    "Nervio abducens (VI)"
+   ],
+   "answer": 0,
+   "explanation": "Por el agujero oval pasa el nervio mandibular."
+  },
+  {
+   "id": "cabeza1-cc3047a03b",
+   "page": 8,
+   "stem": "¿Qué estructuras pasan por el agujero espinoso?",
+   "options": [
+    "Arteria y vena meníngeas medias",
+    "Nervio maxilar",
+    "Arteria carótida interna",
+    "Nervio hipogloso",
+    "Arterias vertebrales"
+   ],
+   "answer": 0,
+   "explanation": "El agujero espinoso da paso a la a. y v. meníngeas medias y al ramo meníngeo del V3."
+  },
+  {
+   "id": "cabeza1-4014450df7",
+   "page": 8,
+   "stem": "¿Qué nervios atraviesan el conducto auditivo interno?",
+   "options": [
+    "Facial (VII) y vestibulococlear (VIII)",
+    "Glosofaríngeo y vago",
+    "Hipogloso y accesorio",
+    "Oftálmico y maxilar",
+    "Óptico y oculomotor"
+   ],
+   "answer": 0,
+   "explanation": "Por el conducto auditivo interno pasan los nervios facial y vestibulococlear y la a. laberíntica."
+  },
+  {
+   "id": "cabeza1-2784d00a88",
+   "page": 8,
+   "stem": "¿Qué nervios pasan por el agujero yugular?",
+   "options": [
+    "Glosofaríngeo (IX), vago (X) y accesorio (XI)",
+    "Facial y vestibulococlear",
+    "Hipogloso",
+    "Maxilar y mandibular",
+    "Oculomotor y troclear"
+   ],
+   "answer": 0,
+   "explanation": "Por el agujero yugular pasan los nervios IX, X y XI, el seno petroso inferior y el seno sigmoideo."
+  },
+  {
+   "id": "cabeza1-17ca9419e5",
+   "page": 8,
+   "stem": "¿Qué nervio atraviesa el conducto del hipogloso?",
+   "options": [
+    "Nervio hipogloso (XII)",
+    "Nervio vago (X)",
+    "Nervio accesorio (XI)",
+    "Nervio facial (VII)",
+    "Nervio glosofaríngeo (IX)"
+   ],
+   "answer": 0,
+   "explanation": "El conducto del hipogloso da paso al nervio hipogloso."
+  },
+  {
+   "id": "cabeza1-65c04cecd5",
+   "page": 8,
+   "stem": "¿Qué estructuras pasan por el conducto óptico?",
+   "options": [
+    "Nervio óptico y arteria oftálmica",
+    "Nervio oculomotor y troclear",
+    "Nervio maxilar",
+    "Vena oftálmica superior exclusivamente",
+    "Nervio olfatorio"
+   ],
+   "answer": 0,
+   "explanation": "Por el conducto óptico pasan el nervio óptico y la arteria oftálmica."
+  },
+  {
+   "id": "cabeza1-df75ecd391",
+   "page": 8,
+   "stem": "¿Qué atraviesa el conducto carotídeo?",
+   "options": [
+    "Arteria carótida interna y plexo carotídeo",
+    "Vena yugular interna",
+    "Arteria vertebral",
+    "Nervio vago",
+    "Arteria meníngea media"
+   ],
+   "answer": 0,
+   "explanation": "El conducto carotídeo da paso a la arteria carótida interna y al plexo carotídeo."
+  },
+  {
+   "id": "cabeza1-1d01a46015",
+   "page": 8,
+   "stem": "¿Cuál de las siguientes estructuras pasa por el agujero magno?",
+   "options": [
+    "Arterias vertebrales",
+    "Arteria carótida interna",
+    "Nervio hipogloso",
+    "Nervio maxilar",
+    "Vena yugular interna"
+   ],
+   "answer": 0,
+   "explanation": "Por el agujero magno pasan el bulbo raquídeo, las meninges, las arterias vertebrales y raíces del accesorio."
+  },
+  {
+   "id": "cabeza1-77e939338b",
+   "page": 8,
+   "stem": "¿Qué nervios atraviesan la fisura orbitaria superior?",
+   "options": [
+    "Oculomotor, troclear, oftálmico y abducens",
+    "Óptico y olfatorio",
+    "Maxilar y mandibular",
+    "Facial y vestibulococlear",
+    "Glosofaríngeo y vago"
+   ],
+   "answer": 0,
+   "explanation": "La fisura orbitaria superior da paso a III, IV, V1 y VI y a la vena oftálmica superior."
+  },
+  {
+   "id": "cabeza1-687f80bb18",
+   "page": 10,
+   "stem": "¿Qué nervio inerva todos los músculos de la expresión facial?",
+   "options": [
+    "Nervio facial (VII)",
+    "Nervio trigémino (V)",
+    "Nervio mandibular (V3)",
+    "Nervio hipogloso (XII)",
+    "Nervio glosofaríngeo (IX)"
+   ],
+   "answer": 0,
+   "explanation": "Todos los músculos faciales están inervados por el nervio facial (VII par)."
+  },
+  {
+   "id": "cabeza1-c18a103e90",
+   "page": 10,
+   "stem": "¿Qué arteria irriga la musculatura facial?",
+   "options": [
+    "Ramas de la a. facial",
+    "Ramas de la a. carótida interna",
+    "Ramas de la a. vertebral",
+    "Ramas de la a. oftálmica exclusivamente",
+    "Ramas de la a. subclavia"
+   ],
+   "answer": 0,
+   "explanation": "La musculatura facial está irrigada por ramas de la a. facial, que se origina en la carótida externa."
+  },
+  {
+   "id": "cabeza1-2f496d8ae0",
+   "page": 10,
+   "stem": "¿Cuál de los siguientes es un músculo de la expresión facial?",
+   "options": [
+    "M. orbicular de la boca",
+    "M. temporal",
+    "M. masetero, porción profunda",
+    "M. pterigoideo lateral",
+    "M. esternocleidomastoideo"
+   ],
+   "answer": 0,
+   "explanation": "El orbicular de la boca es un músculo facial; temporal y masetero son masticadores."
+  },
+  {
+   "id": "cabeza1-d6d43b971b",
+   "page": 10,
+   "stem": "¿Qué músculo facial situado en la mejilla aparece destacado en la lámina de musculatura facial?",
+   "options": [
+    "M. buccinador",
+    "M. temporal",
+    "M. occipitofrontal",
+    "M. prócer",
+    "M. corrugador superciliar"
+   ],
+   "answer": 0,
+   "explanation": "La lámina destaca el M. buccinador en la mejilla."
+  },
+  {
+   "id": "cabeza1-82275e7938",
+   "page": 11,
+   "stem": "¿Qué nervio inerva todos los músculos de la masticación?",
+   "options": [
+    "Nervio mandibular (V3)",
+    "Nervio facial (VII)",
+    "Nervio maxilar (V2)",
+    "Nervio hipogloso (XII)",
+    "Nervio oftálmico (V1)"
+   ],
+   "answer": 0,
+   "explanation": "Todos los músculos masticadores están inervados por el nervio mandibular (V3), rama del trigémino."
+  },
+  {
+   "id": "cabeza1-3e1230af94",
+   "page": 11,
+   "stem": "¿Cuál de los siguientes es un músculo de la masticación?",
+   "options": [
+    "M. temporal",
+    "M. buccinador",
+    "M. orbicular del ojo",
+    "M. risorio",
+    "M. mentoniano"
+   ],
+   "answer": 0,
+   "explanation": "El temporal y el masetero son músculos de la masticación."
+  },
+  {
+   "id": "cabeza1-3ca68b6ca6",
+   "page": 11,
+   "stem": "¿Qué arterias irrigan los músculos de la masticación según el temario?",
+   "options": [
+    "Ramas de las aa. facial, temporal y maxilar",
+    "Ramas de la a. carótida interna",
+    "Ramas de la a. oftálmica",
+    "Ramas de la a. vertebral",
+    "Ramas de la a. tiroidea superior"
+   ],
+   "answer": 0,
+   "explanation": "Se irrigan por ramas de la a. facial, temporal y maxilar, de la carótida externa."
+  },
+  {
+   "id": "cabeza1-0deaa1c208",
+   "page": 11,
+   "stem": "¿Qué porciones del masetero se señalan en la lámina?",
+   "options": [
+    "Profunda y superficial",
+    "Anterior y posterior",
+    "Superior e inferior",
+    "Medial y lateral",
+    "Esternal y clavicular"
+   ],
+   "answer": 0,
+   "explanation": "La lámina señala el masetero, porción profunda y porción superficial."
+  },
+  {
+   "id": "cabeza1-a6b6d7555e",
+   "page": 12,
+   "stem": "¿Qué estructuras forman el encéfalo?",
+   "options": [
+    "Cerebro, cerebelo y tronco del encéfalo",
+    "Cerebro y médula espinal",
+    "Cerebelo y médula espinal",
+    "Cerebro, meninges y LCR",
+    "Tronco del encéfalo y nervios craneales"
+   ],
+   "answer": 0,
+   "explanation": "El encéfalo está formado por cerebro, cerebelo y tronco del encéfalo."
+  },
+  {
+   "id": "cabeza1-af8d3a0026",
+   "page": 12,
+   "stem": "¿Qué significa literalmente «encéfalo»?",
+   "options": [
+    "Dentro de la cabeza",
+    "Cerebro grande",
+    "Centro nervioso",
+    "Hueso de la cabeza",
+    "Médula alta"
+   ],
+   "answer": 0,
+   "explanation": "Del griego en («dentro») y kephalé («cabeza»): dentro de la cabeza."
+  },
+  {
+   "id": "cabeza1-f8ce795205",
+   "page": 12,
+   "stem": "¿Dónde se aloja el encéfalo?",
+   "options": [
+    "En el neurocráneo",
+    "En el viscerocráneo",
+    "En el conducto vertebral",
+    "En el seno frontal",
+    "En la fosa infratemporal"
+   ],
+   "answer": 0,
+   "explanation": "El encéfalo está alojado en el neurocráneo, protegido por las meninges y rodeado de LCR."
+  },
+  {
+   "id": "cabeza1-03d7813cee",
+   "page": 13,
+   "stem": "¿De qué hoja deriva la placa neural?",
+   "options": [
+    "Ectodermo",
+    "Endodermo",
+    "Mesodermo",
+    "Notocorda",
+    "Mesodermo paraxial"
+   ],
+   "answer": 0,
+   "explanation": "La placa neural derivada del ectodermo es el precursor del SNC."
+  },
+  {
+   "id": "cabeza1-2972263db1",
+   "page": 13,
+   "stem": "¿Qué estructura induce la diferenciación de la placa neural?",
+   "options": [
+    "La notocorda",
+    "El tubo intestinal",
+    "La cresta neural",
+    "Los somitas",
+    "El celoma"
+   ],
+   "answer": 0,
+   "explanation": "La notocorda induce la diferenciación de la placa neural."
+  },
+  {
+   "id": "cabeza1-69e0e83501",
+   "page": 13,
+   "stem": "¿Cuándo se cierra el neuroporo anterior (craneal)?",
+   "options": [
+    "Día 25",
+    "Día 18",
+    "Día 28",
+    "Día 35",
+    "Día 20"
+   ],
+   "answer": 0,
+   "explanation": "El neuroporo anterior se cierra el día 25 (18-20 somitas)."
+  },
+  {
+   "id": "cabeza1-bc27e412e5",
+   "page": 13,
+   "stem": "¿Cuándo se cierra el neuroporo posterior (caudal)?",
+   "options": [
+    "Día 28",
+    "Día 25",
+    "Día 20",
+    "Día 18",
+    "Día 40"
+   ],
+   "answer": 0,
+   "explanation": "El neuroporo posterior se cierra el día 28 (25 somitas)."
+  },
+  {
+   "id": "cabeza1-dcdc5a4ecb",
+   "page": 13,
+   "stem": "¿Qué se formará caudal al somita 4?",
+   "options": [
+    "La médula espinal",
+    "El encéfalo",
+    "El tronco del encéfalo",
+    "El cerebelo",
+    "El diencéfalo"
+   ],
+   "answer": 0,
+   "explanation": "Rostral al somita 4 se forman encéfalo y tronco; caudal, la médula espinal."
+  },
+  {
+   "id": "cabeza1-a0f8393cfb",
+   "page": 13,
+   "stem": "¿Cuándo se forma el surco neural?",
+   "options": [
+    "Días 18-20",
+    "Día 25",
+    "Día 28",
+    "Días 8-10",
+    "Día 35"
+   ],
+   "answer": 0,
+   "explanation": "El surco neural se forma los días 18-20 y luego el tubo neural."
+  },
+  {
+   "id": "cabeza1-4159746f81",
+   "page": 14,
+   "stem": "¿Cómo se denomina el proceso por el que el tubo neural craneal se expande en vesículas encefálicas?",
+   "options": [
+    "Encefalización",
+    "Neurulación secundaria",
+    "Angiogénesis",
+    "Gastrulación",
+    "Somitogénesis"
+   ],
+   "answer": 0,
+   "explanation": "La expansión craneal del tubo neural en 3 y luego 5 vesículas se denomina encefalización."
+  },
+  {
+   "id": "cabeza1-a39910a099",
+   "page": 14,
+   "stem": "¿Cuántas vesículas encefálicas aparecen primero?",
+   "options": [
+    "3",
+    "5",
+    "2",
+    "4",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "Primero aparecen 3 vesículas encefálicas y luego 5."
+  },
+  {
+   "id": "cabeza1-b0c31a6ff8",
+   "page": 16,
+   "stem": "¿En qué vesícula se expanden los hemisferios cerebrales?",
+   "options": [
+    "Telencéfalo",
+    "Metencéfalo",
+    "Mielencéfalo",
+    "Mesencéfalo",
+    "Diencéfalo"
+   ],
+   "answer": 0,
+   "explanation": "Los hemisferios cerebrales se expanden en el telencéfalo."
+  },
+  {
+   "id": "cabeza1-1d245a9254",
+   "page": 16,
+   "stem": "¿En qué vesícula se desarrolla el cerebelo?",
+   "options": [
+    "Metencéfalo",
+    "Telencéfalo",
+    "Mielencéfalo",
+    "Diencéfalo",
+    "Mesencéfalo"
+   ],
+   "answer": 0,
+   "explanation": "El cerebelo se expande en el metencéfalo."
+  },
+  {
+   "id": "cabeza1-7165b00dd2",
+   "page": 16,
+   "stem": "¿A qué da lugar la cavidad central del eje cerebroespinal?",
+   "options": [
+    "A los ventrículos cerebrales y el canal central de la médula",
+    "A las meninges",
+    "A los senos venosos",
+    "Al espacio subaracnoideo",
+    "A los plexos coroideos"
+   ],
+   "answer": 0,
+   "explanation": "La cavidad central dará lugar a los ventrículos cerebrales y al canal central de la médula espinal."
+  },
+  {
+   "id": "cabeza1-dbf13e2015",
+   "page": 18,
+   "stem": "¿Qué son las meninges?",
+   "options": [
+    "Membranas de tejido conjuntivo que rodean y protegen el SNC",
+    "Huesos del cráneo",
+    "Núcleos grises profundos",
+    "Vasos del encéfalo",
+    "Fibras que unen los hemisferios"
+   ],
+   "answer": 0,
+   "explanation": "Las meninges son membranas de tejido conjuntivo que rodean y protegen el SNC."
+  },
+  {
+   "id": "cabeza1-b1e74139d9",
+   "page": 19,
+   "stem": "¿Cuál es el orden de las meninges de fuera adentro?",
+   "options": [
+    "Duramadre, aracnoides y piamadre",
+    "Piamadre, aracnoides y duramadre",
+    "Aracnoides, duramadre y piamadre",
+    "Duramadre, piamadre y aracnoides",
+    "Piamadre, duramadre y aracnoides"
+   ],
+   "answer": 0,
+   "explanation": "De fuera adentro: duramadre, aracnoides y piamadre."
+  },
+  {
+   "id": "cabeza1-f61df6771d",
+   "page": 19,
+   "stem": "¿Entre qué meninges se encuentra el espacio subaracnoideo?",
+   "options": [
+    "Entre la aracnoides y la piamadre",
+    "Entre la duramadre y la aracnoides",
+    "Entre el hueso y la duramadre",
+    "Dentro de la piamadre",
+    "Entre la piamadre y el encéfalo"
+   ],
+   "answer": 0,
+   "explanation": "El espacio subaracnoideo está entre la aracnoides y la piamadre."
+  },
+  {
+   "id": "cabeza1-8b17f643dc",
+   "page": 19,
+   "stem": "¿Qué circula por el espacio subaracnoideo?",
+   "options": [
+    "Líquido cefalorraquídeo",
+    "Sangre venosa",
+    "Linfa",
+    "Líquido pleural",
+    "Aire"
+   ],
+   "answer": 0,
+   "explanation": "Por el espacio subaracnoideo circula el LCR, exclusivo del SNC."
+  },
+  {
+   "id": "cabeza1-8c3591a37b",
+   "page": 20,
+   "stem": "¿Qué meninge contiene los senos venosos?",
+   "options": [
+    "Duramadre",
+    "Aracnoides",
+    "Piamadre",
+    "Ninguna",
+    "Epicráneo"
+   ],
+   "answer": 0,
+   "explanation": "La duramadre contiene los senos venosos que drenan el encéfalo."
+  },
+  {
+   "id": "cabeza1-13344ca9a0",
+   "page": 20,
+   "stem": "¿Hacia qué vena drenan los senos venosos de la duramadre?",
+   "options": [
+    "Vena yugular interna",
+    "Vena yugular externa",
+    "Vena facial",
+    "Vena subclavia",
+    "Vena cava superior directamente"
+   ],
+   "answer": 0,
+   "explanation": "Los senos venosos drenan la sangre del encéfalo hacia la vena yugular interna."
+  },
+  {
+   "id": "cabeza1-40d3bfa34d",
+   "page": 20,
+   "stem": "¿Cuál es la arteria de la duramadre más importante desde el punto de vista clínico?",
+   "options": [
+    "Arteria meníngea media",
+    "Arteria carótida interna",
+    "Arteria vertebral",
+    "Arteria basilar",
+    "Arteria oftálmica"
+   ],
+   "answer": 0,
+   "explanation": "La arteria meníngea media es la más importante clínicamente; puede dañarse en traumatismos (pterion)."
+  },
+  {
+   "id": "cabeza1-cc36f1e954",
+   "page": 20,
+   "stem": "¿En qué zona del cráneo los traumatismos pueden dañar la arteria meníngea media?",
+   "options": [
+    "Pterion",
+    "Bregma",
+    "Lambda",
+    "Foramen magno",
+    "Inión"
+   ],
+   "answer": 0,
+   "explanation": "La a. meníngea media puede dañarse en traumatismos a nivel del pterion."
+  },
+  {
+   "id": "cabeza1-172192f086",
+   "page": 21,
+   "stem": "¿En qué vena termina el drenaje de los senos venosos en la lámina?",
+   "options": [
+    "Vena yugular interna",
+    "Vena facial",
+    "Vena oftálmica",
+    "Vena basal de Rosenthal",
+    "Gran vena de Galeno"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra el recorrido seno sigmoideo → vena yugular interna."
+  },
+  {
+   "id": "cabeza1-223841e113",
+   "page": 21,
+   "stem": "¿Qué seno venoso recorre la línea media superior en la lámina de senos venosos?",
+   "options": [
+    "Seno sagital superior",
+    "Seno recto",
+    "Seno transverso",
+    "Seno cavernoso",
+    "Seno sigmoideo"
+   ],
+   "answer": 0,
+   "explanation": "El seno sagital superior recorre la línea media superior."
+  },
+  {
+   "id": "cabeza1-a014d35339",
+   "page": 21,
+   "stem": "¿Qué seno continúa al seno transverso hacia la vena yugular interna?",
+   "options": [
+    "Seno sigmoideo",
+    "Seno recto",
+    "Seno sagital inferior",
+    "Seno cavernoso",
+    "Seno petroso superior"
+   ],
+   "answer": 0,
+   "explanation": "El seno transverso se continúa con el seno sigmoideo, que termina en la yugular interna."
+  },
+  {
+   "id": "cabeza1-df46e0639d",
+   "page": 21,
+   "stem": "¿Qué estructura de la región occipital recibe en la lámina el seno sagital superior y el seno recto y se continúa con los senos transversos?",
+   "options": [
+    "Confluencia de los senos",
+    "Seno cavernoso",
+    "Gran vena de Galeno",
+    "Seno petroso inferior",
+    "Vena emisaria"
+   ],
+   "answer": 0,
+   "explanation": "La lámina señala la confluencia de los senos (confluens of sinuses)."
+  },
+  {
+   "id": "cabeza1-0e836c05a1",
+   "page": 22,
+   "stem": "¿De dónde procede la irrigación de la médula espinal?",
+   "options": [
+    "De las arterias espinales, ramas segmentarias de la aorta",
+    "De las carótidas internas",
+    "De la arteria basilar exclusivamente",
+    "De las arterias meníngeas medias",
+    "De las arterias faciales"
+   ],
+   "answer": 0,
+   "explanation": "La médula espinal se irriga por las a. espinales, ramas segmentarias de la aorta."
+  },
+  {
+   "id": "cabeza1-914da3e9d9",
+   "page": 22,
+   "stem": "¿Cómo se forma la arteria basilar?",
+   "options": [
+    "Por la anastomosis de las arterias vertebrales",
+    "Por la unión de las carótidas internas",
+    "Como rama de la carótida externa",
+    "Como rama del arco aórtico",
+    "Por la unión de las cerebrales medias"
+   ],
+   "answer": 0,
+   "explanation": "La a. basilar se forma por la anastomosis de las arterias vertebrales en el tronco del encéfalo."
+  },
+  {
+   "id": "cabeza1-b5f5b5d20b",
+   "page": 22,
+   "stem": "¿Por dónde atraviesa el cráneo la arteria carótida interna?",
+   "options": [
+    "Por el conducto carotídeo en la fosa craneal media",
+    "Por el foramen magno",
+    "Por el agujero yugular",
+    "Por el agujero espinoso",
+    "Por la lámina cribosa"
+   ],
+   "answer": 0,
+   "explanation": "La carótida interna atraviesa el cráneo por el conducto carotídeo, en la fosa craneal media."
+  },
+  {
+   "id": "cabeza1-6841d34150",
+   "page": 23,
+   "stem": "¿Qué irriga la arteria oftálmica?",
+   "options": [
+    "La retina",
+    "El cerebelo",
+    "El lóbulo occipital",
+    "El puente",
+    "El bulbo raquídeo"
+   ],
+   "answer": 0,
+   "explanation": "La a. oftálmica, rama de la carótida interna, irriga la retina."
+  },
+  {
+   "id": "cabeza1-2fc9b1aa64",
+   "page": 23,
+   "stem": "¿Qué irrigan las arterias cerebrales medias y anteriores?",
+   "options": [
+    "Los hemisferios cerebrales (frontal, parietal y temporal)",
+    "El cerebelo",
+    "El tronco del encéfalo",
+    "La retina",
+    "El lóbulo occipital exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "Las aa. cerebrales medias y anteriores irrigan los lóbulos frontal, parietal y temporal."
+  },
+  {
+   "id": "cabeza1-a98aed4139",
+   "page": 23,
+   "stem": "¿De qué arteria es rama la arteria cerebral posterior?",
+   "options": [
+    "Arteria basilar",
+    "Arteria carótida interna",
+    "Arteria oftálmica",
+    "Arteria cerebral media",
+    "Arteria meníngea media"
+   ],
+   "answer": 0,
+   "explanation": "La a. cerebral posterior es rama de la a. basilar e irriga los lóbulos occipitales."
+  },
+  {
+   "id": "cabeza1-6f7b0e6731",
+   "page": 23,
+   "stem": "¿Qué arteria une la carótida interna con la cerebral posterior en el polígono de Willis?",
+   "options": [
+    "Arteria comunicante posterior",
+    "Arteria comunicante anterior",
+    "Arteria oftálmica",
+    "Arteria basilar",
+    "Arteria vertebral"
+   ],
+   "answer": 0,
+   "explanation": "La a. comunicante posterior se une a la a. cerebral posterior."
+  },
+  {
+   "id": "cabeza1-24497d4131",
+   "page": 23,
+   "stem": "¿Qué lóbulos irriga la arteria cerebral posterior?",
+   "options": [
+    "Occipitales",
+    "Frontales",
+    "Temporales exclusivamente",
+    "Parietales",
+    "Insulares"
+   ],
+   "answer": 0,
+   "explanation": "La a. cerebral posterior irriga los lóbulos occipitales y da ramas al cerebelo."
+  },
+  {
+   "id": "cabeza1-c1a8b5a29f",
+   "page": 24,
+   "stem": "¿Dónde se secreta el líquido cefalorraquídeo?",
+   "options": [
+    "En los plexos coroideos de los ventrículos",
+    "En las granulaciones aracnoideas",
+    "En los senos venosos",
+    "En la duramadre",
+    "En la hipófisis"
+   ],
+   "answer": 0,
+   "explanation": "El LCR se secreta en los plexos coroideos de los ventrículos encefálicos."
+  },
+  {
+   "id": "cabeza1-045aaa6b54",
+   "page": 24,
+   "stem": "¿Cuál es el volumen aproximado de LCR?",
+   "options": [
+    "Entre 90 y 150 ml",
+    "Entre 10 y 20 ml",
+    "Entre 500 y 700 ml",
+    "Entre 1 y 2 litros",
+    "Unos 5 ml"
+   ],
+   "answer": 0,
+   "explanation": "Su volumen oscila entre 90 y 150 ml."
+  },
+  {
+   "id": "cabeza1-7286b3721b",
+   "page": 24,
+   "stem": "¿Con qué frecuencia se renueva el LCR?",
+   "options": [
+    "Más de una vez al día",
+    "Una vez a la semana",
+    "Una vez al mes",
+    "Nunca",
+    "Cada hora exactamente"
+   ],
+   "answer": 0,
+   "explanation": "El LCR se renueva diariamente más de una vez."
+  },
+  {
+   "id": "cabeza1-b82dfe45cd",
+   "page": 24,
+   "stem": "¿Qué alteración del LCR se cita en la diapositiva?",
+   "options": [
+    "Hidrocefalia",
+    "Meningitis",
+    "Ictus",
+    "Aneurisma",
+    "Parkinson"
+   ],
+   "answer": 0,
+   "explanation": "La diapositiva del LCR menciona la hidrocefalia."
+  },
+  {
+   "id": "cabeza1-d0d24b63d3",
+   "page": 24,
+   "stem": "¿Cuál es, sobre todo, la función del LCR según el temario?",
+   "options": [
+    "Eliminar metabolitos innecesarios para el SNC",
+    "Producir hormonas",
+    "Transportar oxígeno",
+    "Formar la mielina",
+    "Producir células sanguíneas"
+   ],
+   "answer": 0,
+   "explanation": "Cumple funciones de nutrición, pero sobre todo elimina metabolitos innecesarios."
+  },
+  {
+   "id": "cabeza1-f8a2c9565c",
+   "page": 26,
+   "stem": "¿Por dónde pasa el LCR del tercer al cuarto ventrículo?",
+   "options": [
+    "Por el acueducto cerebral",
+    "Por los agujeros de Luschka",
+    "Por el agujero de Magendie",
+    "Por las granulaciones aracnoideas",
+    "Por el canal central de la médula"
+   ],
+   "answer": 0,
+   "explanation": "Del tercer ventrículo pasa al cuarto a través del acueducto cerebral."
+  },
+  {
+   "id": "cabeza1-fd03ed6a5c",
+   "page": 26,
+   "stem": "¿Por qué orificios sale el LCR del cuarto ventrículo hacia las cisternas?",
+   "options": [
+    "Agujeros de Luschka y Magendie",
+    "Acueducto cerebral",
+    "Agujeros interventriculares",
+    "Granulaciones aracnoideas",
+    "Foramen magno"
+   ],
+   "answer": 0,
+   "explanation": "Por los agujeros de Luschka y Magendie drena en las cisternas."
+  },
+  {
+   "id": "cabeza1-167430dbc5",
+   "page": 26,
+   "stem": "¿Dónde se reabsorbe el LCR a la sangre?",
+   "options": [
+    "En los senos venosos a través de las granulaciones aracnoideas",
+    "En los plexos coroideos",
+    "En el tercer ventrículo",
+    "En la médula espinal",
+    "En la hipófisis"
+   ],
+   "answer": 0,
+   "explanation": "A través de las granulaciones aracnoideas el LCR pasa a los senos venosos y se reabsorbe."
+  },
+  {
+   "id": "cabeza1-8601b1e8c9",
+   "page": 26,
+   "stem": "¿Cuál es el recorrido del LCR?",
+   "options": [
+    "Ventrículos laterales → III ventrículo → acueducto → IV ventrículo",
+    "III ventrículo → laterales → IV → acueducto",
+    "IV ventrículo → acueducto → III → laterales",
+    "Laterales → IV → acueducto → III",
+    "Acueducto → laterales → III → IV"
+   ],
+   "answer": 0,
+   "explanation": "Pasa de los ventrículos laterales al tercero, por el acueducto al cuarto y luego a las cisternas."
+  },
+  {
+   "id": "cabeza1-e50bb0a392",
+   "page": 27,
+   "stem": "¿Qué surco separa el lóbulo frontal del parietal?",
+   "options": [
+    "Surco central",
+    "Surco lateral",
+    "Surco parietooccipital",
+    "Surco calcarino",
+    "Surco del cíngulo"
+   ],
+   "answer": 0,
+   "explanation": "El surco central separa el lóbulo frontal del parietal."
+  },
+  {
+   "id": "cabeza1-8ee817c263",
+   "page": 27,
+   "stem": "¿Qué surco separa el lóbulo parietal del temporal?",
+   "options": [
+    "Surco lateral",
+    "Surco central",
+    "Surco calcarino",
+    "Surco precentral",
+    "Fisura longitudinal"
+   ],
+   "answer": 0,
+   "explanation": "El surco lateral separa el lóbulo parietal del temporal."
+  },
+  {
+   "id": "cabeza1-b11c7dd932",
+   "page": 27,
+   "stem": "¿Cuál es la parte posterior de cada hemisferio?",
+   "options": [
+    "Lóbulo occipital",
+    "Lóbulo temporal",
+    "Lóbulo frontal",
+    "Lóbulo parietal",
+    "Ínsula"
+   ],
+   "answer": 0,
+   "explanation": "La parte posterior de cada hemisferio es el lóbulo occipital."
+  },
+  {
+   "id": "cabeza1-bfc6ecec1a",
+   "page": 28,
+   "stem": "¿Qué tracto de fibras une los dos hemisferios cerebrales?",
+   "options": [
+    "Cuerpo calloso",
+    "Fórnix",
+    "Pedúnculo cerebral",
+    "Cápsula interna",
+    "Pedúnculo cerebeloso medio"
+   ],
+   "answer": 0,
+   "explanation": "Los dos hemisferios se unen por el cuerpo calloso."
+  },
+  {
+   "id": "cabeza1-73bbeddc89",
+   "page": 31,
+   "stem": "¿Dónde se localiza la corteza motora primaria?",
+   "options": [
+    "En la circunvolución precentral",
+    "En la circunvolución poscentral",
+    "En el lóbulo occipital",
+    "En la corteza entorrinal",
+    "En el cerebelo"
+   ],
+   "answer": 0,
+   "explanation": "La corteza motora primaria se localiza en la circunvolución precentral."
+  },
+  {
+   "id": "cabeza1-3bba397fa3",
+   "page": 31,
+   "stem": "¿Qué áreas reciben un único tipo de estímulo sensorial?",
+   "options": [
+    "Áreas primarias",
+    "Áreas de asociación",
+    "Áreas motoras",
+    "Áreas polimodales",
+    "Ganglios basales"
+   ],
+   "answer": 0,
+   "explanation": "Las áreas primarias reciben un único tipo de estímulo de los receptores sensoriales."
+  },
+  {
+   "id": "cabeza1-f0b788331a",
+   "page": 31,
+   "stem": "¿Con qué función se relaciona la corteza entorrinal según el temario?",
+   "options": [
+    "Memoria",
+    "Pensamiento lógico",
+    "Visión",
+    "Control motor fino",
+    "Audición"
+   ],
+   "answer": 0,
+   "explanation": "Las áreas de asociación incluyen memoria (corteza entorrinal) y pensamiento lógico (prefrontal)."
+  },
+  {
+   "id": "cabeza1-97b19ebe01",
+   "page": 31,
+   "stem": "¿Con qué función se relaciona la corteza prefrontal en el temario?",
+   "options": [
+    "Pensamiento lógico",
+    "Visión",
+    "Audición",
+    "Olfato",
+    "Gusto"
+   ],
+   "answer": 0,
+   "explanation": "La corteza prefrontal se relaciona con el pensamiento lógico."
+  },
+  {
+   "id": "cabeza1-8ddc246915",
+   "page": 32,
+   "stem": "¿Dónde se encuentra la corteza somatosensorial primaria?",
+   "options": [
+    "En la circunvolución poscentral del lóbulo parietal",
+    "En la circunvolución precentral del lóbulo frontal",
+    "En el lóbulo occipital",
+    "En el lóbulo temporal",
+    "En el cerebelo"
+   ],
+   "answer": 0,
+   "explanation": "La corteza somatosensorial primaria está en la circunvolución poscentral del parietal."
+  },
+  {
+   "id": "cabeza1-938ce23a0d",
+   "page": 32,
+   "stem": "La corteza motora primaria controla el movimiento de:",
+   "options": [
+    "La mitad opuesta (contralateral) del cuerpo",
+    "La misma mitad del cuerpo",
+    "Solo la cara",
+    "Solo las extremidades inferiores",
+    "Ambas mitades por igual"
+   ],
+   "answer": 0,
+   "explanation": "Controla el movimiento de la mitad contralateral del cuerpo."
+  },
+  {
+   "id": "cabeza1-acb0154ebf",
+   "page": 32,
+   "stem": "¿Qué caso histórico se menciona en la diapositiva de las áreas de Brodmann?",
+   "options": [
+    "Phineas Gage",
+    "Henry Molaison",
+    "Paul Broca",
+    "Carl Wernicke",
+    "Santiago Ramón y Cajal"
+   ],
+   "answer": 0,
+   "explanation": "La diapositiva menciona el caso de Phineas Gage."
+  },
+  {
+   "id": "cabeza1-318b8554cb",
+   "page": 33,
+   "stem": "¿Qué núcleos forman el estriado?",
+   "options": [
+    "Caudado y putamen",
+    "Globo pálido y tálamo",
+    "Subtalámico y sustancia negra",
+    "Caudado y globo pálido exclusivamente",
+    "Amígdala e hipocampo"
+   ],
+   "answer": 0,
+   "explanation": "El estriado está formado por los núcleos caudado y putamen."
+  },
+  {
+   "id": "cabeza1-7fd34b1ec2",
+   "page": 33,
+   "stem": "¿Dónde se sitúa la sustancia negra?",
+   "options": [
+    "En el mesencéfalo",
+    "En el diencéfalo",
+    "En el telencéfalo",
+    "En el bulbo",
+    "En el cerebelo"
+   ],
+   "answer": 0,
+   "explanation": "La sustancia negra está en el mesencéfalo; el núcleo subtalámico, en el diencéfalo."
+  },
+  {
+   "id": "cabeza1-2e6b2110d4",
+   "page": 33,
+   "stem": "¿Qué enfermedad se relaciona con alteraciones de los ganglios basales?",
+   "options": [
+    "Enfermedad de Parkinson",
+    "Hidrocefalia",
+    "Meningitis",
+    "Neumotórax",
+    "Sinusitis"
+   ],
+   "answer": 0,
+   "explanation": "Las alteraciones de los ganglios basales se relacionan con Parkinson, corea de Huntington y distonía."
+  },
+  {
+   "id": "cabeza1-5ebdf37a2e",
+   "page": 33,
+   "stem": "¿A qué sistema motor pertenecen los ganglios basales?",
+   "options": [
+    "Sistema extrapiramidal",
+    "Sistema piramidal",
+    "Sistema nervioso entérico",
+    "Sistema somatosensorial",
+    "Sistema límbico exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "Su papel es clave en el sistema motor extrapiramidal, que complementa al piramidal."
+  },
+  {
+   "id": "cabeza1-4f2e089f59",
+   "page": 33,
+   "stem": "¿Dónde se localizan los ganglios basales?",
+   "options": [
+    "En la profundidad de la corteza, dentro de la sustancia blanca",
+    "En la superficie de la corteza",
+    "En el cerebelo",
+    "En la médula espinal",
+    "En las meninges"
+   ],
+   "answer": 0,
+   "explanation": "Son núcleos situados en la profundidad de la corteza cerebral, dentro de la sustancia blanca."
+  },
+  {
+   "id": "cabeza1-11150d544c",
+   "page": 34,
+   "stem": "¿De qué vesícula deriva el diencéfalo junto con los hemisferios cerebrales?",
+   "options": [
+    "Prosencéfalo",
+    "Rombencéfalo",
+    "Mesencéfalo",
+    "Metencéfalo",
+    "Mielencéfalo"
+   ],
+   "answer": 0,
+   "explanation": "El diencéfalo, junto con el telencéfalo, deriva del prosencéfalo."
+  },
+  {
+   "id": "cabeza1-d6d38753aa",
+   "page": 34,
+   "stem": "¿Entre qué fosas craneales se localiza el diencéfalo?",
+   "options": [
+    "Entre la anterior y la media",
+    "Entre la media y la posterior",
+    "En la posterior",
+    "En la anterior exclusivamente",
+    "Fuera del cráneo"
+   ],
+   "answer": 0,
+   "explanation": "El diencéfalo se localiza entre las fosas craneales anterior y media."
+  },
+  {
+   "id": "cabeza1-fc1a6524d9",
+   "page": 35,
+   "stem": "¿Con qué glándula se asocia el epitálamo?",
+   "options": [
+    "Glándula pineal",
+    "Hipófisis",
+    "Tiroides",
+    "Suprarrenal",
+    "Timo"
+   ],
+   "answer": 0,
+   "explanation": "El epitálamo está asociado con la glándula pineal."
+  },
+  {
+   "id": "cabeza1-1040224748",
+   "page": 35,
+   "stem": "¿De qué estructura del diencéfalo surge el infundíbulo al que se une la hipófisis?",
+   "options": [
+    "Hipotálamo",
+    "Tálamo",
+    "Epitálamo",
+    "Cuerpo calloso",
+    "Mesencéfalo"
+   ],
+   "answer": 0,
+   "explanation": "Del hipotálamo surge el infundíbulo, al que se une la hipófisis."
+  },
+  {
+   "id": "cabeza1-0d69e8b95f",
+   "page": 35,
+   "stem": "¿Con qué ventrículo se relaciona el diencéfalo?",
+   "options": [
+    "Tercer ventrículo",
+    "Cuarto ventrículo",
+    "Ventrículos laterales",
+    "Acueducto cerebral",
+    "Canal central"
+   ],
+   "answer": 0,
+   "explanation": "El diencéfalo se relaciona con el tercer ventrículo."
+  },
+  {
+   "id": "cabeza1-b8cbb70b85",
+   "page": 35,
+   "stem": "¿Qué estructura diencefálica integra la información que llega y sale de la corteza?",
+   "options": [
+    "Tálamo",
+    "Hipotálamo",
+    "Epitálamo",
+    "Glándula pineal",
+    "Infundíbulo"
+   ],
+   "answer": 0,
+   "explanation": "El tálamo es un conjunto de núcleos muy conectados con la corteza que integra la información."
+  },
+  {
+   "id": "cabeza1-06261ea60f",
+   "page": 37,
+   "stem": "¿Cuál de las siguientes es una función del hipotálamo?",
+   "options": [
+    "Regulación de la temperatura",
+    "Coordinación inconsciente del movimiento",
+    "Visión",
+    "Audición",
+    "Control voluntario del esfínter"
+   ],
+   "answer": 0,
+   "explanation": "El hipotálamo controla el SNA, el sistema endocrino, la temperatura, la ingesta, los ritmos circadianos y las emociones."
+  },
+  {
+   "id": "cabeza1-1c14cd61a2",
+   "page": 37,
+   "stem": "La estimulación del hipotálamo lateral produce:",
+   "options": [
+    "Agresión predatoria (ataque de mordedura silenciosa)",
+    "Agresión afectiva",
+    "Sueño profundo",
+    "Hipotermia",
+    "Saciedad"
+   ],
+   "answer": 0,
+   "explanation": "Hipotálamo medial: agresión afectiva; lateral: agresión predatoria o ataque silencioso."
+  },
+  {
+   "id": "cabeza1-4a62a1b6b3",
+   "page": 37,
+   "stem": "La estimulación del hipotálamo medial produce:",
+   "options": [
+    "Agresión afectiva o amenaza de ataque",
+    "Agresión predatoria silenciosa",
+    "Hambre intensa",
+    "Somnolencia",
+    "Hipertermia"
+   ],
+   "answer": 0,
+   "explanation": "La estimulación del hipotálamo medial produce agresión afectiva o amenaza de ataque."
+  },
+  {
+   "id": "cabeza1-e58c62ba1a",
+   "page": 38,
+   "stem": "Según la lámina de divisiones funcionales del hipotálamo, ¿qué núcleos de la región anterior controlan la vasopresina?",
+   "options": [
+    "Supraóptico y paraventricular",
+    "Ventromedial y dorsomedial",
+    "Mamilar y lateral posterior",
+    "Preóptico y lateral medio",
+    "Lateral y mamilar"
+   ],
+   "answer": 0,
+   "explanation": "En la región anterior, los núcleos supraóptico y paraventricular controlan la vasopresina."
+  },
+  {
+   "id": "cabeza1-156a24baff",
+   "page": 38,
+   "stem": "Según la lámina, ¿qué núcleo hipotalámico se asocia a la saciedad?",
+   "options": [
+    "Ventromedial",
+    "Lateral (región media)",
+    "Preóptico",
+    "Supraóptico",
+    "Mamilar"
+   ],
+   "answer": 0,
+   "explanation": "El núcleo ventromedial se asocia a saciedad; el lateral de la región media, al hambre."
+  },
+  {
+   "id": "cabeza1-4a892a166d",
+   "page": 38,
+   "stem": "Según la lámina, ¿qué región hipotalámica se asocia a la pérdida de calor?",
+   "options": [
+    "Preóptica (anterior)",
+    "Lateral posterior",
+    "Ventromedial",
+    "Dorsomedial",
+    "Mamilar"
+   ],
+   "answer": 0,
+   "explanation": "La región preóptica (anterior) se asocia a la pérdida de calor (heat loss)."
+  },
+  {
+   "id": "cabeza1-cc669d0acc",
+   "page": 41,
+   "stem": "¿Qué pares craneales se originan en el tronco del encéfalo?",
+   "options": [
+    "Del III al XII",
+    "Del I al XII",
+    "Solo el I y el II",
+    "Del I al IV",
+    "Del V al VII exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "El tronco del encéfalo es origen de muchos pares craneales (III-XII)."
+  },
+  {
+   "id": "cabeza1-331f2c587d",
+   "page": 41,
+   "stem": "¿Con qué cavidad se relaciona el mesencéfalo?",
+   "options": [
+    "Acueducto cerebral",
+    "Tercer ventrículo",
+    "Cuarto ventrículo",
+    "Ventrículos laterales",
+    "Cisterna magna"
+   ],
+   "answer": 0,
+   "explanation": "El acueducto cerebral está a nivel del mesencéfalo."
+  },
+  {
+   "id": "cabeza1-75a948c3a6",
+   "page": 41,
+   "stem": "¿Dónde se sitúa el cuarto ventrículo?",
+   "options": [
+    "Entre el puente y el cerebelo",
+    "En el mesencéfalo",
+    "En el diencéfalo",
+    "En el telencéfalo",
+    "En la médula torácica"
+   ],
+   "answer": 0,
+   "explanation": "El cuarto ventrículo está entre el puente y el cerebelo."
+  },
+  {
+   "id": "cabeza1-cca13ff497",
+   "page": 41,
+   "stem": "¿Cuál de las siguientes funciones tiene centros en el tronco del encéfalo?",
+   "options": [
+    "Control de la respiración",
+    "Pensamiento lógico",
+    "Memoria episódica",
+    "Visión consciente",
+    "Lenguaje escrito"
+   ],
+   "answer": 0,
+   "explanation": "Contiene centros que controlan respiración, sistema cardiovascular, vigilia/sueño y coordinación de la mirada."
+  },
+  {
+   "id": "cabeza1-eaaf085a22",
+   "page": 42,
+   "stem": "¿Cuántos pedúnculos cerebelosos hay?",
+   "options": [
+    "Tres",
+    "Dos",
+    "Cuatro",
+    "Uno",
+    "Seis"
+   ],
+   "answer": 0,
+   "explanation": "Hay tres pedúnculos cerebelosos: superior, medio e inferior."
+  },
+  {
+   "id": "cabeza1-2c58372596",
+   "page": 42,
+   "stem": "¿Cuál es el pedúnculo cerebeloso más grande?",
+   "options": [
+    "El medio",
+    "El superior",
+    "El inferior",
+    "Todos son iguales",
+    "El anterior"
+   ],
+   "answer": 0,
+   "explanation": "El pedúnculo cerebeloso medio es el más grande."
+  },
+  {
+   "id": "cabeza1-706e5bf30f",
+   "page": 42,
+   "stem": "¿Cómo coordina el cerebelo el movimiento?",
+   "options": [
+    "De manera inconsciente",
+    "De manera consciente y voluntaria",
+    "Solo durante el sueño",
+    "A través del nervio facial",
+    "A través de la hipófisis"
+   ],
+   "answer": 0,
+   "explanation": "El cerebelo coordina el movimiento de manera inconsciente."
+  },
+  {
+   "id": "cabeza1-24739432dd",
+   "page": 42,
+   "stem": "¿Cómo se llaman los pliegues de la corteza cerebelosa?",
+   "options": [
+    "Láminas o folia",
+    "Circunvoluciones",
+    "Surcos centrales",
+    "Pirámides",
+    "Olivas"
+   ],
+   "answer": 0,
+   "explanation": "La corteza cerebelosa es sustancia gris plegada en láminas o folia."
+  },
+  {
+   "id": "cabeza1-12987c732f",
+   "page": 43,
+   "stem": "¿A qué parte del tronco del encéfalo pertenecen las pirámides y las olivas?",
+   "options": [
+    "Bulbo raquídeo",
+    "Mesencéfalo",
+    "Puente",
+    "Diencéfalo",
+    "Cerebelo"
+   ],
+   "answer": 0,
+   "explanation": "Las pirámides, las olivas y la fisura media anterior son del bulbo raquídeo."
+  },
+  {
+   "id": "cabeza1-1bada7418f",
+   "page": 43,
+   "stem": "¿A qué parte del tronco pertenecen los pedúnculos cerebrales y la fosa interpeduncular?",
+   "options": [
+    "Mesencéfalo",
+    "Puente",
+    "Bulbo raquídeo",
+    "Diencéfalo",
+    "Cerebelo"
+   ],
+   "answer": 0,
+   "explanation": "Los pedúnculos cerebrales y la fosa interpeduncular pertenecen al mesencéfalo."
+  },
+  {
+   "id": "cabeza1-bf9cd2076c",
+   "page": 43,
+   "stem": "¿A qué estructura pertenecen los tubérculos o cuerpos mamilares?",
+   "options": [
+    "Diencéfalo",
+    "Mesencéfalo",
+    "Puente",
+    "Bulbo",
+    "Cerebelo"
+   ],
+   "answer": 0,
+   "explanation": "Los cuerpos mamilares pertenecen al diencéfalo."
+  },
+  {
+   "id": "cabeza1-56c9ab06f0",
+   "page": 43,
+   "stem": "¿Qué par craneal emerge del puente en la vista inferior del tronco?",
+   "options": [
+    "N. trigémino (V)",
+    "N. óptico (II)",
+    "N. hipogloso (XII)",
+    "N. olfatorio (I)",
+    "N. accesorio (XI)"
+   ],
+   "answer": 0,
+   "explanation": "En la vista inferior se señala el N. trigémino (V par) en el puente."
+  },
+  {
+   "id": "cabeza1-cbb6295694",
+   "page": 44,
+   "stem": "¿Cuál de las siguientes estructuras forma parte del sistema límbico?",
+   "options": [
+    "Hipocampo",
+    "Cerebelo",
+    "Bulbo raquídeo",
+    "Putamen exclusivamente",
+    "Puente"
+   ],
+   "answer": 0,
+   "explanation": "El sistema límbico incluye hipocampo, amígdala, tálamo, hipotálamo, cuerpos mamilares, núcleo accumbens y cortezas cingular y prefrontal."
+  },
+  {
+   "id": "cabeza1-003fafa94a",
+   "page": 44,
+   "stem": "¿Qué regula principalmente el sistema límbico?",
+   "options": [
+    "Las emociones, la memoria y la motivación",
+    "La respiración",
+    "La temperatura exclusivamente",
+    "El equilibrio",
+    "La visión"
+   ],
+   "answer": 0,
+   "explanation": "El sistema límbico regula emociones, memoria y aprendizaje, motivación y adicción."
+  },
+  {
+   "id": "cabeza1-2e7e657444",
+   "page": 44,
+   "stem": "¿Por qué se asocia el sistema límbico con la enfermedad de Alzheimer?",
+   "options": [
+    "Por la afectación temprana del hipocampo",
+    "Por la afectación del cerebelo",
+    "Por lesión de la sustancia negra",
+    "Por hidrocefalia",
+    "Por rotura de aneurismas"
+   ],
+   "answer": 0,
+   "explanation": "El Alzheimer se asocia por la afectación temprana del hipocampo y estructuras relacionadas."
+  },
+  {
+   "id": "cabeza1-bd2507aaf7",
+   "page": 46,
+   "stem": "¿Qué porcentaje de infartos cerebrales se debe a trombosis según el temario?",
+   "options": [
+    "75%",
+    "25%",
+    "50%",
+    "10%",
+    "95%"
+   ],
+   "answer": 0,
+   "explanation": "Las trombosis son la causa del 75% de los infartos cerebrales."
+  },
+  {
+   "id": "cabeza1-59c18ae579",
+   "page": 46,
+   "stem": "¿Qué es la isquemia?",
+   "options": [
+    "La falta de irrigación de un tejido",
+    "La rotura de un vaso",
+    "Una malformación en bolsa",
+    "La acumulación de LCR",
+    "La inflamación de las meninges"
+   ],
+   "answer": 0,
+   "explanation": "La isquemia es la falta de irrigación de un tejido."
+  },
+  {
+   "id": "cabeza1-fdeafad220",
+   "page": 46,
+   "stem": "¿Dónde se localizan habitualmente los aneurismas cerebrales?",
+   "options": [
+    "En los segmentos proximales al polígono de Willis",
+    "En los senos venosos",
+    "En la arteria meníngea media",
+    "En las arterias espinales",
+    "En la vena yugular interna"
+   ],
+   "answer": 0,
+   "explanation": "Los aneurismas se localizan habitualmente en segmentos proximales al polígono de Willis."
+  },
+  {
+   "id": "cabeza1-4f182a5d72",
+   "page": 46,
+   "stem": "¿Cómo se denomina en conjunto la patología vascular cerebral?",
+   "options": [
+    "Ictus o accidente cerebrovascular",
+    "Hidrocefalia",
+    "Meningitis",
+    "Epilepsia",
+    "Parkinson"
+   ],
+   "answer": 0,
+   "explanation": "Las patologías del sistema vascular cerebral se denominan ictus o accidente cerebrovascular."
+  }
+ ]
+}
