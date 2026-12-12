@@ -1,0 +1,2791 @@
+{
+ "topicId": "digestivo",
+ "questions": [
+  {
+   "id": "digestivo-982e447597",
+   "page": 3,
+   "stem": "¿Cómo se define el aparato digestivo en el temario?",
+   "options": [
+    "Conjunto de órganos encargados de convertir los alimentos en nutrientes",
+    "Conjunto de órganos encargados de filtrar la sangre",
+    "Conjunto de glándulas endocrinas que regulan la glucemia",
+    "Conjunto de órganos encargados del intercambio de gases",
+    "Conjunto de vísceras exclusivamente torácicas"
+   ],
+   "answer": 0,
+   "explanation": "El aparato digestivo es el conjunto de órganos encargados de la digestión, es decir, de convertir los alimentos en nutrientes. Está formado por el tubo digestivo y los órganos anexos."
+  },
+  {
+   "id": "digestivo-c8d1a18150",
+   "page": 3,
+   "stem": "¿De qué dos componentes consta el aparato digestivo?",
+   "options": [
+    "Tubo digestivo y órganos anexos",
+    "Tubo digestivo y riñones",
+    "Cavidad bucal y bazo",
+    "Peritoneo y pleura",
+    "Hígado y vejiga urinaria"
+   ],
+   "answer": 0,
+   "explanation": "El temario resume el aparato digestivo como tubo digestivo más órganos anexos."
+  },
+  {
+   "id": "digestivo-4a42f21710",
+   "page": 4,
+   "stem": "¿En qué parte del tubo digestivo se produce principalmente la absorción de nutrientes?",
+   "options": [
+    "Intestino delgado",
+    "Intestino grueso",
+    "Esófago",
+    "Faringe",
+    "Cavidad bucal"
+   ],
+   "answer": 0,
+   "explanation": "Entre las funciones del aparato digestivo, la absorción de nutrientes se asigna al intestino delgado."
+  },
+  {
+   "id": "digestivo-f54567a52f",
+   "page": 4,
+   "stem": "¿Qué función se asigna al intestino grueso en el temario?",
+   "options": [
+    "Formación de heces y absorción de agua",
+    "Absorción de la mayoría de nutrientes",
+    "Deglución del bolo",
+    "Mezcla de alimentos con jugos gástricos",
+    "Masticación"
+   ],
+   "answer": 0,
+   "explanation": "La formación de heces y la absorción de agua corresponden al intestino grueso."
+  },
+  {
+   "id": "digestivo-d99abeb6ee",
+   "page": 4,
+   "stem": "¿Cómo define el temario la digestión como función del aparato digestivo?",
+   "options": [
+    "Mezcla de alimentos con los jugos gástricos",
+    "Paso de los alimentos por la faringe",
+    "Ingesta de alimentos",
+    "Absorción de agua",
+    "Formación de heces"
+   ],
+   "answer": 0,
+   "explanation": "En el listado de funciones, la digestión es la mezcla de los alimentos con los jugos gástricos."
+  },
+  {
+   "id": "digestivo-6a114cf15c",
+   "page": 4,
+   "stem": "Según el temario, ¿cómo se define la deglución?",
+   "options": [
+    "El paso de los alimentos",
+    "La ingesta de alimentos",
+    "La mezcla con los jugos gástricos",
+    "La absorción de compuestos químicos",
+    "La formación de heces"
+   ],
+   "answer": 0,
+   "explanation": "La deglución es el paso de los alimentos; la masticación corresponde a la ingesta."
+  },
+  {
+   "id": "digestivo-07d327896e",
+   "page": 5,
+   "stem": "¿En qué semana del desarrollo embrionario aparecen las tres capas germinativas?",
+   "options": [
+    "3ª semana",
+    "1ª semana",
+    "6ª semana",
+    "10ª semana",
+    "12ª semana"
+   ],
+   "answer": 0,
+   "explanation": "En la 3ª semana se forman ectodermo, mesodermo y endodermo."
+  },
+  {
+   "id": "digestivo-461f6f6f3c",
+   "page": 5,
+   "stem": "¿Qué capas forman la pared del tubo intestinal embrionario?",
+   "options": [
+    "Endodermo y capa visceral del mesodermo de la placa lateral",
+    "Ectodermo y mesodermo paraxial",
+    "Ectodermo y endodermo",
+    "Mesodermo intermedio y ectodermo",
+    "Solo el mesodermo parietal"
+   ],
+   "answer": 0,
+   "explanation": "La pared del tubo intestinal procede del endodermo y de la capa visceral del mesodermo de la placa lateral."
+  },
+  {
+   "id": "digestivo-2f0a71fd10",
+   "page": 5,
+   "stem": "¿En qué partes se divide el mesodermo?",
+   "options": [
+    "Paraxial, intermedio y placa lateral",
+    "Anterior, medio y posterior",
+    "Faríngeo, anterior y posterior",
+    "Visceral, cloacal y umbilical",
+    "Dorsal y ventral únicamente"
+   ],
+   "answer": 0,
+   "explanation": "El mesodermo se divide en paraxial, intermedio y placa lateral, y esta última en parietal y visceral."
+  },
+  {
+   "id": "digestivo-7b12b21ea1",
+   "page": 5,
+   "stem": "¿Qué capas tiene la placa lateral del mesodermo?",
+   "options": [
+    "Parietal y visceral",
+    "Dorsal y ventral",
+    "Paraxial e intermedia",
+    "Superficial y profunda",
+    "Endodérmica y ectodérmica"
+   ],
+   "answer": 0,
+   "explanation": "La placa lateral del mesodermo tiene una hoja parietal y una visceral."
+  },
+  {
+   "id": "digestivo-b8350d407e",
+   "page": 5,
+   "stem": "Según el temario, ¿qué forma el ectodermo suprayacente?",
+   "options": [
+    "La pared lateral del cuerpo",
+    "La pared del tubo intestinal",
+    "El epitelio del estómago",
+    "El parénquima hepático",
+    "El peritoneo visceral"
+   ],
+   "answer": 0,
+   "explanation": "El ectodermo suprayacente participa en la formación de la pared lateral del cuerpo."
+  },
+  {
+   "id": "digestivo-0843c14687",
+   "page": 6,
+   "stem": "¿Entre qué estructuras se extiende el tubo intestinal primitivo?",
+   "options": [
+    "Membrana bucofaríngea y membrana cloacal",
+    "Estomodeo y alantoides",
+    "Membrana bucofaríngea y cordón umbilical",
+    "Faringe y vesícula vitelina",
+    "Membrana cloacal y saco vitelino"
+   ],
+   "answer": 0,
+   "explanation": "El tubo intestinal va desde la membrana bucofaríngea hasta la membrana cloacal."
+  },
+  {
+   "id": "digestivo-332ad9a5a3",
+   "page": 6,
+   "stem": "¿Cuál NO es una de las divisiones del tubo intestinal primitivo?",
+   "options": [
+    "Intestino terminal",
+    "Intestino faríngeo",
+    "Intestino anterior",
+    "Intestino medio",
+    "Intestino posterior"
+   ],
+   "answer": 0,
+   "explanation": "Se divide en intestino faríngeo, anterior, medio y posterior. «Intestino terminal» no es una de ellas."
+  },
+  {
+   "id": "digestivo-8ef649091a",
+   "page": 7,
+   "stem": "¿De qué capa germinativa se originan el epitelio y el parénquima del aparato digestivo?",
+   "options": [
+    "Endodermo",
+    "Mesodermo",
+    "Ectodermo",
+    "Cresta neural",
+    "Mesodermo paraxial"
+   ],
+   "answer": 0,
+   "explanation": "El epitelio y el parénquima proceden del endodermo."
+  },
+  {
+   "id": "digestivo-6ef9f494b4",
+   "page": 7,
+   "stem": "¿De qué capa proceden el tejido conjuntivo, los componentes musculares y peritoneales del tubo digestivo?",
+   "options": [
+    "Mesodermo",
+    "Endodermo",
+    "Ectodermo",
+    "Cresta neural",
+    "Notocorda"
+   ],
+   "answer": 0,
+   "explanation": "El tejido conjuntivo, la musculatura y el peritoneo proceden del mesodermo."
+  },
+  {
+   "id": "digestivo-0cfba36df1",
+   "page": 8,
+   "stem": "¿Qué es un mesenterio?",
+   "options": [
+    "Doble capa de peritoneo que une los órganos abdominales a la pared corporal",
+    "Capa única de músculo liso que rodea el intestino",
+    "Membrana mucosa que tapiza el estómago",
+    "Ligamento óseo de la pelvis",
+    "Capa grasa del tejido subcutáneo"
+   ],
+   "answer": 0,
+   "explanation": "El mesenterio es una doble capa de peritoneo que une los órganos a la pared y por la que discurren vasos y nervios."
+  },
+  {
+   "id": "digestivo-491730fae6",
+   "page": 8,
+   "stem": "¿Qué función tienen los mesenterios además de unir órganos a la pared corporal?",
+   "options": [
+    "Proporcionar vías a vasos sanguíneos, linfáticos y nervios hacia las vísceras",
+    "Secretar bilis",
+    "Absorber nutrientes",
+    "Producir insulina",
+    "Formar las heces"
+   ],
+   "answer": 0,
+   "explanation": "Los mesenterios proporcionan vías de ida y vuelta hacia las vísceras para vasos y nervios."
+  },
+  {
+   "id": "digestivo-e7e5d80a4f",
+   "page": 8,
+   "stem": "¿En qué se convierte el mesenterio dorsal?",
+   "options": [
+    "Omento mayor",
+    "Omento menor",
+    "Ligamento falciforme",
+    "Ligamento redondo",
+    "Mesocolon sigmoide"
+   ],
+   "answer": 0,
+   "explanation": "Según el temario, el mesenterio dorsal da el omento mayor; el ventral da el omento menor y el ligamento falciforme."
+  },
+  {
+   "id": "digestivo-766bb4a987",
+   "page": 8,
+   "stem": "¿Qué estructuras derivan del mesenterio ventral?",
+   "options": [
+    "Omento menor y ligamento falciforme",
+    "Omento mayor y mesocolon transverso",
+    "Omento mayor y ligamento falciforme",
+    "Mesenterio del intestino delgado",
+    "Mesocolon sigmoide y omento mayor"
+   ],
+   "answer": 0,
+   "explanation": "El mesenterio ventral origina el omento menor y el ligamento falciforme."
+  },
+  {
+   "id": "digestivo-396a8bfc12",
+   "page": 10,
+   "stem": "¿Qué deriva del intestino faríngeo?",
+   "options": [
+    "La faringe y sus glándulas",
+    "El esófago",
+    "El estómago",
+    "El hígado",
+    "El páncreas"
+   ],
+   "answer": 0,
+   "explanation": "Los derivados del intestino faríngeo son la faringe y sus glándulas."
+  },
+  {
+   "id": "digestivo-c309eda6a8",
+   "page": 10,
+   "stem": "¿En qué semana se abre la membrana bucofaríngea?",
+   "options": [
+    "4ª semana",
+    "3ª semana",
+    "6ª semana",
+    "7ª semana",
+    "10ª semana"
+   ],
+   "answer": 0,
+   "explanation": "La membrana bucofaríngea se abre en la 4ª semana."
+  },
+  {
+   "id": "digestivo-b58e895f30",
+   "page": 11,
+   "stem": "¿Cuál de estos órganos deriva del intestino anterior?",
+   "options": [
+    "Páncreas",
+    "Yeyuno",
+    "Ciego",
+    "Colon descendente",
+    "Apéndice"
+   ],
+   "answer": 0,
+   "explanation": "El páncreas deriva del intestino anterior, junto con esófago, estómago, duodeno proximal, hígado y vesícula."
+  },
+  {
+   "id": "digestivo-8e2ca670be",
+   "page": 11,
+   "stem": "¿Cuál de estos NO deriva del intestino anterior?",
+   "options": [
+    "Íleon",
+    "Esófago",
+    "Tráquea",
+    "Hígado",
+    "Vesícula biliar"
+   ],
+   "answer": 0,
+   "explanation": "El íleon deriva del intestino medio."
+  },
+  {
+   "id": "digestivo-7651c99c6e",
+   "page": 11,
+   "stem": "Además de estructuras digestivas, ¿qué estructuras respiratorias se citan como derivadas del intestino anterior?",
+   "options": [
+    "Tráquea y yemas pulmonares",
+    "Laringe y senos paranasales",
+    "Fosas nasales y faringe",
+    "Pleura y diafragma",
+    "Bronquiolos y alveolos exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "El temario incluye tráquea y yemas pulmonares entre los derivados del intestino anterior."
+  },
+  {
+   "id": "digestivo-8dd298a6c7",
+   "page": 12,
+   "stem": "¿Qué estructura une el estómago embrionario a la pared corporal anterior?",
+   "options": [
+    "Mesogastrio ventral",
+    "Mesogastrio dorsal",
+    "Mesocolon transverso",
+    "Ligamento redondo",
+    "Membrana cloacal"
+   ],
+   "answer": 0,
+   "explanation": "El estómago está unido por delante por el mesogastrio ventral y por detrás por el mesogastrio dorsal."
+  },
+  {
+   "id": "digestivo-4b056fdc7d",
+   "page": 12,
+   "stem": "¿Qué le ocurre al estómago durante el desarrollo para adoptar su posición final?",
+   "options": [
+    "Rota",
+    "Se hernia en el cordón umbilical",
+    "Se fusiona con el duodeno",
+    "Se divide en dos yemas",
+    "Pierde su mesenterio"
+   ],
+   "answer": 0,
+   "explanation": "El estómago rota para adoptar su posición definitiva."
+  },
+  {
+   "id": "digestivo-8221b64003",
+   "page": 13,
+   "stem": "¿Qué estructura origina el mesogastrio dorsal?",
+   "options": [
+    "El omento mayor",
+    "El omento menor",
+    "El ligamento falciforme",
+    "El ligamento coronario",
+    "El mesocolon sigmoide"
+   ],
+   "answer": 0,
+   "explanation": "El mesogastrio dorsal da lugar al omento mayor."
+  },
+  {
+   "id": "digestivo-e85cd2cf88",
+   "page": 13,
+   "stem": "¿Qué origina el mesogastrio ventral?",
+   "options": [
+    "El omento menor y el ligamento falciforme",
+    "El omento mayor",
+    "La bolsa omental únicamente",
+    "El mesenterio del intestino delgado",
+    "El mesocolon transverso"
+   ],
+   "answer": 0,
+   "explanation": "El mesogastrio ventral origina el omento menor y el ligamento falciforme."
+  },
+  {
+   "id": "digestivo-622ee3e292",
+   "page": 13,
+   "stem": "¿Qué espacio se forma en relación con la rotación del estómago y el mesogastrio?",
+   "options": [
+    "La bolsa omental",
+    "El espacio retropúbico",
+    "La fosa isquioanal",
+    "El seno urogenital",
+    "La cavidad pleural"
+   ],
+   "answer": 0,
+   "explanation": "El temario cita la formación de la bolsa omental junto a los derivados del mesogastrio."
+  },
+  {
+   "id": "digestivo-f28b34b5b2",
+   "page": 14,
+   "stem": "¿De qué partes del intestino embrionario procede el duodeno?",
+   "options": [
+    "De la parte terminal del intestino anterior y la proximal del intestino medio",
+    "Solo del intestino medio",
+    "Solo del intestino anterior",
+    "Del intestino medio y del posterior",
+    "Del intestino faríngeo"
+   ],
+   "answer": 0,
+   "explanation": "El duodeno procede de la parte terminal del intestino anterior y de la parte proximal del intestino medio."
+  },
+  {
+   "id": "digestivo-2c54be1f1c",
+   "page": 14,
+   "stem": "¿Cómo se forma el páncreas?",
+   "options": [
+    "Por la fusión de una yema ventral y una yema dorsal",
+    "A partir de una única yema dorsal",
+    "A partir del divertículo hepático",
+    "A partir del intestino medio",
+    "A partir del ectodermo"
+   ],
+   "answer": 0,
+   "explanation": "El páncreas se forma por la unión de una yema ventral y otra dorsal que se fusionan."
+  },
+  {
+   "id": "digestivo-e8a81c8038",
+   "page": 14,
+   "stem": "¿En qué mes del desarrollo comienza la producción de insulina según el temario?",
+   "options": [
+    "5º mes",
+    "3er mes",
+    "7º mes",
+    "2º mes",
+    "9º mes"
+   ],
+   "answer": 0,
+   "explanation": "El temario indica que la insulina aparece en el 5º mes."
+  },
+  {
+   "id": "digestivo-df433a3fc5",
+   "page": 15,
+   "stem": "¿A partir de qué se forma el conducto pancreático principal?",
+   "options": [
+    "Segmento distal del conducto dorsal y todo el conducto ventral",
+    "Todo el conducto dorsal",
+    "Segmento proximal del conducto ventral únicamente",
+    "Conducto colédoco",
+    "Segmento proximal del conducto dorsal y el colédoco"
+   ],
+   "answer": 0,
+   "explanation": "El conducto pancreático principal procede del segmento distal del conducto dorsal y de todo el conducto ventral."
+  },
+  {
+   "id": "digestivo-3b683f3f02",
+   "page": 16,
+   "stem": "¿En qué semana comienza el desarrollo del hígado y la vesícula biliar?",
+   "options": [
+    "3ª semana",
+    "6ª semana",
+    "10ª semana",
+    "12ª semana",
+    "5º mes"
+   ],
+   "answer": 0,
+   "explanation": "Según el temario, el hígado y la vesícula biliar comienzan a desarrollarse en la 3ª semana."
+  },
+  {
+   "id": "digestivo-265f4d0489",
+   "page": 16,
+   "stem": "¿Qué es el área desnuda del hígado?",
+   "options": [
+    "Zona del hígado que no está cubierta por peritoneo",
+    "Zona sin hepatocitos",
+    "Zona por donde entra la tríada portal",
+    "Lóbulo caudado",
+    "Zona sin irrigación arterial"
+   ],
+   "answer": 0,
+   "explanation": "El área desnuda es la zona del hígado no cubierta por peritoneo."
+  },
+  {
+   "id": "digestivo-a40a8a7fe6",
+   "page": 16,
+   "stem": "¿Qué estructura se forma al estrecharse la conexión entre el divertículo hepático y el duodeno?",
+   "options": [
+    "Colédoco",
+    "Conducto cístico",
+    "Conducto pancreático principal",
+    "Ligamento falciforme",
+    "Vena porta"
+   ],
+   "answer": 0,
+   "explanation": "La conexión entre la yema hepática y el duodeno se estrecha y forma el colédoco."
+  },
+  {
+   "id": "digestivo-850231f199",
+   "page": 16,
+   "stem": "¿Hacia qué semana comienza la producción de bilis?",
+   "options": [
+    "12 semanas",
+    "4 semanas",
+    "6 semanas",
+    "20 semanas",
+    "5º mes"
+   ],
+   "answer": 0,
+   "explanation": "El temario indica la bilis hacia las 12 semanas."
+  },
+  {
+   "id": "digestivo-558ec363b9",
+   "page": 17,
+   "stem": "¿Cuál de estos órganos deriva del intestino medio?",
+   "options": [
+    "Colon ascendente",
+    "Esófago",
+    "Colon descendente",
+    "Recto",
+    "Estómago"
+   ],
+   "answer": 0,
+   "explanation": "El intestino medio origina duodeno descendente, yeyuno, íleon, apéndice, ciego, colon ascendente y 2/3 del colon transverso."
+  },
+  {
+   "id": "digestivo-f7bda34485",
+   "page": 17,
+   "stem": "¿Qué parte del colon transverso deriva del intestino medio?",
+   "options": [
+    "Dos tercios",
+    "Un tercio",
+    "Todo el colon transverso",
+    "Ninguna",
+    "La mitad"
+   ],
+   "answer": 0,
+   "explanation": "2/3 del colon transverso derivan del intestino medio y 1/3 del posterior."
+  },
+  {
+   "id": "digestivo-919742792f",
+   "page": 17,
+   "stem": "¿Cuál de estos NO deriva del intestino medio?",
+   "options": [
+    "Colon sigmoide",
+    "Yeyuno",
+    "Íleon",
+    "Ciego",
+    "Apéndice"
+   ],
+   "answer": 0,
+   "explanation": "El colon sigmoide deriva del intestino posterior."
+  },
+  {
+   "id": "digestivo-6bbc8dfbee",
+   "page": 18,
+   "stem": "¿Qué origina la yema cecal?",
+   "options": [
+    "El apéndice",
+    "El páncreas",
+    "El hígado",
+    "El recto",
+    "El duodeno"
+   ],
+   "answer": 0,
+   "explanation": "Según el temario, la yema cecal dará lugar al apéndice."
+  },
+  {
+   "id": "digestivo-426bb15074",
+   "page": 18,
+   "stem": "¿Qué estructura característica del intestino medio se forma durante el desarrollo?",
+   "options": [
+    "El asa intestinal primaria",
+    "La bolsa omental",
+    "El tabique urorrectal",
+    "El divertículo hepático",
+    "La membrana cloacal"
+   ],
+   "answer": 0,
+   "explanation": "En el intestino medio se forma el asa intestinal primaria."
+  },
+  {
+   "id": "digestivo-2241dc3341",
+   "page": 19,
+   "stem": "¿En qué semana se produce la hernia umbilical fisiológica?",
+   "options": [
+    "6ª semana",
+    "3ª semana",
+    "4ª semana",
+    "10ª semana",
+    "12ª semana"
+   ],
+   "answer": 0,
+   "explanation": "La hernia umbilical fisiológica ocurre en la 6ª semana."
+  },
+  {
+   "id": "digestivo-88052ab5c3",
+   "page": 19,
+   "stem": "¿Cuándo se retrae la hernia umbilical fisiológica?",
+   "options": [
+    "10ª semana",
+    "6ª semana",
+    "7ª semana",
+    "4ª semana",
+    "20ª semana"
+   ],
+   "answer": 0,
+   "explanation": "Las asas vuelven a la cavidad abdominal en la 10ª semana."
+  },
+  {
+   "id": "digestivo-d588a254c9",
+   "page": 19,
+   "stem": "¿Hacia dónde salen las asas intestinales en la hernia umbilical fisiológica?",
+   "options": [
+    "A la cavidad extraembrionaria a través del cordón umbilical",
+    "A la cavidad torácica",
+    "A la bolsa omental",
+    "Al espacio retroperitoneal",
+    "A la pelvis"
+   ],
+   "answer": 0,
+   "explanation": "Las asas entran en la cavidad extraembrionaria mediante el cordón umbilical."
+  },
+  {
+   "id": "digestivo-c84a1fdc0f",
+   "page": 20,
+   "stem": "¿Cuál de estos deriva del intestino posterior?",
+   "options": [
+    "Colon descendente",
+    "Colon ascendente",
+    "Ciego",
+    "Íleon",
+    "Apéndice"
+   ],
+   "answer": 0,
+   "explanation": "El intestino posterior origina 1/3 del colon transverso, colon descendente, sigmoide, recto y conducto anal."
+  },
+  {
+   "id": "digestivo-880e91ae57",
+   "page": 20,
+   "stem": "¿Qué parte del colon transverso deriva del intestino posterior?",
+   "options": [
+    "Un tercio",
+    "Dos tercios",
+    "Todo",
+    "Ninguna",
+    "La mitad"
+   ],
+   "answer": 0,
+   "explanation": "Del intestino posterior deriva 1/3 del colon transverso; los otros 2/3 derivan del intestino medio."
+  },
+  {
+   "id": "digestivo-aa47adaeff",
+   "page": 21,
+   "stem": "¿Qué origen tiene la parte distal del conducto anal?",
+   "options": [
+    "Ectodérmico",
+    "Endodérmico",
+    "Mesodérmico paraxial",
+    "De la cresta neural",
+    "Del mesodermo intermedio"
+   ],
+   "answer": 0,
+   "explanation": "La parte distal del conducto anal es de origen ectodérmico."
+  },
+  {
+   "id": "digestivo-8316536037",
+   "page": 21,
+   "stem": "¿En qué semana se rompe la membrana cloacal?",
+   "options": [
+    "7ª semana",
+    "4ª semana",
+    "6ª semana",
+    "10ª semana",
+    "3ª semana"
+   ],
+   "answer": 0,
+   "explanation": "La membrana cloacal se rompe en la 7ª semana."
+  },
+  {
+   "id": "digestivo-637da4486d",
+   "page": 21,
+   "stem": "¿Qué estructura separa la abertura del intestino posterior de la del seno urogenital?",
+   "options": [
+    "El tabique urorrectal",
+    "El ligamento falciforme",
+    "El mesocolon sigmoide",
+    "El diafragma pélvico",
+    "La membrana bucofaríngea"
+   ],
+   "answer": 0,
+   "explanation": "El tabique urorrectal (cuerpo perineal) separa ambas aberturas."
+  },
+  {
+   "id": "digestivo-066d3ed92b",
+   "page": 21,
+   "stem": "¿En qué se convierte el tabique urorrectal?",
+   "options": [
+    "En el cuerpo perineal",
+    "En el ligamento falciforme",
+    "En el colédoco",
+    "En el omento menor",
+    "En el esfínter pilórico"
+   ],
+   "answer": 0,
+   "explanation": "El tabique urorrectal corresponde al cuerpo perineal."
+  },
+  {
+   "id": "digestivo-0ff3c72d3f",
+   "page": 22,
+   "stem": "¿Qué arterias irrigan el duodeno?",
+   "options": [
+    "Tronco celíaco y arteria mesentérica superior",
+    "Solo la arteria mesentérica inferior",
+    "Arteria mesentérica superior e inferior",
+    "Arteria esplénica únicamente",
+    "Arteria ilíaca interna"
+   ],
+   "answer": 0,
+   "explanation": "El duodeno se irriga por el tronco celíaco y la arteria mesentérica superior."
+  },
+  {
+   "id": "digestivo-612a3b7f91",
+   "page": 22,
+   "stem": "¿Qué arteria irriga el intestino medio?",
+   "options": [
+    "Arteria mesentérica superior",
+    "Arteria mesentérica inferior",
+    "Tronco celíaco",
+    "Arteria pudenda interna",
+    "Arteria renal"
+   ],
+   "answer": 0,
+   "explanation": "El intestino medio se irriga por la arteria mesentérica superior."
+  },
+  {
+   "id": "digestivo-4bab6b8cb0",
+   "page": 22,
+   "stem": "¿Qué arteria irriga el intestino posterior?",
+   "options": [
+    "Arteria mesentérica inferior",
+    "Arteria mesentérica superior",
+    "Tronco celíaco",
+    "Arteria gastroduodenal",
+    "Arteria esplénica"
+   ],
+   "answer": 0,
+   "explanation": "El intestino posterior se irriga por la arteria mesentérica inferior."
+  },
+  {
+   "id": "digestivo-e69159b662",
+   "page": 22,
+   "stem": "¿De qué arteria es rama la arteria rectal inferior?",
+   "options": [
+    "Arteria pudenda interna",
+    "Arteria mesentérica superior",
+    "Tronco celíaco",
+    "Arteria esplénica",
+    "Arteria gastroduodenal"
+   ],
+   "answer": 0,
+   "explanation": "La arteria rectal inferior es rama de la pudenda interna, que procede de la ilíaca interna."
+  },
+  {
+   "id": "digestivo-a01465c6f6",
+   "page": 23,
+   "stem": "¿Cuál de estos órganos es intraperitoneal según el temario?",
+   "options": [
+    "Bazo",
+    "Páncreas",
+    "Riñón",
+    "Uréter",
+    "Glándula suprarrenal"
+   ],
+   "answer": 0,
+   "explanation": "Entre los intraperitoneales: estómago, 1ª porción del duodeno, hígado, vesícula, bazo, yeyuno, íleon, colon transverso, apéndice, sigmoide y 1ª porción del recto."
+  },
+  {
+   "id": "digestivo-92c4685723",
+   "page": 23,
+   "stem": "¿Qué porción del duodeno es intraperitoneal según el temario?",
+   "options": [
+    "La primera",
+    "La segunda",
+    "La tercera",
+    "La cuarta",
+    "Ninguna"
+   ],
+   "answer": 0,
+   "explanation": "Solo la primera porción del duodeno aparece entre los órganos intraperitoneales."
+  },
+  {
+   "id": "digestivo-b52dfabff5",
+   "page": 23,
+   "stem": "¿Qué capas tiene el peritoneo?",
+   "options": [
+    "Visceral y parietal",
+    "Mucosa y submucosa",
+    "Fibrosa y serosa",
+    "Superficial y profunda",
+    "Endotelial y muscular"
+   ],
+   "answer": 0,
+   "explanation": "El peritoneo tiene una capa visceral y otra parietal que delimitan una cavidad."
+  },
+  {
+   "id": "digestivo-f4d2cc0e97",
+   "page": 23,
+   "stem": "¿Cuál de estos segmentos del colon es intraperitoneal según el temario?",
+   "options": [
+    "Colon sigmoideo",
+    "Colon ascendente",
+    "Colon descendente",
+    "Conducto anal",
+    "Tercio inferior del recto"
+   ],
+   "answer": 0,
+   "explanation": "El colon transverso y el sigmoideo son intraperitoneales; el ascendente y el descendente no aparecen en la lista."
+  },
+  {
+   "id": "digestivo-ce4940b5fc",
+   "page": 24,
+   "stem": "¿Cuál de estas NO es una estructura de la región bucal según el temario?",
+   "options": [
+    "Faringe",
+    "Lengua",
+    "Paladar",
+    "Glándulas salivares",
+    "Labios, mejillas y encías"
+   ],
+   "answer": 0,
+   "explanation": "La faringe se estudia dentro de las vísceras cervicales y torácicas, no en la región bucal."
+  },
+  {
+   "id": "digestivo-62ee4eccaf",
+   "page": 25,
+   "stem": "¿De qué dos partes consta la cavidad bucal (boca)?",
+   "options": [
+    "Vestíbulo bucal y cavidad bucal propiamente dicha",
+    "Nasofaringe y orofaringe",
+    "Paladar duro y blando",
+    "Vestíbulo y laringofaringe",
+    "Encías y alveolos"
+   ],
+   "answer": 0,
+   "explanation": "La boca consta del vestíbulo bucal y la cavidad bucal."
+  },
+  {
+   "id": "digestivo-cfa44bc30c",
+   "page": 25,
+   "stem": "¿Cómo se llama el contenido digestivo en el estómago y en el intestino delgado, respectivamente?",
+   "options": [
+    "Quimo y quilo",
+    "Quilo y quimo",
+    "Bolo y quimo",
+    "Quimo y heces",
+    "Bolo y quilo"
+   ],
+   "answer": 0,
+   "explanation": "El bolo se digiere en el estómago (quimo) y en el intestino delgado (quilo)."
+  },
+  {
+   "id": "digestivo-b4feb0908a",
+   "page": 26,
+   "stem": "¿Cómo se inicia la deglución?",
+   "options": [
+    "Voluntariamente en la cavidad bucal",
+    "Involuntariamente en el esófago",
+    "Por reflejo en el estómago",
+    "Involuntariamente en la laringe",
+    "Voluntariamente en el esófago"
+   ],
+   "answer": 0,
+   "explanation": "La deglución se inicia voluntariamente en la cavidad bucal."
+  },
+  {
+   "id": "digestivo-a3138ba618",
+   "page": 26,
+   "stem": "¿Qué facilita la formación de un bolo alimentario manejable?",
+   "options": [
+    "La masticación y la mezcla con la saliva",
+    "La acción del jugo gástrico",
+    "La bilis",
+    "La absorción de agua",
+    "El jugo pancreático"
+   ],
+   "answer": 0,
+   "explanation": "Masticar y mezclar con saliva forma un bolo manejable."
+  },
+  {
+   "id": "digestivo-13519686b2",
+   "page": 27,
+   "stem": "¿Cuántos dientes tiene un adulto?",
+   "options": [
+    "32",
+    "20",
+    "28",
+    "24",
+    "36"
+   ],
+   "answer": 0,
+   "explanation": "Los adultos tienen 32 dientes; los niños, 20."
+  },
+  {
+   "id": "digestivo-29dfd61942",
+   "page": 27,
+   "stem": "¿Cuántos dientes tiene un niño (dentición temporal)?",
+   "options": [
+    "20",
+    "32",
+    "24",
+    "16",
+    "28"
+   ],
+   "answer": 0,
+   "explanation": "Los niños tienen 20 dientes."
+  },
+  {
+   "id": "digestivo-654d8b3a71",
+   "page": 27,
+   "stem": "¿Cómo se llaman las cavidades óseas donde se alojan los dientes?",
+   "options": [
+    "Alveolos dentarios",
+    "Fosas pterigoideas",
+    "Senos maxilares",
+    "Agujeros mentonianos",
+    "Celdillas etmoidales"
+   ],
+   "answer": 0,
+   "explanation": "Los dientes se alojan en los alveolos dentarios."
+  },
+  {
+   "id": "digestivo-f8844444ff",
+   "page": 27,
+   "stem": "Además de la masticación, ¿en qué función participan los dientes?",
+   "options": [
+    "Articulación de las palabras",
+    "Secreción de saliva",
+    "Deglución involuntaria",
+    "Gusto",
+    "Absorción de fármacos"
+   ],
+   "answer": 0,
+   "explanation": "Los dientes participan en la masticación y la articulación de las palabras."
+  },
+  {
+   "id": "digestivo-ea9049e6e9",
+   "page": 28,
+   "stem": "¿Qué nervio inerva los dientes maxilares (superiores)?",
+   "options": [
+    "Nervios alveolares superiores, del NC V2",
+    "Nervio alveolar inferior, del NC V3",
+    "Nervio facial",
+    "Nervio glosofaríngeo",
+    "Nervio hipogloso"
+   ],
+   "answer": 0,
+   "explanation": "Los alveolares superiores (V2, maxilar) forman el plexo dentario que inerva los dientes maxilares."
+  },
+  {
+   "id": "digestivo-11be05ab10",
+   "page": 28,
+   "stem": "¿De qué división del trigémino procede el nervio alveolar inferior?",
+   "options": [
+    "V3 (mandibular)",
+    "V1 (oftálmica)",
+    "V2 (maxilar)",
+    "Del nervio facial",
+    "Del glosofaríngeo"
+   ],
+   "answer": 0,
+   "explanation": "El nervio alveolar inferior es rama de V3 e inerva los dientes mandibulares."
+  },
+  {
+   "id": "digestivo-e7899cba8e",
+   "page": 29,
+   "stem": "¿Qué separa el paladar duro?",
+   "options": [
+    "La cavidad oral de la nasal",
+    "La cavidad oral de la nasofaringe",
+    "La orofaringe de la laringofaringe",
+    "La nasofaringe de la laringe",
+    "El vestíbulo de la cavidad bucal"
+   ],
+   "answer": 0,
+   "explanation": "El paladar duro separa la cavidad oral de la nasal."
+  },
+  {
+   "id": "digestivo-e848efcc71",
+   "page": 29,
+   "stem": "¿Qué huesos forman el paladar duro?",
+   "options": [
+    "Apófisis palatinas de los maxilares y huesos palatinos",
+    "Vómer y etmoides",
+    "Mandíbula y hioides",
+    "Esfenoides y temporal",
+    "Huesos nasales y lagrimales"
+   ],
+   "answer": 0,
+   "explanation": "El paladar duro está formado por las apófisis palatinas de los maxilares y los huesos palatinos."
+  },
+  {
+   "id": "digestivo-5af8383969",
+   "page": 29,
+   "stem": "¿Qué separa el paladar blando?",
+   "options": [
+    "La cavidad oral de la nasofaringe",
+    "La cavidad oral de la nasal",
+    "La laringe de la faringe",
+    "El esófago del estómago",
+    "El vestíbulo de la cavidad bucal"
+   ],
+   "answer": 0,
+   "explanation": "El paladar blando separa la cavidad oral de la nasofaringe."
+  },
+  {
+   "id": "digestivo-828708561c",
+   "page": 29,
+   "stem": "¿Mediante qué estructuras se une el paladar blando a la lengua y la faringe?",
+   "options": [
+    "Arcos palatogloso y palatofaríngeo",
+    "Frenillo lingual",
+    "Ligamento estilohioideo",
+    "Músculo milohioideo",
+    "Arcos branquiales"
+   ],
+   "answer": 0,
+   "explanation": "El paladar blando se une a lengua y faringe mediante los arcos palatogloso y palatofaríngeo."
+  },
+  {
+   "id": "digestivo-2b9f6ebb04",
+   "page": 30,
+   "stem": "¿Cuál NO es una función de la lengua según el temario?",
+   "options": [
+    "Secreción de amilasa",
+    "Articulación",
+    "Deglución",
+    "Gusto",
+    "Limpieza bucal"
+   ],
+   "answer": 0,
+   "explanation": "Las funciones de la lengua son articulación, deglución, masticación, gusto y limpieza bucal. La amilasa la secretan las glándulas salivares."
+  },
+  {
+   "id": "digestivo-da6e08f59d",
+   "page": 30,
+   "stem": "¿Cómo se describe la lengua en el temario?",
+   "options": [
+    "Órgano muscular móvil cubierto por mucosa",
+    "Glándula exocrina",
+    "Órgano óseo cubierto de piel",
+    "Órgano linfático",
+    "Pliegue de peritoneo"
+   ],
+   "answer": 0,
+   "explanation": "La lengua es un órgano muscular móvil cubierto por mucosa."
+  },
+  {
+   "id": "digestivo-969f1ba9c2",
+   "page": 31,
+   "stem": "¿De qué arteria proceden las arterias de la lengua?",
+   "options": [
+    "Arteria lingual, rama de la carótida externa",
+    "Arteria facial, rama de la carótida interna",
+    "Arteria maxilar, rama de la subclavia",
+    "Arteria vertebral",
+    "Arteria tiroidea inferior"
+   ],
+   "answer": 0,
+   "explanation": "Las arterias de la lengua proceden de la arteria lingual, rama de la carótida externa."
+  },
+  {
+   "id": "digestivo-349b751546",
+   "page": 31,
+   "stem": "¿En qué vena desembocan las venas profundas de la lengua, importante para la absorción de fármacos?",
+   "options": [
+    "Vena sublingual",
+    "Vena yugular externa",
+    "Vena facial",
+    "Vena porta",
+    "Vena maxilar"
+   ],
+   "answer": 0,
+   "explanation": "Las venas profundas drenan en la vena sublingual, lo que explica la absorción sublingual de fármacos."
+  },
+  {
+   "id": "digestivo-778a66ce68",
+   "page": 32,
+   "stem": "¿Qué componente de la saliva comienza la digestión de los almidones?",
+   "options": [
+    "Amilasa",
+    "Lisozima",
+    "Inmunoglobulina A",
+    "Moco",
+    "Ácido clorhídrico"
+   ],
+   "answer": 0,
+   "explanation": "La amilasa salival inicia la digestión de los almidones."
+  },
+  {
+   "id": "digestivo-306d84b791",
+   "page": 32,
+   "stem": "¿Cuál de estos NO es un componente de la saliva según el temario?",
+   "options": [
+    "Ácido clorhídrico",
+    "Moco",
+    "Lisozima",
+    "Amilasa",
+    "Inmunoglobulina A"
+   ],
+   "answer": 0,
+   "explanation": "El ácido clorhídrico forma parte del jugo gástrico, no de la saliva."
+  },
+  {
+   "id": "digestivo-e8e3aec819",
+   "page": 32,
+   "stem": "¿Qué tipo de inmunoglobulina contiene la saliva?",
+   "options": [
+    "IgA",
+    "IgG",
+    "IgM",
+    "IgE",
+    "IgD"
+   ],
+   "answer": 0,
+   "explanation": "La saliva contiene inmunoglobulinas A."
+  },
+  {
+   "id": "digestivo-80c9456fb1",
+   "page": 32,
+   "stem": "¿Cuál de estas es una función de la saliva según el temario?",
+   "options": [
+    "Prevenir la caries dental",
+    "Emulsionar las grasas",
+    "Absorber agua",
+    "Producir insulina",
+    "Neutralizar el quimo en el duodeno"
+   ],
+   "answer": 0,
+   "explanation": "La saliva mantiene húmeda la mucosa, lubrica, inicia la digestión de almidones y previene la caries."
+  },
+  {
+   "id": "digestivo-63ddc30f7c",
+   "page": 33,
+   "stem": "¿Qué porción de la faringe está posterior a la nariz y superior al paladar blando?",
+   "options": [
+    "Nasofaringe",
+    "Orofaringe",
+    "Laringofaringe",
+    "Hipofaringe esofágica",
+    "Vestíbulo"
+   ],
+   "answer": 0,
+   "explanation": "La nasofaringe está detrás de la nariz y por encima del paladar blando."
+  },
+  {
+   "id": "digestivo-6b89696ab6",
+   "page": 33,
+   "stem": "¿Qué porción de la faringe se sitúa posterior a la boca?",
+   "options": [
+    "Bucofaringe u orofaringe",
+    "Nasofaringe",
+    "Laringofaringe",
+    "Cardias",
+    "Vestíbulo bucal"
+   ],
+   "answer": 0,
+   "explanation": "La bucofaringe u orofaringe está detrás de la boca."
+  },
+  {
+   "id": "digestivo-51e668799e",
+   "page": 33,
+   "stem": "¿Qué porción de la faringe se sitúa posterior a la laringe?",
+   "options": [
+    "Laringofaringe",
+    "Nasofaringe",
+    "Orofaringe",
+    "Bucofaringe",
+    "Rinofaringe"
+   ],
+   "answer": 0,
+   "explanation": "La laringofaringe está detrás de la laringe."
+  },
+  {
+   "id": "digestivo-a26d437e3c",
+   "page": 33,
+   "stem": "¿Dónde se sitúa la faringe respecto a las cavidades nasal y bucal?",
+   "options": [
+    "Posterior a ellas",
+    "Anterior a ellas",
+    "Inferior al esófago",
+    "Lateral a ellas",
+    "Dentro del tórax"
+   ],
+   "answer": 0,
+   "explanation": "La faringe es la porción superior expandida del sistema digestivo, posterior a las cavidades nasal y bucal."
+  },
+  {
+   "id": "digestivo-956b2c6cd8",
+   "page": 34,
+   "stem": "¿Qué longitud aproximada tiene el esófago?",
+   "options": [
+    "25 cm",
+    "10 cm",
+    "50 cm",
+    "6-7 m",
+    "1,5 m"
+   ],
+   "answer": 0,
+   "explanation": "El esófago es un tubo muscular de unos 25 cm con 3 porciones."
+  },
+  {
+   "id": "digestivo-0dfd62620d",
+   "page": 34,
+   "stem": "¿Qué tipo de músculo forma el tercio superior del esófago?",
+   "options": [
+    "Estriado (voluntario)",
+    "Liso (involuntario)",
+    "Mezcla de liso y estriado",
+    "Cardiaco",
+    "Solo tejido conjuntivo"
+   ],
+   "answer": 0,
+   "explanation": "El tercio superior es de músculo estriado; el inferior, liso; el medio, mixto."
+  },
+  {
+   "id": "digestivo-3913ce8b00",
+   "page": 34,
+   "stem": "¿Qué tipo de músculo forma el tercio inferior del esófago?",
+   "options": [
+    "Liso (involuntario)",
+    "Estriado (voluntario)",
+    "Mixto",
+    "Cardiaco",
+    "Esquelético con tendones"
+   ],
+   "answer": 0,
+   "explanation": "El tercio inferior del esófago es de músculo liso."
+  },
+  {
+   "id": "digestivo-756f1eee37",
+   "page": 34,
+   "stem": "¿Qué tipo de músculo hay en el tercio medio del esófago?",
+   "options": [
+    "Mezcla de liso y estriado",
+    "Solo estriado",
+    "Solo liso",
+    "Cardiaco",
+    "No tiene músculo"
+   ],
+   "answer": 0,
+   "explanation": "El tercio medio del esófago tiene una mezcla de músculo liso y estriado."
+  },
+  {
+   "id": "digestivo-9acd5d38c1",
+   "page": 35,
+   "stem": "¿A través de qué orificio se abre el esófago al estómago?",
+   "options": [
+    "Cardias",
+    "Píloro",
+    "Papila duodenal mayor",
+    "Válvula ileocecal",
+    "Hiato aórtico"
+   ],
+   "answer": 0,
+   "explanation": "La unión esofagogástrica se abre al estómago por el cardias."
+  },
+  {
+   "id": "digestivo-1c30b9e79a",
+   "page": 35,
+   "stem": "¿Qué función tiene la unión esofagogástrica?",
+   "options": [
+    "Impedir el reflujo del bolo alimenticio",
+    "Secretar ácido clorhídrico",
+    "Absorber nutrientes",
+    "Producir bilis",
+    "Iniciar la deglución"
+   ],
+   "answer": 0,
+   "explanation": "La unión esofagogástrica impide el reflujo del bolo alimenticio y se abre al estómago por el cardias."
+  },
+  {
+   "id": "digestivo-b1ccf18d71",
+   "page": 36,
+   "stem": "¿Entre qué estructuras se sitúa la cavidad abdominal?",
+   "options": [
+    "Entre el diafragma torácico y la abertura superior de la pelvis",
+    "Entre el esternón y el pubis",
+    "Entre la faringe y el diafragma",
+    "Entre el ombligo y el periné",
+    "Entre el diafragma y el suelo pélvico exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "La cavidad abdominal está entre el diafragma y la abertura superior de la pelvis."
+  },
+  {
+   "id": "digestivo-cf6323e353",
+   "page": 36,
+   "stem": "Además de órganos digestivos, ¿qué otros órganos contiene la cavidad abdominal según el temario?",
+   "options": [
+    "Riñones, mayor parte de los uréteres y bazo",
+    "Corazón y pulmones",
+    "Vejiga y útero exclusivamente",
+    "Tiroides y timo",
+    "Tráquea y esófago cervical"
+   ],
+   "answer": 0,
+   "explanation": "Contiene la mayoría de los órganos digestivos, parte del sistema urogenital (riñones y uréteres) y el bazo."
+  },
+  {
+   "id": "digestivo-d928cd3a9a",
+   "page": 37,
+   "stem": "¿En cuántos cuadrantes o regiones se puede dividir la cavidad abdominal?",
+   "options": [
+    "4 cuadrantes o 9 regiones",
+    "2 cuadrantes o 6 regiones",
+    "4 cuadrantes o 6 regiones",
+    "6 cuadrantes o 12 regiones",
+    "3 cuadrantes o 9 regiones"
+   ],
+   "answer": 0,
+   "explanation": "El abdomen se divide en 4 cuadrantes o 9 regiones."
+  },
+  {
+   "id": "digestivo-53bb62ae87",
+   "page": 37,
+   "stem": "¿Qué región abdominal ocupa la parte central superior, entre ambos hipocondrios?",
+   "options": [
+    "Epigastrio",
+    "Hipogastrio",
+    "Mesogastrio",
+    "Fosa ilíaca",
+    "Flanco"
+   ],
+   "answer": 0,
+   "explanation": "El epigastrio es la región central superior, entre el hipocondrio derecho y el izquierdo."
+  },
+  {
+   "id": "digestivo-f739bf1d85",
+   "page": 37,
+   "stem": "¿Cómo se llama también la región umbilical?",
+   "options": [
+    "Mesogastrio",
+    "Epigastrio",
+    "Hipogastrio",
+    "Hipocondrio",
+    "Región inguinal"
+   ],
+   "answer": 0,
+   "explanation": "La región umbilical también se denomina mesogastrio."
+  },
+  {
+   "id": "digestivo-48cf5f1bf8",
+   "page": 37,
+   "stem": "¿Qué región abdominal está en la parte central inferior?",
+   "options": [
+    "Hipogastrio",
+    "Epigastrio",
+    "Mesogastrio",
+    "Hipocondrio izquierdo",
+    "Región lateral derecha"
+   ],
+   "answer": 0,
+   "explanation": "El hipogastrio es la región central inferior, entre ambas regiones inguinales."
+  },
+  {
+   "id": "digestivo-0e7b3a086a",
+   "page": 38,
+   "stem": "¿Cómo se llama la capa grasa de la fascia superficial del abdomen?",
+   "options": [
+    "Fascia de Camper",
+    "Fascia de Scarpa",
+    "Fascia transversal",
+    "Aponeurosis del oblicuo externo",
+    "Peritoneo parietal"
+   ],
+   "answer": 0,
+   "explanation": "La capa superficial grasa es la fascia de Camper."
+  },
+  {
+   "id": "digestivo-04bb10585d",
+   "page": 38,
+   "stem": "¿Cómo se llama la capa membranosa profunda de la fascia superficial del abdomen?",
+   "options": [
+    "Fascia de Scarpa",
+    "Fascia de Camper",
+    "Fascia transversal",
+    "Línea alba",
+    "Fascia endotorácica"
+   ],
+   "answer": 0,
+   "explanation": "La capa profunda membranosa es la fascia de Scarpa."
+  },
+  {
+   "id": "digestivo-fec21b42ae",
+   "page": 39,
+   "stem": "¿Qué peritoneo tapiza la superficie interna de la pared abdominopélvica?",
+   "options": [
+    "Peritoneo parietal",
+    "Peritoneo visceral",
+    "Omento mayor",
+    "Mesenterio",
+    "Fascia de Scarpa"
+   ],
+   "answer": 0,
+   "explanation": "El peritoneo parietal tapiza la pared; el visceral reviste las vísceras."
+  },
+  {
+   "id": "digestivo-a4d57e070d",
+   "page": 39,
+   "stem": "¿Cómo se describe el peritoneo en el temario?",
+   "options": [
+    "Membrana serosa transparente, continua, resbaladiza y brillante",
+    "Capa muscular gruesa",
+    "Membrana mucosa con glándulas",
+    "Tejido óseo laminar",
+    "Capa grasa subcutánea"
+   ],
+   "answer": 0,
+   "explanation": "El peritoneo es una membrana serosa transparente, continua, resbaladiza y brillante."
+  },
+  {
+   "id": "digestivo-d5cab964fd",
+   "page": 40,
+   "stem": "¿Cuál de estos es un ejemplo de mesenterio citado en el temario?",
+   "options": [
+    "Mesocolon transverso",
+    "Fascia de Camper",
+    "Peritoneo parietal",
+    "Fascia de Scarpa",
+    "Ligamento inguinal"
+   ],
+   "answer": 0,
+   "explanation": "El temario cita el mesenterio del intestino delgado, el mesocolon transverso y el mesocolon sigmoide."
+  },
+  {
+   "id": "digestivo-a310822f44",
+   "page": 40,
+   "stem": "¿Cómo se produce un mesenterio?",
+   "options": [
+    "Por la invaginación del peritoneo por parte de un órgano",
+    "Por la fusión de dos fascias musculares",
+    "Por el crecimiento del tejido adiposo",
+    "Por la osificación de un ligamento",
+    "Por la unión de dos membranas mucosas"
+   ],
+   "answer": 0,
+   "explanation": "El mesenterio se produce por la invaginación del peritoneo por un órgano, en continuidad con el peritoneo visceral y parietal."
+  },
+  {
+   "id": "digestivo-1a4ba3fb6d",
+   "page": 41,
+   "stem": "¿En qué sacos se divide la cavidad peritoneal?",
+   "options": [
+    "Saco mayor y saco menor (bolsa omental)",
+    "Saco anterior y posterior",
+    "Saco derecho e izquierdo",
+    "Saco supracólico y pélvico",
+    "Saco pleural y pericárdico"
+   ],
+   "answer": 0,
+   "explanation": "La cavidad peritoneal se divide en saco mayor y saco menor o bolsa omental."
+  },
+  {
+   "id": "digestivo-14a5d67c9b",
+   "page": 41,
+   "stem": "¿Qué estructura divide la cavidad abdominal en compartimentos supracólico e infracólico?",
+   "options": [
+    "Mesocolon transverso",
+    "Omento menor",
+    "Ligamento falciforme",
+    "Mesocolon sigmoide",
+    "Diafragma"
+   ],
+   "answer": 0,
+   "explanation": "El mesocolon transverso separa el compartimento supracólico del infracólico."
+  },
+  {
+   "id": "digestivo-b9ecec9f1f",
+   "page": 41,
+   "stem": "¿Qué órganos contiene el compartimento supracólico?",
+   "options": [
+    "Estómago, hígado y bazo",
+    "Intestino delgado y colon ascendente",
+    "Colon descendente y sigmoide",
+    "Recto y vejiga",
+    "Riñones y uréteres"
+   ],
+   "answer": 0,
+   "explanation": "El compartimento supracólico contiene estómago, hígado y bazo."
+  },
+  {
+   "id": "digestivo-abc475fa1e",
+   "page": 41,
+   "stem": "¿Qué contiene el compartimento infracólico?",
+   "options": [
+    "Intestino delgado y colon ascendente y descendente",
+    "Estómago y bazo",
+    "Hígado y vesícula",
+    "Páncreas y duodeno proximal",
+    "Esófago abdominal"
+   ],
+   "answer": 0,
+   "explanation": "El compartimento infracólico contiene el intestino delgado y el colon ascendente y descendente."
+  },
+  {
+   "id": "digestivo-5872bc9d61",
+   "page": 41,
+   "stem": "¿Dónde se sitúa el compartimento infracólico respecto al omento mayor?",
+   "options": [
+    "Posterior al omento mayor",
+    "Anterior al omento mayor",
+    "Superior al omento mayor",
+    "Dentro del omento menor",
+    "Lateral al omento mayor"
+   ],
+   "answer": 0,
+   "explanation": "El compartimento infracólico se sitúa posterior al omento mayor."
+  },
+  {
+   "id": "digestivo-fa62e0b27e",
+   "page": 42,
+   "stem": "¿Qué es un omento o epiplón?",
+   "options": [
+    "Una prolongación o pliegue bilaminar de peritoneo",
+    "Una glándula digestiva",
+    "Un conducto biliar",
+    "Una capa de músculo liso",
+    "Un ganglio linfático"
+   ],
+   "answer": 0,
+   "explanation": "Un omento es una prolongación o pliegue bilaminar de peritoneo, mayor o menor."
+  },
+  {
+   "id": "digestivo-7553424d63",
+   "page": 42,
+   "stem": "¿Qué es un ligamento peritoneal?",
+   "options": [
+    "Doble capa de peritoneo que conecta un órgano con otro o con la pared abdominal",
+    "Banda de tejido óseo",
+    "Tendón muscular",
+    "Capa única de peritoneo visceral",
+    "Conducto vascular"
+   ],
+   "answer": 0,
+   "explanation": "Un ligamento peritoneal es una doble capa de peritoneo que conecta un órgano con otro o con la pared."
+  },
+  {
+   "id": "digestivo-83bf03c1ff",
+   "page": 44,
+   "stem": "En posición supina, ¿en qué cuadrantes suele encontrarse el estómago?",
+   "options": [
+    "Superiores derecho e izquierdo",
+    "Inferiores derecho e izquierdo",
+    "Solo el inferior izquierdo",
+    "Solo el inferior derecho",
+    "Superior derecho e inferior derecho"
+   ],
+   "answer": 0,
+   "explanation": "En supino, el estómago suele estar en los cuadrantes superiores derecho e izquierdo."
+  },
+  {
+   "id": "digestivo-b4146a3710",
+   "page": 44,
+   "stem": "¿Cómo se clasifica el estómago respecto al peritoneo?",
+   "options": [
+    "Intraperitoneal",
+    "Retroperitoneal",
+    "Subperitoneal",
+    "Extraperitoneal pélvico",
+    "Retroperitoneal secundario"
+   ],
+   "answer": 0,
+   "explanation": "El estómago es un órgano intraperitoneal."
+  },
+  {
+   "id": "digestivo-886804d6ef",
+   "page": 45,
+   "stem": "¿Cómo se llama la mezcla de alimentos y jugos tras la digestión enzimática en el estómago?",
+   "options": [
+    "Quimo",
+    "Quilo",
+    "Bolo",
+    "Bilis",
+    "Heces"
+   ],
+   "answer": 0,
+   "explanation": "En el estómago los alimentos se mezclan y se digieren formando el quimo."
+  },
+  {
+   "id": "digestivo-011bad6b4a",
+   "page": 45,
+   "stem": "¿Qué compone el jugo gástrico según el temario?",
+   "options": [
+    "Ácido clorhídrico, moco y enzimas",
+    "Amilasa, lisozima e IgA",
+    "Bilis y sales biliares",
+    "Insulina y glucagón",
+    "Bicarbonato y lipasa exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "El jugo gástrico está compuesto por ácido clorhídrico, moco y enzimas."
+  },
+  {
+   "id": "digestivo-e68e6402cf",
+   "page": 45,
+   "stem": "¿Qué puede provocar una producción insuficiente de moco gástrico?",
+   "options": [
+    "Úlcera gástrica",
+    "Hernia umbilical",
+    "Cálculos biliares",
+    "Apendicitis",
+    "Hemorroides"
+   ],
+   "answer": 0,
+   "explanation": "Si no hay suficiente moco, el ácido lesiona la mucosa y provoca úlcera gástrica."
+  },
+  {
+   "id": "digestivo-0712c9f3c5",
+   "page": 45,
+   "stem": "¿Qué microorganismo se cita como posible causa de úlcera gástrica?",
+   "options": [
+    "Helicobacter pylori",
+    "Escherichia coli",
+    "Salmonella",
+    "Staphylococcus aureus",
+    "Candida albicans"
+   ],
+   "answer": 0,
+   "explanation": "La úlcera gástrica también puede deberse a la infección por Helicobacter pylori."
+  },
+  {
+   "id": "digestivo-bad4bba184",
+   "page": 45,
+   "stem": "¿Qué patología del estómago se menciona junto al tratamiento con antiácidos?",
+   "options": [
+    "Hernia de hiato",
+    "Hernia umbilical",
+    "Apendicitis",
+    "Pancreatitis",
+    "Colelitiasis"
+   ],
+   "answer": 0,
+   "explanation": "El temario menciona la hernia de hiato (antiácidos)."
+  },
+  {
+   "id": "digestivo-3220d87b07",
+   "page": 46,
+   "stem": "¿Qué tronco arterial irriga el estómago?",
+   "options": [
+    "Tronco celíaco",
+    "Arteria mesentérica superior",
+    "Arteria mesentérica inferior",
+    "Arteria ilíaca interna",
+    "Arteria renal"
+   ],
+   "answer": 0,
+   "explanation": "El estómago se irriga por ramas del tronco celíaco."
+  },
+  {
+   "id": "digestivo-9af1a38432",
+   "page": 46,
+   "stem": "¿Qué arterias irrigan la curvatura menor del estómago?",
+   "options": [
+    "Arterias gástricas",
+    "Arterias gastroomentales",
+    "Arterias gástricas cortas exclusivamente",
+    "Arterias pancreatoduodenales",
+    "Arterias cólicas"
+   ],
+   "answer": 0,
+   "explanation": "La curvatura menor se irriga por las arterias gástricas."
+  },
+  {
+   "id": "digestivo-3fdc5bbdd0",
+   "page": 46,
+   "stem": "¿Qué arterias irrigan la curvatura mayor del estómago?",
+   "options": [
+    "Arterias gastroomentales o gastroepiploicas",
+    "Arterias gástricas izquierda y derecha",
+    "Arterias yeyunales",
+    "Arterias cólicas",
+    "Arteria rectal superior"
+   ],
+   "answer": 0,
+   "explanation": "La curvatura mayor se irriga por las arterias gastroomentales (gastroepiploicas)."
+  },
+  {
+   "id": "digestivo-930b6f25dd",
+   "page": 47,
+   "stem": "¿Dónde drenan las venas gástricas izquierda y derecha?",
+   "options": [
+    "En la vena porta hepática",
+    "En la vena cava inferior directamente",
+    "En la vena mesentérica inferior",
+    "En la vena renal",
+    "En la vena ácigos"
+   ],
+   "answer": 0,
+   "explanation": "Las venas gástricas de la curvatura menor drenan en la vena porta hepática."
+  },
+  {
+   "id": "digestivo-f49d18046c",
+   "page": 47,
+   "stem": "¿Qué curvatura del estómago drenan las venas gástricas izquierda y derecha?",
+   "options": [
+    "La curvatura menor",
+    "La curvatura mayor",
+    "El fundus exclusivamente",
+    "El píloro exclusivamente",
+    "El cardias exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "Las venas gástricas drenan la curvatura menor; las gastroomentales, la mayor."
+  },
+  {
+   "id": "digestivo-08dda4aa6f",
+   "page": 48,
+   "stem": "¿Desde dónde hasta dónde se extiende el duodeno?",
+   "options": [
+    "Desde el píloro hasta la flexura duodenoyeyunal",
+    "Desde el cardias hasta el píloro",
+    "Desde la flexura duodenoyeyunal hasta la unión ileocecal",
+    "Desde el ciego hasta el recto",
+    "Desde el esófago hasta el yeyuno"
+   ],
+   "answer": 0,
+   "explanation": "El duodeno va del píloro a la flexura duodenoyeyunal."
+  },
+  {
+   "id": "digestivo-9ae7992e08",
+   "page": 48,
+   "stem": "¿Qué longitud aproximada tiene el duodeno?",
+   "options": [
+    "25 cm",
+    "6-7 m",
+    "1,5 m",
+    "10 cm",
+    "50 cm"
+   ],
+   "answer": 0,
+   "explanation": "El duodeno mide unos 25 cm."
+  },
+  {
+   "id": "digestivo-53408bec66",
+   "page": 48,
+   "stem": "¿Alrededor de qué estructura forma una C el duodeno?",
+   "options": [
+    "La cabeza del páncreas",
+    "La vesícula biliar",
+    "El bazo",
+    "El riñón izquierdo",
+    "La cola del páncreas"
+   ],
+   "answer": 0,
+   "explanation": "El duodeno forma una C alrededor de la cabeza del páncreas."
+  },
+  {
+   "id": "digestivo-39905392e8",
+   "page": 48,
+   "stem": "¿Cuántas porciones tiene el duodeno?",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "El duodeno tiene 4 porciones."
+  },
+  {
+   "id": "digestivo-136d355ada",
+   "page": 49,
+   "stem": "¿De qué arteria procede la arteria pancreaticoduodenal superior?",
+   "options": [
+    "Arteria gastroduodenal",
+    "Arteria mesentérica superior",
+    "Arteria esplénica",
+    "Arteria mesentérica inferior",
+    "Arteria gástrica izquierda"
+   ],
+   "answer": 0,
+   "explanation": "Tronco celíaco → hepática común → gastroduodenal → pancreaticoduodenal superior."
+  },
+  {
+   "id": "digestivo-d6764be1d3",
+   "page": 49,
+   "stem": "¿De qué arteria procede la arteria pancreatoduodenal inferior?",
+   "options": [
+    "Arteria mesentérica superior",
+    "Arteria gastroduodenal",
+    "Tronco celíaco directamente",
+    "Arteria mesentérica inferior",
+    "Arteria esplénica"
+   ],
+   "answer": 0,
+   "explanation": "La arteria pancreatoduodenal inferior es rama de la arteria mesentérica superior."
+  },
+  {
+   "id": "digestivo-dccf2997bb",
+   "page": 49,
+   "stem": "¿De qué arteria es rama la arteria gastroduodenal?",
+   "options": [
+    "Arteria hepática común",
+    "Arteria esplénica",
+    "Arteria mesentérica superior",
+    "Arteria gástrica izquierda",
+    "Arteria mesentérica inferior"
+   ],
+   "answer": 0,
+   "explanation": "La arteria gastroduodenal procede de la arteria hepática común, rama del tronco celíaco."
+  },
+  {
+   "id": "digestivo-f10f8ac84b",
+   "page": 50,
+   "stem": "¿Dónde se localiza el hígado?",
+   "options": [
+    "En el hipocondrio derecho y parte de la región epigástrica",
+    "En el hipocondrio izquierdo",
+    "En la fosa ilíaca derecha",
+    "En el hipogastrio",
+    "En la región umbilical exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "El hígado está en el hipocondrio derecho y parte del epigastrio."
+  },
+  {
+   "id": "digestivo-fd0b076d87",
+   "page": 50,
+   "stem": "¿Cómo es la cara diafragmática del hígado?",
+   "options": [
+    "Convexa",
+    "Plana",
+    "Cóncava",
+    "Irregular con surcos profundos",
+    "Lobulada"
+   ],
+   "answer": 0,
+   "explanation": "La cara diafragmática es convexa y la visceral, plana o cóncava."
+  },
+  {
+   "id": "digestivo-b4344f9763",
+   "page": 51,
+   "stem": "¿Cuánto pesa aproximadamente el hígado?",
+   "options": [
+    "1,5 kg",
+    "500 g",
+    "3 kg",
+    "150 g",
+    "5 kg"
+   ],
+   "answer": 0,
+   "explanation": "El hígado pesa unos 1,5 kg."
+  },
+  {
+   "id": "digestivo-e54095d22d",
+   "page": 51,
+   "stem": "Según el temario, ¿a qué lóbulo pertenecen los lóbulos caudado y cuadrado?",
+   "options": [
+    "Al lóbulo derecho",
+    "Al lóbulo izquierdo",
+    "Son lóbulos independientes del hígado",
+    "Al páncreas",
+    "A la vesícula biliar"
+   ],
+   "answer": 0,
+   "explanation": "El temario describe dos lóbulos: derecho (con caudado y cuadrado) e izquierdo."
+  },
+  {
+   "id": "digestivo-1e013eef79",
+   "page": 51,
+   "stem": "¿Qué función tiene la bilis según el temario?",
+   "options": [
+    "Emulsionar las grasas y ayudar a eliminar colesterol",
+    "Digerir almidones",
+    "Producir insulina",
+    "Neutralizar bacterias en la boca",
+    "Absorber agua"
+   ],
+   "answer": 0,
+   "explanation": "La bilis emulsiona las grasas y ayuda a eliminar el colesterol."
+  },
+  {
+   "id": "digestivo-a2cd13869d",
+   "page": 51,
+   "stem": "¿Qué sustancia almacena el hígado?",
+   "options": [
+    "Glucógeno",
+    "Insulina",
+    "Amilasa",
+    "Ácido clorhídrico",
+    "Lisozima"
+   ],
+   "answer": 0,
+   "explanation": "El hígado almacena glucógeno, además de secretar bilis y eliminar tóxicos."
+  },
+  {
+   "id": "digestivo-3abbaed4a9",
+   "page": 52,
+   "stem": "¿Qué estructuras forman la tríada portal?",
+   "options": [
+    "Arteria hepática propia, vena porta hepática y conducto colédoco",
+    "Vena cava inferior, venas hepáticas y conducto cístico",
+    "Arteria esplénica, vena esplénica y conducto pancreático",
+    "Arteria gástrica izquierda, vena porta y conducto cístico",
+    "Arteria mesentérica superior, vena mesentérica superior y colédoco"
+   ],
+   "answer": 0,
+   "explanation": "La tríada portal la forman la arteria hepática propia, la vena porta y el colédoco, que entran por el hilio hepático."
+  },
+  {
+   "id": "digestivo-a55bdb7308",
+   "page": 52,
+   "stem": "¿Por dónde penetra la tríada portal en el hígado?",
+   "options": [
+    "Por el hilio hepático",
+    "Por el área desnuda",
+    "Por la cara diafragmática",
+    "Por el ligamento falciforme",
+    "Por la fosa de la vesícula biliar"
+   ],
+   "answer": 0,
+   "explanation": "Los elementos de la tríada portal entran juntos por el hilio hepático."
+  },
+  {
+   "id": "digestivo-c352fd0fa9",
+   "page": 53,
+   "stem": "¿En cuántos segmentos funcionales se divide el hígado?",
+   "options": [
+    "8",
+    "4",
+    "2",
+    "6",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "La división funcional del hígado tiene 8 segmentos."
+  },
+  {
+   "id": "digestivo-161cc57d25",
+   "page": 53,
+   "stem": "¿Qué forma tienen los lobulillos hepáticos?",
+   "options": [
+    "Hexagonal",
+    "Circular",
+    "Triangular",
+    "Cuadrada",
+    "Piramidal"
+   ],
+   "answer": 0,
+   "explanation": "Los lobulillos hepáticos son hexagonales, con una vena central."
+  },
+  {
+   "id": "digestivo-bb55f97230",
+   "page": 53,
+   "stem": "¿Qué estructura ocupa el centro de un lobulillo hepático?",
+   "options": [
+    "Una vena central",
+    "Un conducto biliar",
+    "Una arteria hepática",
+    "Un ganglio linfático",
+    "La vesícula biliar"
+   ],
+   "answer": 0,
+   "explanation": "Cada lobulillo tiene una vena central de la que salen radialmente sinusoides y placas de hepatocitos."
+  },
+  {
+   "id": "digestivo-400d2ec9d7",
+   "page": 53,
+   "stem": "¿Qué son los sinusoides hepáticos?",
+   "options": [
+    "Capilares grandes",
+    "Conductos biliares",
+    "Células hepáticas",
+    "Ganglios linfáticos",
+    "Fibras musculares"
+   ],
+   "answer": 0,
+   "explanation": "Los sinusoides son capilares grandes que salen radialmente de la vena central."
+  },
+  {
+   "id": "digestivo-eea91fe942",
+   "page": 53,
+   "stem": "¿Dónde se almacena y concentra la bilis?",
+   "options": [
+    "En la vesícula biliar",
+    "En el páncreas",
+    "En el duodeno",
+    "En los sinusoides",
+    "En el bazo"
+   ],
+   "answer": 0,
+   "explanation": "La bilis se almacena y concentra en la vesícula biliar."
+  },
+  {
+   "id": "digestivo-f72cea70b5",
+   "page": 53,
+   "stem": "¿Dónde secretan bilis los hepatocitos en primer lugar?",
+   "options": [
+    "En los conductillos biliares",
+    "En la vena central",
+    "En los sinusoides",
+    "En el conducto colédoco directamente",
+    "En la vena porta"
+   ],
+   "answer": 0,
+   "explanation": "Los hepatocitos secretan bilis en los conductillos biliares, que drenan después en conductos interlobulillares y colectores."
+  },
+  {
+   "id": "digestivo-d430048d95",
+   "page": 54,
+   "stem": "¿Qué longitud tiene la vesícula biliar?",
+   "options": [
+    "7-10 cm",
+    "2-3 cm",
+    "15-20 cm",
+    "25 cm",
+    "1-2 cm"
+   ],
+   "answer": 0,
+   "explanation": "La vesícula biliar mide entre 7 y 10 cm."
+  },
+  {
+   "id": "digestivo-356b20f39b",
+   "page": 54,
+   "stem": "¿Dónde se encuentra la vesícula biliar?",
+   "options": [
+    "En su fosa, en la cara visceral del hígado",
+    "En la cara diafragmática del hígado",
+    "Detrás del páncreas",
+    "En el hipocondrio izquierdo",
+    "En el omento mayor"
+   ],
+   "answer": 0,
+   "explanation": "La vesícula ocupa la fosa de la vesícula biliar en la cara visceral del hígado."
+  },
+  {
+   "id": "digestivo-85fbfd7b1c",
+   "page": 54,
+   "stem": "¿Qué conductos se unen para formar el colédoco?",
+   "options": [
+    "Conducto cístico y conducto hepático común",
+    "Conducto pancreático y conducto cístico",
+    "Conductos hepáticos derecho e izquierdo",
+    "Conducto pancreático principal y accesorio",
+    "Conducto colédoco y pancreático"
+   ],
+   "answer": 0,
+   "explanation": "El conducto cístico se une al hepático común para formar el colédoco."
+  },
+  {
+   "id": "digestivo-d272fedbe3",
+   "page": 54,
+   "stem": "¿Entre qué estructuras pasa el conducto cístico?",
+   "options": [
+    "Entre las hojas del omento menor",
+    "Entre las hojas del omento mayor",
+    "Por el mesocolon transverso",
+    "Por el ligamento falciforme",
+    "Por detrás del páncreas"
+   ],
+   "answer": 0,
+   "explanation": "El conducto cístico pasa entre las hojas del omento menor, paralelo al hepático común."
+  },
+  {
+   "id": "digestivo-ef163fdf47",
+   "page": 55,
+   "stem": "¿Qué arteria irriga el hígado?",
+   "options": [
+    "Arteria hepática propia, rama (inicialmente común) del tronco celíaco",
+    "Arteria mesentérica superior",
+    "Arteria esplénica",
+    "Arteria gástrica izquierda",
+    "Arteria renal derecha"
+   ],
+   "answer": 0,
+   "explanation": "El hígado se irriga por la arteria hepática propia, procedente de la hepática común (tronco celíaco)."
+  },
+  {
+   "id": "digestivo-fa70e299ca",
+   "page": 55,
+   "stem": "¿Qué venas se unen para formar la vena porta?",
+   "options": [
+    "Vena esplénica y vena mesentérica superior",
+    "Venas hepáticas y vena cava inferior",
+    "Venas renales",
+    "Vena mesentérica inferior y vena cava",
+    "Venas gástricas cortas"
+   ],
+   "answer": 0,
+   "explanation": "La vena porta se forma por la unión de la vena esplénica y la vena mesentérica superior."
+  },
+  {
+   "id": "digestivo-7ed1faff78",
+   "page": 55,
+   "stem": "¿Dónde drenan las venas hepáticas?",
+   "options": [
+    "En la vena cava inferior",
+    "En la vena porta",
+    "En la vena esplénica",
+    "En la vena mesentérica superior",
+    "En la vena ácigos"
+   ],
+   "answer": 0,
+   "explanation": "Las venas hepáticas drenan en la vena cava inferior."
+  },
+  {
+   "id": "digestivo-5634b338cb",
+   "page": 56,
+   "stem": "¿Cómo se clasifica el páncreas respecto al peritoneo?",
+   "options": [
+    "Retroperitoneal",
+    "Intraperitoneal",
+    "Libre en la cavidad peritoneal",
+    "Dentro del omento mayor",
+    "Intrapélvico"
+   ],
+   "answer": 0,
+   "explanation": "El páncreas es un órgano retroperitoneal."
+  },
+  {
+   "id": "digestivo-7a46338b69",
+   "page": 56,
+   "stem": "¿Dónde se sitúa el páncreas?",
+   "options": [
+    "En el epigastrio, detrás del estómago, entre el duodeno y el bazo",
+    "En el hipocondrio derecho, bajo el hígado",
+    "En la fosa ilíaca izquierda",
+    "Delante del estómago",
+    "En el hipogastrio"
+   ],
+   "answer": 0,
+   "explanation": "El páncreas está en el epigastrio, detrás del estómago, entre el duodeno y el bazo."
+  },
+  {
+   "id": "digestivo-b7e41f9ea6",
+   "page": 56,
+   "stem": "¿Qué hormonas produce la parte endocrina del páncreas?",
+   "options": [
+    "Glucagón e insulina",
+    "Adrenalina y cortisol",
+    "Tiroxina y calcitonina",
+    "Gastrina y secretina",
+    "Bilis y colesterol"
+   ],
+   "answer": 0,
+   "explanation": "La parte endocrina del páncreas produce glucagón e insulina."
+  },
+  {
+   "id": "digestivo-30e7b94799",
+   "page": 56,
+   "stem": "¿Qué células producen el jugo pancreático?",
+   "options": [
+    "Células acinares",
+    "Hepatocitos",
+    "Células de los islotes",
+    "Células parietales",
+    "Eritrocitos"
+   ],
+   "answer": 0,
+   "explanation": "El jugo pancreático procede de las células acinares (parte exocrina)."
+  },
+  {
+   "id": "digestivo-aca9772b5d",
+   "page": 57,
+   "stem": "¿Dónde empieza el conducto pancreático principal?",
+   "options": [
+    "En la cola del páncreas",
+    "En la cabeza del páncreas",
+    "En el duodeno",
+    "En la vesícula biliar",
+    "En el cuello del páncreas"
+   ],
+   "answer": 0,
+   "explanation": "El conducto pancreático principal comienza en la cola del páncreas."
+  },
+  {
+   "id": "digestivo-8ac670a1fc",
+   "page": 57,
+   "stem": "¿Cómo se llama la estructura que forman al unirse el conducto pancreático y el colédoco?",
+   "options": [
+    "Ampolla hepatopancreática (de Vater)",
+    "Papila duodenal menor",
+    "Conducto cístico",
+    "Bolsa omental",
+    "Hilio hepático"
+   ],
+   "answer": 0,
+   "explanation": "Los conductos pancreático y colédoco se unen formando la ampolla hepatopancreática (de Vater)."
+  },
+  {
+   "id": "digestivo-d3f14968c5",
+   "page": 57,
+   "stem": "¿En qué porción del duodeno desemboca la ampolla hepatopancreática?",
+   "options": [
+    "Porción descendente",
+    "Primera porción (superior)",
+    "Porción horizontal",
+    "Porción ascendente",
+    "Flexura duodenoyeyunal"
+   ],
+   "answer": 0,
+   "explanation": "La ampolla desemboca en la porción descendente del duodeno, en la papila duodenal mayor."
+  },
+  {
+   "id": "digestivo-bc856a0a46",
+   "page": 57,
+   "stem": "¿En qué estructura desemboca la ampolla de Vater?",
+   "options": [
+    "En el vértice de la papila duodenal mayor",
+    "En el píloro",
+    "En el cardias",
+    "En la papila duodenal menor",
+    "En la válvula ileocecal"
+   ],
+   "answer": 0,
+   "explanation": "La ampolla de Vater desemboca en el vértice de la papila duodenal mayor."
+  },
+  {
+   "id": "digestivo-2958778eb8",
+   "page": 58,
+   "stem": "¿De qué arteria son ramas las arterias pancreáticas?",
+   "options": [
+    "Arteria esplénica",
+    "Arteria mesentérica inferior",
+    "Arteria gástrica derecha",
+    "Arteria cólica media",
+    "Arteria renal izquierda"
+   ],
+   "answer": 0,
+   "explanation": "Las arterias pancreáticas son ramas de la arteria esplénica (tronco celíaco)."
+  },
+  {
+   "id": "digestivo-d6fe7bcb8b",
+   "page": 58,
+   "stem": "¿Qué arteria proporciona las arterias pancreatoduodenales inferiores al páncreas?",
+   "options": [
+    "Arteria mesentérica superior",
+    "Tronco celíaco",
+    "Arteria esplénica",
+    "Arteria gastroduodenal",
+    "Arteria mesentérica inferior"
+   ],
+   "answer": 0,
+   "explanation": "Las pancreatoduodenales inferiores son ramas de la arteria mesentérica superior."
+  },
+  {
+   "id": "digestivo-f67cb9cafc",
+   "page": 59,
+   "stem": "¿Dónde drenan las venas pancreáticas?",
+   "options": [
+    "En la vena esplénica",
+    "En la vena cava inferior",
+    "En la vena mesentérica inferior",
+    "En las venas hepáticas",
+    "En la vena renal izquierda"
+   ],
+   "answer": 0,
+   "explanation": "Las venas pancreáticas drenan en la vena esplénica."
+  },
+  {
+   "id": "digestivo-a304cfcdd4",
+   "page": 59,
+   "stem": "¿Dónde drenan las venas pancreatoduodenales?",
+   "options": [
+    "En la vena mesentérica superior",
+    "En la vena esplénica",
+    "En la vena cava inferior",
+    "En la vena gástrica izquierda",
+    "En la vena mesentérica inferior"
+   ],
+   "answer": 0,
+   "explanation": "Las venas pancreatoduodenales drenan en la vena mesentérica superior."
+  },
+  {
+   "id": "digestivo-10479ba33e",
+   "page": 60,
+   "stem": "¿Dónde se sitúa el bazo?",
+   "options": [
+    "En el hipocondrio izquierdo",
+    "En el hipocondrio derecho",
+    "En el epigastrio",
+    "En la fosa ilíaca izquierda",
+    "En el hipogastrio"
+   ],
+   "answer": 0,
+   "explanation": "El bazo se sitúa en el hipocondrio izquierdo."
+  },
+  {
+   "id": "digestivo-e10d11246f",
+   "page": 60,
+   "stem": "¿Qué tipo de órgano es el bazo?",
+   "options": [
+    "Linfático",
+    "Glándula exocrina digestiva",
+    "Glándula endocrina",
+    "Órgano respiratorio",
+    "Órgano muscular"
+   ],
+   "answer": 0,
+   "explanation": "El bazo es un órgano linfático que participa en la defensa y controla eritrocitos viejos y plaquetas rotas."
+  },
+  {
+   "id": "digestivo-f21eff215d",
+   "page": 60,
+   "stem": "¿Qué controla el bazo además de participar en la defensa del organismo?",
+   "options": [
+    "Los eritrocitos viejos y las plaquetas rotas",
+    "La producción de bilis",
+    "La secreción de insulina",
+    "La absorción de agua",
+    "La digestión de almidones"
+   ],
+   "answer": 0,
+   "explanation": "El bazo controla los eritrocitos viejos y las plaquetas rotas."
+  },
+  {
+   "id": "digestivo-0a0803c501",
+   "page": 61,
+   "stem": "¿Qué arteria irriga el bazo?",
+   "options": [
+    "Arteria esplénica",
+    "Arteria hepática común",
+    "Arteria gástrica derecha",
+    "Arteria mesentérica superior",
+    "Arteria gastroduodenal"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra la arteria esplénica, rama del tronco celíaco, llegando al bazo."
+  },
+  {
+   "id": "digestivo-46b7687af8",
+   "page": 55,
+   "stem": "¿Dónde drena la vena esplénica?",
+   "options": [
+    "En la vena porta hepática",
+    "En la vena cava inferior",
+    "En la vena renal izquierda",
+    "En las venas hepáticas",
+    "En la vena gástrica izquierda"
+   ],
+   "answer": 0,
+   "explanation": "La vena porta se forma por la unión de la vena esplénica y la vena mesentérica superior (lámina de la p. 61)."
+  },
+  {
+   "id": "digestivo-ede3d0ae57",
+   "page": 62,
+   "stem": "¿Dónde empieza el yeyuno?",
+   "options": [
+    "En la flexura duodenoyeyunal",
+    "En el píloro",
+    "En la unión ileocecal",
+    "En la papila duodenal mayor",
+    "En el ciego"
+   ],
+   "answer": 0,
+   "explanation": "El yeyuno empieza en la flexura duodenoyeyunal."
+  },
+  {
+   "id": "digestivo-df90795d38",
+   "page": 62,
+   "stem": "¿Dónde termina el íleon?",
+   "options": [
+    "En la unión ileocecal",
+    "En la flexura duodenoyeyunal",
+    "En el colon sigmoide",
+    "En el recto",
+    "En el píloro"
+   ],
+   "answer": 0,
+   "explanation": "El íleon termina en la unión ileocecal, con el ciego."
+  },
+  {
+   "id": "digestivo-261babbbb3",
+   "page": 62,
+   "stem": "¿Cuánto miden en conjunto el yeyuno y el íleon?",
+   "options": [
+    "6-7 m",
+    "25 cm",
+    "1,5 m",
+    "2-3 m",
+    "10-12 m"
+   ],
+   "answer": 0,
+   "explanation": "El yeyuno y el íleon miden juntos 6-7 m."
+  },
+  {
+   "id": "digestivo-3befd89c82",
+   "page": 62,
+   "stem": "¿Cómo se clasifican el yeyuno y el íleon respecto al peritoneo?",
+   "options": [
+    "Intraperitoneales",
+    "Retroperitoneales",
+    "Subperitoneales",
+    "Retroperitoneales secundarios",
+    "Extraperitoneales"
+   ],
+   "answer": 0,
+   "explanation": "El yeyuno y el íleon son intraperitoneales."
+  },
+  {
+   "id": "digestivo-9f700cc361",
+   "page": 63,
+   "stem": "¿De qué arteria proceden todas las ramas que irrigan el yeyuno y el íleon?",
+   "options": [
+    "Arteria mesentérica superior",
+    "Arteria mesentérica inferior",
+    "Tronco celíaco",
+    "Arteria ilíaca interna",
+    "Arteria esplénica"
+   ],
+   "answer": 0,
+   "explanation": "Todas las arterias del yeyuno e íleon son ramas de la mesentérica superior."
+  },
+  {
+   "id": "digestivo-6a8d56bde6",
+   "page": 63,
+   "stem": "¿A qué vena drenan el yeyuno y el íleon?",
+   "options": [
+    "Vena mesentérica superior",
+    "Vena mesentérica inferior",
+    "Vena esplénica",
+    "Vena cava inferior",
+    "Venas hepáticas"
+   ],
+   "answer": 0,
+   "explanation": "El drenaje venoso del yeyuno e íleon va a la vena mesentérica superior."
+  },
+  {
+   "id": "digestivo-4fb4268dbc",
+   "page": 64,
+   "stem": "¿Cuál de estas estructuras NO forma parte del intestino grueso?",
+   "options": [
+    "Íleon",
+    "Ciego",
+    "Apéndice vermiforme",
+    "Recto",
+    "Conducto anal"
+   ],
+   "answer": 0,
+   "explanation": "El íleon forma parte del intestino delgado."
+  },
+  {
+   "id": "digestivo-b718476f72",
+   "page": 64,
+   "stem": "¿Cuál es una función del intestino grueso según el temario?",
+   "options": [
+    "Recuperación de agua e iones",
+    "Digestión de almidones",
+    "Producción de bilis",
+    "Secreción de insulina",
+    "Absorción de la mayoría de proteínas"
+   ],
+   "answer": 0,
+   "explanation": "El intestino grueso recupera agua e iones, propulsa las heces y absorbe vitaminas liposolubles de origen bacteriano."
+  },
+  {
+   "id": "digestivo-81482490ef",
+   "page": 64,
+   "stem": "¿Qué tipo de vitaminas absorbe el intestino grueso, procedentes de la actividad bacteriana?",
+   "options": [
+    "Vitaminas liposolubles",
+    "Vitaminas hidrosolubles exclusivamente",
+    "Vitamina C",
+    "Ninguna",
+    "Solo vitamina B12"
+   ],
+   "answer": 0,
+   "explanation": "El intestino grueso absorbe vitaminas liposolubles producidas por la actividad bacteriana."
+  },
+  {
+   "id": "digestivo-2be5021fb1",
+   "page": 65,
+   "stem": "¿Dónde está situado el ciego?",
+   "options": [
+    "En la fosa ilíaca derecha",
+    "En la fosa ilíaca izquierda",
+    "En el hipocondrio derecho",
+    "En el epigastrio",
+    "En el hipogastrio"
+   ],
+   "answer": 0,
+   "explanation": "El ciego está en la fosa ilíaca derecha, inferior a la unión ileocecal."
+  },
+  {
+   "id": "digestivo-c414d351da",
+   "page": 65,
+   "stem": "¿A qué nivel se une el colon sigmoideo al recto?",
+   "options": [
+    "S3",
+    "L1",
+    "L5",
+    "S1",
+    "Cóccix"
+   ],
+   "answer": 0,
+   "explanation": "El colon sigmoideo llega hasta el tercer segmento vertebral sacro (S3), donde se une al recto."
+  },
+  {
+   "id": "digestivo-28fd063364",
+   "page": 66,
+   "stem": "¿Cómo se describe el recto en el temario?",
+   "options": [
+    "La parte terminal fija del intestino grueso",
+    "La parte más móvil del colon",
+    "Una porción del intestino delgado",
+    "La parte inicial del intestino grueso",
+    "Un órgano intraperitoneal completamente libre"
+   ],
+   "answer": 0,
+   "explanation": "El recto es la parte terminal fija del intestino grueso."
+  },
+  {
+   "id": "digestivo-453494fec2",
+   "page": 66,
+   "stem": "¿Con qué se continúa el recto inferiormente?",
+   "options": [
+    "Con el conducto anal",
+    "Con el colon sigmoideo",
+    "Con el ciego",
+    "Con la vejiga",
+    "Con el íleon"
+   ],
+   "answer": 0,
+   "explanation": "El recto se continúa superiormente con el sigmoide (S3) e inferiormente con el conducto anal."
+  },
+  {
+   "id": "digestivo-27a6f98ac1",
+   "page": 68,
+   "stem": "¿Cuáles son las tres ramas del tronco celíaco?",
+   "options": [
+    "A. gástrica izquierda, a. esplénica y a. hepática común",
+    "A. gástrica derecha, a. esplénica y a. cólica media",
+    "A. hepática propia, a. gastroduodenal y a. yeyunal",
+    "A. esplénica, a. ileocólica y a. sigmoidea",
+    "A. hepática común, a. mesentérica superior y a. renal"
+   ],
+   "answer": 0,
+   "explanation": "El tronco celíaco da la arteria gástrica izquierda, la esplénica y la hepática común."
+  },
+  {
+   "id": "digestivo-a00510fd8d",
+   "page": 68,
+   "stem": "¿Cuál de estas arterias es rama de la arteria mesentérica superior?",
+   "options": [
+    "A. ileocólica",
+    "A. sigmoidea",
+    "A. cólica izquierda",
+    "A. gástrica izquierda",
+    "A. esplénica"
+   ],
+   "answer": 0,
+   "explanation": "La AMS da las arterias cólica media y derecha, la ileocólica y las yeyunales e ileales."
+  },
+  {
+   "id": "digestivo-a891dd19c4",
+   "page": 68,
+   "stem": "¿Cuál de estas arterias es rama de la arteria mesentérica inferior?",
+   "options": [
+    "A. sigmoidea",
+    "A. ileocólica",
+    "A. cólica media",
+    "A. yeyunal",
+    "A. hepática común"
+   ],
+   "answer": 0,
+   "explanation": "La AMI da la arteria cólica izquierda y las sigmoideas; la ileocólica, la cólica media y las yeyunales son de la AMS."
+  },
+  {
+   "id": "digestivo-c51794a247",
+   "page": 68,
+   "stem": "¿De qué arteria es rama la arteria cólica izquierda?",
+   "options": [
+    "Arteria mesentérica inferior",
+    "Arteria mesentérica superior",
+    "Tronco celíaco",
+    "Arteria ilíaca interna",
+    "Arteria esplénica"
+   ],
+   "answer": 0,
+   "explanation": "La cólica izquierda es rama de la AMI; la cólica media y la derecha son de la AMS."
+  },
+  {
+   "id": "digestivo-0492f4d292",
+   "page": 68,
+   "stem": "¿De qué arteria es rama la arteria cólica media?",
+   "options": [
+    "Arteria mesentérica superior",
+    "Arteria mesentérica inferior",
+    "Tronco celíaco",
+    "Arteria gastroduodenal",
+    "Arteria esplénica"
+   ],
+   "answer": 0,
+   "explanation": "La arteria cólica media es rama de la arteria mesentérica superior."
+  },
+  {
+   "id": "digestivo-f590126def",
+   "page": 69,
+   "stem": "¿De qué arteria procede la arteria hepática propia?",
+   "options": [
+    "Arteria hepática común",
+    "Arteria esplénica",
+    "Arteria mesentérica superior",
+    "Arteria gástrica izquierda",
+    "Arteria gastroduodenal"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra la hepática común dividiéndose en hepática propia y gastroduodenal."
+  },
+  {
+   "id": "digestivo-3074262949",
+   "page": 69,
+   "stem": "Según la lámina de irrigación, ¿de qué arteria sale la arteria gastroomental izquierda?",
+   "options": [
+    "Arteria esplénica",
+    "Arteria hepática propia",
+    "Arteria gastroduodenal",
+    "Arteria mesentérica superior",
+    "Arteria gástrica izquierda"
+   ],
+   "answer": 0,
+   "explanation": "En la lámina, la gastroomental izquierda y las ramas pancreáticas salen de la arteria esplénica; la gastroomental derecha procede de la gastroduodenal."
+  },
+  {
+   "id": "digestivo-43a63f6cc8",
+   "page": 72,
+   "stem": "Según el esquema del drenaje venoso, ¿qué vena drena en la vena mesentérica inferior?",
+   "options": [
+    "Vena rectal superior",
+    "Vena rectal inferior",
+    "Vena porta",
+    "Vena cava inferior",
+    "Vena gástrica derecha"
+   ],
+   "answer": 0,
+   "explanation": "El esquema muestra: v. rectal superior → VMI → v. esplénica → v. porta → v. cava inferior."
+  },
+  {
+   "id": "digestivo-ad448ca15e",
+   "page": 72,
+   "stem": "Según el esquema del drenaje venoso, ¿dónde suele drenar la vena mesentérica inferior?",
+   "options": [
+    "En la vena esplénica",
+    "En la vena cava inferior",
+    "En la vena renal izquierda",
+    "En la vena ilíaca interna",
+    "En las venas hepáticas"
+   ],
+   "answer": 0,
+   "explanation": "El esquema muestra la VMI drenando en la vena esplénica, que luego forma la porta junto a la VMS."
+  },
+  {
+   "id": "digestivo-ea12b98c28",
+   "page": 72,
+   "stem": "¿Hacia dónde drena finalmente la sangre de la vena porta tras atravesar el hígado?",
+   "options": [
+    "Vena cava inferior",
+    "Vena cava superior",
+    "Vena esplénica",
+    "Vena mesentérica superior",
+    "Vena ácigos"
+   ],
+   "answer": 0,
+   "explanation": "El esquema muestra: v. porta → hígado → v. cava inferior."
+  },
+  {
+   "id": "digestivo-2feeb2ffbb",
+   "page": 73,
+   "stem": "¿Qué efecto tiene el sistema nervioso simpático sobre el tracto gastrointestinal?",
+   "options": [
+    "Disminuye la motilidad y la secreción",
+    "Aumenta la motilidad y la secreción",
+    "Aumenta solo la secreción",
+    "No tiene efecto",
+    "Provoca vasodilatación"
+   ],
+   "answer": 0,
+   "explanation": "El simpático disminuye la motilidad y la secreción gastrointestinal."
+  },
+  {
+   "id": "digestivo-0b4a514592",
+   "page": 73,
+   "stem": "¿Qué efecto tiene el simpático sobre el hígado?",
+   "options": [
+    "Glucogenólisis",
+    "Síntesis de glucógeno",
+    "Secreción de insulina",
+    "Producción de amilasa",
+    "Aumento de bilis"
+   ],
+   "answer": 0,
+   "explanation": "El simpático estimula la glucogenólisis hepática."
+  },
+  {
+   "id": "digestivo-e4ea343a88",
+   "page": 73,
+   "stem": "¿Qué efecto tiene el sistema nervioso simpático sobre las arterias digestivas?",
+   "options": [
+    "Vasoconstricción",
+    "Vasodilatación",
+    "Ninguno",
+    "Aumento de la permeabilidad",
+    "Formación de anastomosis"
+   ],
+   "answer": 0,
+   "explanation": "El simpático produce vasoconstricción."
+  },
+  {
+   "id": "digestivo-bc50625bb9",
+   "page": 73,
+   "stem": "¿Qué nervios forman parte de la inervación simpática abdominal?",
+   "options": [
+    "Nervios esplácnicos abdominopélvicos",
+    "Troncos vagales anterior y posterior",
+    "Nervios esplácnicos pélvicos",
+    "Nervio frénico",
+    "Nervio hipogloso"
+   ],
+   "answer": 0,
+   "explanation": "La inervación simpática incluye nervios esplácnicos abdominopélvicos, ganglios prevertebrales y plexo aórtico abdominal."
+  },
+  {
+   "id": "digestivo-6d082a639f",
+   "page": 74,
+   "stem": "¿Qué efecto tiene el parasimpático sobre el tracto gastrointestinal?",
+   "options": [
+    "Aumenta la motilidad y la secreción",
+    "Disminuye la motilidad y la secreción",
+    "Produce glucogenólisis",
+    "Produce vasoconstricción",
+    "No tiene efecto"
+   ],
+   "answer": 0,
+   "explanation": "El parasimpático aumenta la motilidad y la secreción."
+  },
+  {
+   "id": "digestivo-4003e75210",
+   "page": 74,
+   "stem": "¿Qué estructuras forman parte de la inervación parasimpática abdominal?",
+   "options": [
+    "Troncos vagales anterior y posterior y nervios esplácnicos pélvicos",
+    "Nervios esplácnicos abdominopélvicos y plexo aórtico",
+    "Ganglios simpáticos prevertebrales",
+    "Nervio frénico y nervio intercostal",
+    "Cadena simpática lumbar"
+   ],
+   "answer": 0,
+   "explanation": "El parasimpático incluye los troncos vagales, los nervios esplácnicos pélvicos y los ganglios entéricos."
+  },
+  {
+   "id": "digestivo-7639a2a512",
+   "page": 74,
+   "stem": "¿Qué efecto tiene el parasimpático sobre la secreción pancreática?",
+   "options": [
+    "La aumenta",
+    "La disminuye",
+    "La suprime por completo",
+    "No tiene efecto",
+    "Solo afecta a la insulina"
+   ],
+   "answer": 0,
+   "explanation": "El parasimpático aumenta la secreción pancreática."
+  },
+  {
+   "id": "digestivo-94a1fa997b",
+   "page": 74,
+   "stem": "¿Qué efecto tiene el parasimpático sobre las arterias digestivas?",
+   "options": [
+    "Vasodilatación",
+    "Vasoconstricción",
+    "Ninguno",
+    "Trombosis",
+    "Glucogenólisis"
+   ],
+   "answer": 0,
+   "explanation": "El parasimpático produce vasodilatación."
+  }
+ ]
+}
