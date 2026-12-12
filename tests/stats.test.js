@@ -28,3 +28,11 @@ test('porcentajes', () => {
   assert.deepEqual(percentages({ correct: 0, wrong: 0 }), { aciertos: 0, fallos: 0 });
   assert.deepEqual(percentages({ correct: 2, wrong: 1 }), { aciertos: 66.7, fallos: 33.3 });
 });
+
+test('fallo y luego en blanco sigue en fallos', () => {
+  let s = applyTest({}, {}, [{ qid: 'a', topicId: 't', answer: 0, given: 1 }], 1);
+  s = applyTest(s.qstats, s.tstats, [{ qid: 'a', topicId: 't', answer: 0, given: null }], 2);
+  assert.deepEqual(failedIds(s.qstats, new Set(['a'])), ['a']);
+  assert.equal(s.qstats.a.seen, 2);
+  assert.equal(s.qstats.a.lastSeen, 2);
+});

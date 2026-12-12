@@ -9,7 +9,7 @@ export function applyTest(qstats, tstats, items, now) {
       seen: prev.seen + 1,
       correct: prev.correct + (res === 'correct'),
       wrong: prev.wrong + (res === 'wrong'),
-      last: res,
+      last: res === 'blank' && prev.last === 'wrong' ? 'wrong' : res, // dejar en blanco no borra un fallo pendiente
       lastSeen: now,
     };
     const t = { ...(ts[it.topicId] ?? { correct: 0, wrong: 0, blank: 0 }) };

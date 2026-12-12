@@ -41,7 +41,10 @@ export async function openStore(name = 'tests-repaso') {
       const saved = { ...test, result: { ...counts, ...score(counts) } };
       const tx = db.transaction(['kv', 'tests'], 'readwrite');
       const kv = tx.objectStore('kv');
-      const [q, t] = await Promise.all([req(kv.get(`qstats:${sid}`)), req(kv.get(`tstats:${sid}`))]);
+      const [q, t, prev] = await Promise.all([req(kv.get(`qstats:${sid}`)), req(kv.get(`tstats:${sid}`)),
+        req(tx.objectStore('tests').get(test.id))]);
+      // Ya corregido (doble toque en «Corregir»): no volver a sumar estadísticas.
+      if (prev) { await done(tx); return prev; }
       const next = applyTest(q?.value ?? {}, t?.value ?? {}, test.items, test.date);
       kv.put({ key: `qstats:${sid}`, value: next.qstats });
       kv.put({ key: `tstats:${sid}`, value: next.tstats });

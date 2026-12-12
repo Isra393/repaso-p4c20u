@@ -60,6 +60,8 @@ function confirmBox(text, okLabel) {
 // ---------- Estado ----------
 let store, subjects = [], subjectId, index;
 const go = hash => { location.hash = hash; };
+// Redirección sin dejar entrada en el historial (si no, el botón Atrás rebota sin fin).
+const redirect = hash => location.replace(hash);
 
 async function setSubject(id) {
   subjectId = id;
@@ -149,7 +151,7 @@ async function start(mode, topicId = null) {
 
 async function runTest() {
   const test = await store.getCurrent(subjectId);
-  if (!test) return go('#/');
+  if (!test) return redirect('#/');
   const draw = () => {
     const it = test.items[test.pos];
     const nAns = test.items.filter(i => i.given != null).length;
@@ -174,12 +176,19 @@ async function runTest() {
   draw();
 }
 
+let finishing = false;
 async function finish(test) {
+  if (finishing) return; // evita corregir dos veces con un doble toque
+  finishing = true;
+  try { await finishNow(test); } finally { finishing = false; }
+}
+
+async function finishNow(test) {
   const blanks = test.items.filter(i => i.given == null).length;
   if (blanks && !(await confirmBox(`Te quedan ${blanks} preguntas sin responder. Contarán como en blanco (ni suman ni restan).`, 'Corregir'))) return;
   const { pos, ...rest } = test;
   const saved = await store.finishTest(subjectId, { ...rest, date: Date.now() });
-  go(`#/revisar/${saved.id}/r`);
+  redirect(`#/revisar/${saved.id}/r`);
 }
 
 // ---------- Resultado y revisión ----------
@@ -212,7 +221,7 @@ function questionCard(it, n) {
 
 async function review(id, fromResult) {
   const test = await store.getTest(id);
-  if (!test) return go('#/historial');
+  if (!test) return redirect('#/historial');
   const c = test.result ?? { ...countResult(test.items), ...score(countResult(test.items)) };
   let filter = 'mal';
   const draw = () => {

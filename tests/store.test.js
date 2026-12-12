@@ -68,3 +68,13 @@ test('importar basura no toca los datos', async () => {
   assert.equal((await s.listTests('anat')).length, 1);
   s.close();
 });
+
+test('corregir dos veces el mismo test solo cuenta una vez', async () => {
+  const s = await openStore(fresh());
+  await s.saveCurrent('anat', mkTest());
+  await Promise.all([s.finishTest('anat', mkTest()), s.finishTest('anat', mkTest())]);
+  assert.deepEqual((await s.getTStats('anat')).u, { correct: 1, wrong: 1, blank: 0 });
+  assert.equal((await s.getQStats('anat'))['u-2'].seen, 1);
+  assert.equal((await s.listTests('anat')).length, 1);
+  s.close();
+});
