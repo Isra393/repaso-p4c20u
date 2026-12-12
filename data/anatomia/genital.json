@@ -1,0 +1,2399 @@
+{
+ "topicId": "genital",
+ "questions": [
+  {
+   "id": "genital-2fdfd2d5ef",
+   "page": 3,
+   "stem": "¿Qué gen del cromosoma Y determina el desarrollo testicular?",
+   "options": [
+    "SRY (sex determining region on Y)",
+    "SOX9",
+    "Gen de la hormona antimülleriana",
+    "Gen del receptor de andrógenos",
+    "Gen WNT4"
+   ],
+   "answer": 0,
+   "explanation": "El cromosoma Y contiene el gen de determinación testicular SRY, responsable del dimorfismo sexual."
+  },
+  {
+   "id": "genital-9d457bf769",
+   "page": 3,
+   "stem": "¿Hasta qué semana dura el período indiferenciado del desarrollo gonadal?",
+   "options": [
+    "7ª semana",
+    "3ª semana",
+    "5ª semana",
+    "10ª semana",
+    "12ª semana"
+   ],
+   "answer": 0,
+   "explanation": "El período indiferenciado dura hasta la 7ª semana."
+  },
+  {
+   "id": "genital-1adbedba29",
+   "page": 4,
+   "stem": "¿Qué células producen testosterona a partir de la 8ª semana?",
+   "options": [
+    "Células de Leydig",
+    "Células de Sertoli",
+    "Células germinales primitivas",
+    "Células foliculares",
+    "Células acinares"
+   ],
+   "answer": 0,
+   "explanation": "En la 8ª semana las células de Leydig producen testosterona, que dirige la diferenciación de conductos y genitales externos."
+  },
+  {
+   "id": "genital-240cf755e4",
+   "page": 4,
+   "stem": "¿De qué células están compuestos los cordones testiculares?",
+   "options": [
+    "Células germinales primitivas y células de Sertoli",
+    "Células de Leydig y fibroblastos",
+    "Ovogonias y células foliculares",
+    "Células de la teca",
+    "Células musculares lisas"
+   ],
+   "answer": 0,
+   "explanation": "Los cordones testiculares están formados por células germinales primitivas y células de Sertoli."
+  },
+  {
+   "id": "genital-b43ca45828",
+   "page": 4,
+   "stem": "¿Qué forma adoptan los cordones testiculares?",
+   "options": [
+    "En herradura",
+    "En espiral",
+    "En estrella",
+    "En anillo cerrado",
+    "En abanico"
+   ],
+   "answer": 0,
+   "explanation": "Los cordones testiculares adoptan una configuración en herradura."
+  },
+  {
+   "id": "genital-cdad60d966",
+   "page": 4,
+   "stem": "¿Cuándo se canalizan los cordones testiculares para formar los túbulos seminíferos?",
+   "options": [
+    "En la pubertad",
+    "En la 8ª semana",
+    "En el 4º mes",
+    "Al nacer",
+    "En la 5ª semana"
+   ],
+   "answer": 0,
+   "explanation": "Los cordones testiculares permanecen sólidos hasta la pubertad, cuando se canalizan y forman los túbulos seminíferos."
+  },
+  {
+   "id": "genital-93727be26e",
+   "page": 4,
+   "stem": "¿En qué se transforman los cordones testiculares o medulares?",
+   "options": [
+    "En los túbulos de la rete testis",
+    "En los conductos paramesonéfricos",
+    "En las células foliculares",
+    "En el epidídimo directamente",
+    "En el conducto deferente"
+   ],
+   "answer": 0,
+   "explanation": "Cordones sexuales primitivos → cordones testiculares o medulares → túbulos de la rete testis."
+  },
+  {
+   "id": "genital-fcec538214",
+   "page": 5,
+   "stem": "¿Qué ocurre con los cordones sexuales primitivos en el desarrollo del ovario?",
+   "options": [
+    "Se disocian en cúmulos celulares irregulares",
+    "Forman los túbulos seminíferos",
+    "Se canalizan en la pubertad",
+    "Forman la rete testis",
+    "Originan las células de Leydig"
+   ],
+   "answer": 0,
+   "explanation": "En el ovario los cordones sexuales primitivos se disocian en cúmulos celulares irregulares."
+  },
+  {
+   "id": "genital-4c363c21cc",
+   "page": 5,
+   "stem": "¿Cómo se denominan los cúmulos celulares aislados de los cordones corticales que rodean a cada ovogonia?",
+   "options": [
+    "Células foliculares",
+    "Células de Sertoli",
+    "Células de Leydig",
+    "Células de la granulosa luteínica",
+    "Células germinales primitivas"
+   ],
+   "answer": 0,
+   "explanation": "En el 3er mes, los cordones corticales forman cúmulos celulares aislados que rodean a cada ovogonia: son las células foliculares."
+  },
+  {
+   "id": "genital-8f51641190",
+   "page": 5,
+   "stem": "¿En qué semana se originan los cordones corticales del ovario?",
+   "options": [
+    "7ª semana",
+    "3ª semana",
+    "5ª semana",
+    "10ª semana",
+    "5º mes"
+   ],
+   "answer": 0,
+   "explanation": "En la 7ª semana se originan los cordones corticales."
+  },
+  {
+   "id": "genital-9dc1d36bb9",
+   "page": 6,
+   "stem": "¿Qué hormona provoca la degeneración de los conductos paramesonéfricos en el varón?",
+   "options": [
+    "Hormona antimülleriana (MIS)",
+    "Testosterona",
+    "Estrógenos",
+    "Progesterona",
+    "Insulina"
+   ],
+   "answer": 0,
+   "explanation": "La hormona antimülleriana (MIS) hace degenerar los conductos paramesonéfricos."
+  },
+  {
+   "id": "genital-5f46cc2753",
+   "page": 6,
+   "stem": "¿Qué conducto origina los conductos genitales principales masculinos?",
+   "options": [
+    "Conducto mesonéfrico",
+    "Conducto paramesonéfrico",
+    "Seno urogenital",
+    "Conducto uterino",
+    "Bulbos senovaginales"
+   ],
+   "answer": 0,
+   "explanation": "La parte craneal del conducto mesonéfrico origina los conductos genitales principales masculinos, bajo la acción de la testosterona."
+  },
+  {
+   "id": "genital-ff0c66c880",
+   "page": 6,
+   "stem": "¿Qué estructura deriva de los túbulos paragenitales en el varón?",
+   "options": [
+    "Paradídimo",
+    "Epidídimo",
+    "Conducto deferente",
+    "Próstata",
+    "Vesícula seminal"
+   ],
+   "answer": 0,
+   "explanation": "Los túbulos paragenitales originan el paradídimo."
+  },
+  {
+   "id": "genital-c0121ced14",
+   "page": 6,
+   "stem": "¿Cuál es la secuencia correcta de los conductos genitales masculinos?",
+   "options": [
+    "Conductillos eferentes, epidídimo, conducto deferente, conducto eyaculador",
+    "Epidídimo, conductillos eferentes, conducto eyaculador, conducto deferente",
+    "Conducto deferente, epidídimo, conductillos eferentes, uretra",
+    "Conducto eyaculador, conducto deferente, epidídimo, rete testis",
+    "Conductillos eferentes, conducto deferente, epidídimo, uretra"
+   ],
+   "answer": 0,
+   "explanation": "La vía es conductillos eferentes → epidídimo → conducto deferente → conducto eyaculador."
+  },
+  {
+   "id": "genital-fef2a1de92",
+   "page": 7,
+   "stem": "¿Qué hormona hace que los conductos paramesonéfricos se conviertan en los conductos genitales femeninos principales?",
+   "options": [
+    "Estrógenos",
+    "Testosterona",
+    "Hormona antimülleriana",
+    "Cortisol",
+    "Insulina"
+   ],
+   "answer": 0,
+   "explanation": "Los estrógenos hacen que los conductos paramesonéfricos formen los conductos genitales femeninos principales."
+  },
+  {
+   "id": "genital-2014241481",
+   "page": 7,
+   "stem": "¿Qué estructuras forman los conductos paramesonéfricos tras el descenso del ovario?",
+   "options": [
+    "Tuba uterina y conducto uterino",
+    "Epidídimo y conducto deferente",
+    "Vejiga y uretra",
+    "Próstata y vesículas seminales",
+    "Labios mayores"
+   ],
+   "answer": 0,
+   "explanation": "Con el descenso del ovario, los conductos paramesonéfricos forman la tuba uterina y el conducto uterino."
+  },
+  {
+   "id": "genital-c98c02079b",
+   "page": 8,
+   "stem": "¿Qué originan los conductos paramesonéfricos fusionados?",
+   "options": [
+    "Cuerpo y cérvix del útero y segmento superior de la vagina",
+    "Ovarios",
+    "Trompas uterinas únicamente",
+    "Labios menores",
+    "Segmento inferior de la vagina exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "Los conductos paramesonéfricos fusionados forman el cuerpo y cérvix del útero y el segmento superior de la vagina."
+  },
+  {
+   "id": "genital-8c9cbd18c9",
+   "page": 8,
+   "stem": "¿Qué origina el mesénquima que rodea el útero en desarrollo?",
+   "options": [
+    "Miometrio y perimetrio",
+    "Endometrio",
+    "Epitelio vaginal",
+    "Ovario",
+    "Células foliculares"
+   ],
+   "answer": 0,
+   "explanation": "El mesénquima origina el miometrio y el perimetrio."
+  },
+  {
+   "id": "genital-6ef42435c3",
+   "page": 8,
+   "stem": "En ausencia de testosterona, ¿qué restos de los conductos mesonéfricos persisten en la mujer?",
+   "options": [
+    "Epoóforo y paraoóforo",
+    "Epidídimo y paradídimo",
+    "Conducto deferente",
+    "Vesículas seminales",
+    "Rete testis"
+   ],
+   "answer": 0,
+   "explanation": "Sin testosterona los conductos mesonéfricos degeneran, excepto el epoóforo y el paraoóforo."
+  },
+  {
+   "id": "genital-826f8677a1",
+   "page": 8,
+   "stem": "¿Qué fondos de saco forman el útero y el ligamento ancho en la pelvis femenina?",
+   "options": [
+    "Rectouterino y vesicouterino",
+    "Rectovesical y vesicopúbico",
+    "Retropúbico y presacro",
+    "Isquioanal y perineal",
+    "Supracólico e infracólico"
+   ],
+   "answer": 0,
+   "explanation": "El útero y el ligamento ancho delimitan el fondo de saco rectouterino y el vesicouterino."
+  },
+  {
+   "id": "genital-caece9b4cd",
+   "page": 9,
+   "stem": "¿Qué origen tiene la vagina según el temario?",
+   "options": [
+    "Dual: conducto uterino y seno urogenital",
+    "Únicamente el seno urogenital",
+    "Únicamente los conductos mesonéfricos",
+    "Únicamente el ectodermo",
+    "Los conductos mesonéfricos y el seno urogenital"
+   ],
+   "answer": 0,
+   "explanation": "La vagina tiene un origen dual: el conducto uterino y el seno urogenital."
+  },
+  {
+   "id": "genital-4684c12f84",
+   "page": 9,
+   "stem": "¿Cómo se llaman las evaginaciones del seno urogenital que forman la vagina?",
+   "options": [
+    "Bulbos senovaginales",
+    "Yemas uretrales",
+    "Pliegues anales",
+    "Tubérculos genitales",
+    "Bulbos vestibulares"
+   ],
+   "answer": 0,
+   "explanation": "El seno urogenital forma unas evaginaciones, los bulbos senovaginales, que originan la vagina."
+  },
+  {
+   "id": "genital-0bd0cef89f",
+   "page": 9,
+   "stem": "¿Cuándo se canaliza la evaginación vaginal?",
+   "options": [
+    "5º mes",
+    "3ª semana",
+    "7ª semana",
+    "9ª semana",
+    "Al nacer"
+   ],
+   "answer": 0,
+   "explanation": "La evaginación vaginal se canaliza en el 5º mes."
+  },
+  {
+   "id": "genital-b12328156f",
+   "page": 12,
+   "stem": "¿Qué origina el tubérculo genital en la mujer?",
+   "options": [
+    "Clítoris",
+    "Labios menores",
+    "Labios mayores",
+    "Vestíbulo",
+    "Himen"
+   ],
+   "answer": 0,
+   "explanation": "El tubérculo genital tiene una elongación discreta y forma el clítoris."
+  },
+  {
+   "id": "genital-c4500aa448",
+   "page": 12,
+   "stem": "¿Qué originan los pliegues uretrales en la mujer?",
+   "options": [
+    "Labios menores",
+    "Labios mayores",
+    "Clítoris",
+    "Vestíbulo",
+    "Monte del pubis"
+   ],
+   "answer": 0,
+   "explanation": "Los pliegues uretrales forman los labios menores."
+  },
+  {
+   "id": "genital-2656d0c987",
+   "page": 12,
+   "stem": "¿Qué originan las protuberancias genitales en la mujer?",
+   "options": [
+    "Labios mayores",
+    "Labios menores",
+    "Clítoris",
+    "Vestíbulo",
+    "Bulbo vestibular"
+   ],
+   "answer": 0,
+   "explanation": "Las protuberancias genitales forman los labios mayores."
+  },
+  {
+   "id": "genital-9c51cee607",
+   "page": 12,
+   "stem": "¿Qué origina el surco urogenital en la mujer?",
+   "options": [
+    "Vestíbulo",
+    "Clítoris",
+    "Labios mayores",
+    "Uretra peneana",
+    "Cuello uterino"
+   ],
+   "answer": 0,
+   "explanation": "El surco urogenital forma el vestíbulo."
+  },
+  {
+   "id": "genital-d988c29fd2",
+   "page": 12,
+   "stem": "¿Qué hormona dirige el desarrollo de los genitales externos femeninos?",
+   "options": [
+    "Estrógenos",
+    "Testosterona",
+    "Hormona antimülleriana",
+    "Progesterona",
+    "Insulina"
+   ],
+   "answer": 0,
+   "explanation": "Los estrógenos dirigen el desarrollo de los genitales externos femeninos."
+  },
+  {
+   "id": "genital-4c969be566",
+   "page": 12,
+   "stem": "En la 3ª semana del desarrollo de los genitales externos, ¿qué estructuras aparecen en posición caudal?",
+   "options": [
+    "Pliegues uretrales (anterior) y pliegues anales (posterior)",
+    "Labios mayores y menores",
+    "Bulbos senovaginales",
+    "Protuberancias escrotales exclusivamente",
+    "Tubérculo genital y glande"
+   ],
+   "answer": 0,
+   "explanation": "En la 3ª semana aparece cranealmente el tubérculo genital. Caudalmente aparecen los pliegues uretrales (anteriores) y los pliegues anales (posteriores)."
+  },
+  {
+   "id": "genital-e8edd92eba",
+   "page": 13,
+   "stem": "¿Qué estructura se forma por la elongación del tubérculo genital en el varón?",
+   "options": [
+    "Falo",
+    "Escroto",
+    "Uretra peneana",
+    "Prepucio",
+    "Bulbo vestibular"
+   ],
+   "answer": 0,
+   "explanation": "La elongación del tubérculo genital forma el falo."
+  },
+  {
+   "id": "genital-e482705c94",
+   "page": 13,
+   "stem": "¿Cuándo se cierran los pliegues uretrales para formar la uretra peneana?",
+   "options": [
+    "3er mes",
+    "3ª semana",
+    "7ª semana",
+    "5º mes",
+    "Al nacer"
+   ],
+   "answer": 0,
+   "explanation": "En el 3er mes los pliegues uretrales se cierran y forman la uretra peneana."
+  },
+  {
+   "id": "genital-c4bb068c31",
+   "page": 13,
+   "stem": "¿Qué originan las protuberancias escrotales?",
+   "options": [
+    "Escroto",
+    "Pene",
+    "Prepucio",
+    "Glande",
+    "Uretra peneana"
+   ],
+   "answer": 0,
+   "explanation": "Las protuberancias escrotales forman el escroto."
+  },
+  {
+   "id": "genital-4c22a2b484",
+   "page": 14,
+   "stem": "¿Desde dónde descienden los testículos hasta el escroto?",
+   "options": [
+    "Desde el retroperitoneo de la región abdominal",
+    "Desde la cavidad torácica",
+    "Desde el periné",
+    "Desde la cavidad peritoneal pélvica",
+    "Desde el conducto inguinal"
+   ],
+   "answer": 0,
+   "explanation": "Los testículos descienden desde el retroperitoneo abdominal hasta el escroto."
+  },
+  {
+   "id": "genital-a7a81e1882",
+   "page": 14,
+   "stem": "¿Qué anillos delimitan el conducto inguinal?",
+   "options": [
+    "Anillo inguinal profundo (interno) y superficial (externo)",
+    "Anillo femoral y obturador",
+    "Anillo umbilical y femoral",
+    "Anillo pélvico superior e inferior",
+    "Anillo vaginal y escrotal"
+   ],
+   "answer": 0,
+   "explanation": "El conducto inguinal tiene un anillo profundo (interno) y otro superficial (externo)."
+  },
+  {
+   "id": "genital-8eac1be16e",
+   "page": 15,
+   "stem": "¿Qué causa la duplicación uterina?",
+   "options": [
+    "La falta de fusión de los conductos paramesonéfricos",
+    "La falta de desarrollo de un conducto mesonéfrico",
+    "El exceso de testosterona",
+    "La falta de canalización de los bulbos senovaginales",
+    "La ausencia de hormona antimülleriana"
+   ],
+   "answer": 0,
+   "explanation": "La duplicación uterina se debe a la falta de fusión de los conductos paramesonéfricos."
+  },
+  {
+   "id": "genital-5288e7cd63",
+   "page": 15,
+   "stem": "¿Cómo se llama el útero completamente duplicado?",
+   "options": [
+    "Útero didelfo",
+    "Útero arqueado",
+    "Útero unicorne",
+    "Útero bicorne unicervical",
+    "Útero en anteflexión"
+   ],
+   "answer": 0,
+   "explanation": "Cuando el útero se duplica por completo se denomina útero didelfo."
+  },
+  {
+   "id": "genital-331ba3a063",
+   "page": 15,
+   "stem": "¿Qué es el útero arqueado?",
+   "options": [
+    "Una simple indentación en la línea media",
+    "Un útero completamente duplicado",
+    "Un útero con un solo cuerno",
+    "Un útero con dos vaginas",
+    "Un útero sin cuello"
+   ],
+   "answer": 0,
+   "explanation": "El útero arqueado es una forma leve de duplicación, con solo una indentación en la línea media."
+  },
+  {
+   "id": "genital-73c7e1e8cd",
+   "page": 15,
+   "stem": "¿Qué caracteriza al útero bicorne?",
+   "options": [
+    "Tiene dos cuernos que ingresan a una vagina común",
+    "Tiene un solo cuerno",
+    "Está totalmente duplicado con dos vaginas",
+    "Carece de cuello uterino",
+    "Solo presenta una indentación"
+   ],
+   "answer": 0,
+   "explanation": "El útero bicorne tiene dos cuernos que ingresan a una vagina común."
+  },
+  {
+   "id": "genital-6fcf274de9",
+   "page": 15,
+   "stem": "¿Qué causa el útero unicorne?",
+   "options": [
+    "Que no se desarrolle uno de los conductos paramesonéfricos",
+    "La falta de fusión de los bulbos senovaginales",
+    "La duplicación del seno urogenital",
+    "El exceso de estrógenos",
+    "La persistencia del conducto mesonéfrico"
+   ],
+   "answer": 0,
+   "explanation": "El útero unicorne aparece cuando uno de los conductos paramesonéfricos no se desarrolla."
+  },
+  {
+   "id": "genital-f4dbecd195",
+   "page": 15,
+   "stem": "¿Qué consecuencia tiene que los bulbos senovaginales no se fusionen?",
+   "options": [
+    "Duplicación vaginal",
+    "Atresia vaginal",
+    "Útero unicorne",
+    "Útero arqueado",
+    "Criptorquidia"
+   ],
+   "answer": 0,
+   "explanation": "Si los bulbos no se fusionan hay duplicación vaginal; si no se desarrollan, atresia vaginal."
+  },
+  {
+   "id": "genital-0a8e51130f",
+   "page": 17,
+   "stem": "¿Cuál de estas es una anomalía congénita del aparato genital masculino citada en el temario?",
+   "options": [
+    "Criptorquidia",
+    "Útero didelfo",
+    "Agenesia del himen",
+    "Útero arqueado",
+    "Síndrome de Swyer en mujeres XX"
+   ],
+   "answer": 0,
+   "explanation": "El temario cita hernia inguinal, criptorquidia, testículos ectópicos e hidrocele como anomalías masculinas."
+  },
+  {
+   "id": "genital-3bfc11b940",
+   "page": 18,
+   "stem": "¿Qué presenta un TDS ovotesticular?",
+   "options": [
+    "Tejido testicular y ovárico, o un ovotestículo",
+    "Solo tejido ovárico con cariotipo XY",
+    "Solo tejido testicular con cariotipo XX",
+    "Ausencia total de gónadas",
+    "Cariotipo 47,XXY"
+   ],
+   "answer": 0,
+   "explanation": "El TDS ovotesticular presenta tejido testicular y ovárico o un ovotestículo (hermafroditismo verdadero)."
+  },
+  {
+   "id": "genital-b257e9ce28",
+   "page": 18,
+   "stem": "¿Con qué se asocia el TDS 46,XX por exceso de andrógenos?",
+   "options": [
+    "Hiperplasia suprarrenal congénita",
+    "Síndrome de Klinefelter",
+    "Síndrome de Turner",
+    "Síndrome de Swyer",
+    "Insensibilidad a andrógenos"
+   ],
+   "answer": 0,
+   "explanation": "El TDS 46,XX con virilización por exceso de andrógenos se asocia a hiperplasia suprarrenal congénita."
+  },
+  {
+   "id": "genital-152a37f6e3",
+   "page": 18,
+   "stem": "¿Qué cariotipo tiene el síndrome de Klinefelter?",
+   "options": [
+    "47,XXY (o XXXY)",
+    "45,X0",
+    "46,XY",
+    "46,XX",
+    "47,XYY"
+   ],
+   "answer": 0,
+   "explanation": "El síndrome de Klinefelter tiene cariotipo 47,XXY o XXXY."
+  },
+  {
+   "id": "genital-84ac95007f",
+   "page": 18,
+   "stem": "¿Qué causa la disgenesia gonadal femenina XY (síndrome de Swyer)?",
+   "options": [
+    "Mutaciones puntuales o deleciones en el gen SRY",
+    "Exceso de andrógenos",
+    "Hiperplasia suprarrenal",
+    "Un cromosoma X extra",
+    "Falta de estrógenos maternos"
+   ],
+   "answer": 0,
+   "explanation": "El síndrome de Swyer se debe a mutaciones puntuales o deleciones en el gen SRY."
+  },
+  {
+   "id": "genital-a32a08ff7b",
+   "page": 18,
+   "stem": "Además del síndrome de Swyer, ¿qué síndrome presenta también disgenesia gonadal según el temario?",
+   "options": [
+    "Síndrome de Turner",
+    "Síndrome de Down",
+    "Síndrome de Marfan",
+    "Síndrome de Cushing",
+    "Síndrome de Klinefelter"
+   ],
+   "answer": 0,
+   "explanation": "El temario indica que el síndrome de Turner también presenta disgenesia gonadal."
+  },
+  {
+   "id": "genital-3cdc4cfe12",
+   "page": 18,
+   "stem": "¿Qué caracteriza al TDS con complemento 46,XY?",
+   "options": [
+    "Virilización inadecuada del feto masculino",
+    "Virilización excesiva de un feto femenino",
+    "Presencia de un ovotestículo",
+    "Cariotipo 47,XXY",
+    "Duplicación uterina"
+   ],
+   "answer": 0,
+   "explanation": "El TDS 46,XY (seudohermafroditismo masculino) se debe a una virilización inadecuada del feto masculino."
+  },
+  {
+   "id": "genital-8538c706a5",
+   "page": 20,
+   "stem": "¿En qué se subdivide la pelvis?",
+   "options": [
+    "Pelvis mayor y pelvis menor",
+    "Pelvis anterior y posterior",
+    "Pelvis derecha e izquierda",
+    "Pelvis abdominal y perineal",
+    "Pelvis ósea y muscular"
+   ],
+   "answer": 0,
+   "explanation": "La pelvis se subdivide en pelvis mayor y pelvis menor."
+  },
+  {
+   "id": "genital-761b0d44c4",
+   "page": 20,
+   "stem": "¿Qué significa «pelvis» en latín?",
+   "options": [
+    "Cuenco",
+    "Anillo",
+    "Hueso",
+    "Cintura",
+    "Puerta"
+   ],
+   "answer": 0,
+   "explanation": "Pelvis viene del latín y significa cuenco."
+  },
+  {
+   "id": "genital-8cecc9e0dd",
+   "page": 21,
+   "stem": "¿Cuál de estas es una función de la pelvis?",
+   "options": [
+    "Contener y proteger las vísceras pélvicas y abdominales inferiores",
+    "Producir hormonas sexuales",
+    "Filtrar la sangre",
+    "Absorber nutrientes",
+    "Producir células sanguíneas exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "La pelvis contiene y protege vísceras, proporciona sostén e inserción a cuerpos eréctiles y músculos del suelo pélvico."
+  },
+  {
+   "id": "genital-7bd3f8901e",
+   "page": 22,
+   "stem": "¿Qué conecta la cintura pélvica?",
+   "options": [
+    "La columna vertebral con los dos fémures",
+    "El tórax con el abdomen",
+    "El sacro con el cóccix únicamente",
+    "Los dos húmeros",
+    "El cráneo con la columna"
+   ],
+   "answer": 0,
+   "explanation": "La cintura pélvica es un anillo óseo que conecta la columna con los fémures."
+  },
+  {
+   "id": "genital-30d50db606",
+   "page": 22,
+   "stem": "¿Cuál es una función de la cintura pélvica?",
+   "options": [
+    "Transferir el peso del esqueleto axial a los miembros inferiores",
+    "Proteger el corazón",
+    "Producir la marcha por sí misma",
+    "Secretar hormonas",
+    "Formar el suelo pélvico muscular"
+   ],
+   "answer": 0,
+   "explanation": "La cintura pélvica transfiere el peso del esqueleto axial a los miembros inferiores durante la bipedestación y la marcha."
+  },
+  {
+   "id": "genital-a56add478f",
+   "page": 23,
+   "stem": "¿Qué tres huesos señala el temario como elementos óseos del coxal en la cintura pélvica?",
+   "options": [
+    "Ilion, isquion y pubis",
+    "Sacro, cóccix e ilion",
+    "Fémur, ilion y pubis",
+    "Isquion, sacro y cóccix",
+    "Pubis, fémur y sacro"
+   ],
+   "answer": 0,
+   "explanation": "Los elementos óseos de la cintura pélvica son el ilion, el isquion y el pubis."
+  },
+  {
+   "id": "genital-11e51a9424",
+   "page": 24,
+   "stem": "Según la lámina de diferencias sexuales, ¿cómo es el ángulo subpúbico femenino respecto al masculino?",
+   "options": [
+    "Más abierto",
+    "Más cerrado",
+    "Igual",
+    "Inexistente",
+    "Agudo, como en el varón"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra el ángulo subpúbico femenino más amplio (verde) que el masculino (rojo)."
+  },
+  {
+   "id": "genital-857d75ff56",
+   "page": 26,
+   "stem": "¿Qué forma la pared posterior de la cavidad pélvica?",
+   "options": [
+    "Sacro y cóccix",
+    "Sínfisis del pubis",
+    "Huesos coxales",
+    "Diafragma pélvico",
+    "Membrana perineal"
+   ],
+   "answer": 0,
+   "explanation": "La pared posterior de la cavidad pélvica la forman el sacro y el cóccix."
+  },
+  {
+   "id": "genital-6bd8143f9f",
+   "page": 26,
+   "stem": "¿Qué forma el límite inferior (suelo) de la cavidad pélvica?",
+   "options": [
+    "El diafragma pélvico",
+    "El sacro",
+    "La sínfisis del pubis",
+    "El ligamento ancho",
+    "La fascia de Scarpa"
+   ],
+   "answer": 0,
+   "explanation": "El límite inferior de la cavidad pélvica es el diafragma pélvico."
+  },
+  {
+   "id": "genital-08955cd0e3",
+   "page": 26,
+   "stem": "¿Qué forma la pared anteroinferior de la cavidad pélvica?",
+   "options": [
+    "Sínfisis del pubis y huesos coxales",
+    "Sacro y cóccix",
+    "Diafragma pélvico",
+    "Solo los huesos coxales",
+    "Ligamentos sacroilíacos"
+   ],
+   "answer": 0,
+   "explanation": "La pared anteroinferior la forman la sínfisis del pubis y los huesos coxales."
+  },
+  {
+   "id": "genital-4cd2910c3e",
+   "page": 27,
+   "stem": "¿Qué separa el suelo pélvico?",
+   "options": [
+    "La cavidad pélvica, por encima, del periné, por debajo",
+    "La cavidad abdominal del tórax",
+    "El periné del muslo",
+    "La vejiga del recto",
+    "El útero de la vagina"
+   ],
+   "answer": 0,
+   "explanation": "El suelo pélvico separa la cavidad pélvica (arriba) del periné (abajo)."
+  },
+  {
+   "id": "genital-ed1e73a075",
+   "page": 28,
+   "stem": "¿Qué músculos forman el diafragma pélvico?",
+   "options": [
+    "Elevador del ano y coccígeos",
+    "Transverso profundo y superficial del periné",
+    "Bulboesponjoso e isquiocavernoso",
+    "Obturador interno y piriforme",
+    "Recto abdominal y oblicuos"
+   ],
+   "answer": 0,
+   "explanation": "El diafragma pélvico está formado por los músculos elevador del ano y coccígeos."
+  },
+  {
+   "id": "genital-0d83ab03f0",
+   "page": 28,
+   "stem": "¿Qué forma tiene el diafragma pélvico?",
+   "options": [
+    "De cuenco o embudo",
+    "Plana",
+    "De cúpula convexa hacia abajo",
+    "Cilíndrica",
+    "De anillo"
+   ],
+   "answer": 0,
+   "explanation": "El diafragma pelviano tiene forma de cuenco o embudo."
+  },
+  {
+   "id": "genital-01eae16bd1",
+   "page": 29,
+   "stem": "Durante la defecación, ¿qué músculo se relaja para enderezar el ángulo anorrectal?",
+   "options": [
+    "Puborrectal",
+    "Coccígeo",
+    "Transverso profundo del periné",
+    "Bulboesponjoso",
+    "Isquiocavernoso"
+   ],
+   "answer": 0,
+   "explanation": "El músculo puborrectal se relaja para permitir el enderezamiento del ángulo anorrectal."
+  },
+  {
+   "id": "genital-692f3590df",
+   "page": 29,
+   "stem": "Durante la defecación, ¿qué estructura se cierra para estabilizar el diafragma y aumentar la presión intraabdominal?",
+   "options": [
+    "La laringe",
+    "El esfínter interno de la uretra",
+    "El cardias",
+    "La vagina",
+    "El píloro"
+   ],
+   "answer": 0,
+   "explanation": "El cierre de la laringe estabiliza el diafragma y aumenta la presión intraabdominal."
+  },
+  {
+   "id": "genital-11a718f819",
+   "page": 30,
+   "stem": "En la mujer, ¿qué órganos son intraperitoneales según el temario?",
+   "options": [
+    "Solo las trompas uterinas",
+    "Los ovarios",
+    "El útero y la vagina",
+    "La vejiga",
+    "Todos los órganos pélvicos"
+   ],
+   "answer": 0,
+   "explanation": "Solo las trompas uterinas (salvo sus orificios abdominales) son intraperitoneales."
+  },
+  {
+   "id": "genital-a682b8a1dd",
+   "page": 30,
+   "stem": "¿Cómo están cubiertos los ovarios?",
+   "options": [
+    "Por un epitelio especial, no por peritoneo",
+    "Por peritoneo visceral",
+    "Por la túnica vaginal",
+    "Por la túnica albugínea",
+    "Por la fascia de Scarpa"
+   ],
+   "answer": 0,
+   "explanation": "Los ovarios, aunque suspendidos por un mesenterio, no están cubiertos por peritoneo sino por un epitelio especial."
+  },
+  {
+   "id": "genital-9cb704d91b",
+   "page": 30,
+   "stem": "¿Llega el peritoneo pélvico al suelo de la pelvis?",
+   "options": [
+    "No, no alcanza el suelo de la pelvis",
+    "Sí, lo tapiza por completo",
+    "Solo en el varón",
+    "Solo en la mujer",
+    "Solo en el triángulo anal"
+   ],
+   "answer": 0,
+   "explanation": "El peritoneo parietal se continúa hacia la cavidad pélvica sin alcanzar el suelo de la pelvis."
+  },
+  {
+   "id": "genital-fe2d22259b",
+   "page": 30,
+   "stem": "En el varón, ¿qué estructura está recubierta de peritoneo según el temario?",
+   "options": [
+    "El conducto deferente",
+    "La próstata",
+    "Los testículos",
+    "Las vesículas seminales completas",
+    "La uretra"
+   ],
+   "answer": 0,
+   "explanation": "En el varón el conducto deferente se halla recubierto de peritoneo."
+  },
+  {
+   "id": "genital-46230789b4",
+   "page": 32,
+   "stem": "¿En qué dos triángulos se divide el periné?",
+   "options": [
+    "Triángulo anal y triángulo urogenital",
+    "Triángulo anterior y lateral",
+    "Triángulo femoral y anal",
+    "Triángulo vesical y rectal",
+    "Triángulo inguinal y perineal"
+   ],
+   "answer": 0,
+   "explanation": "El periné romboidal se divide en el triángulo anal y el triángulo urogenital."
+  },
+  {
+   "id": "genital-4dc3a00f91",
+   "page": 32,
+   "stem": "¿Qué cubre el triángulo urogenital?",
+   "options": [
+    "La membrana perineal",
+    "El diafragma pélvico",
+    "El peritoneo",
+    "La fascia de Camper",
+    "El ligamento ancho"
+   ],
+   "answer": 0,
+   "explanation": "El triángulo urogenital está cubierto por la membrana perineal."
+  },
+  {
+   "id": "genital-32a2eb7e98",
+   "page": 32,
+   "stem": "¿Qué forma tiene el periné con los miembros inferiores en abducción?",
+   "options": [
+    "Romboidal",
+    "Circular",
+    "Triangular única",
+    "Rectangular",
+    "Ovalada"
+   ],
+   "answer": 0,
+   "explanation": "Con los muslos en abducción el periné es un área romboidal."
+  },
+  {
+   "id": "genital-951257dfb6",
+   "page": 34,
+   "stem": "¿Por debajo de qué músculo está la membrana perineal?",
+   "options": [
+    "Transverso profundo del periné",
+    "Elevador del ano",
+    "Bulboesponjoso",
+    "Isquiocavernoso",
+    "Coccígeo"
+   ],
+   "answer": 0,
+   "explanation": "La membrana perineal es la fascia que está por debajo del músculo transverso profundo del periné."
+  },
+  {
+   "id": "genital-e4c0555f72",
+   "page": 34,
+   "stem": "¿Qué estructura forma la expansión fibrosa del borde anterior del transverso profundo del periné?",
+   "options": [
+    "Ligamento transverso del periné",
+    "Ligamento ancho",
+    "Ligamento fundiforme",
+    "Ligamento inguinal",
+    "Cuerpo perineal"
+   ],
+   "answer": 0,
+   "explanation": "El transverso profundo emite desde su borde anterior el ligamento transverso del periné."
+  },
+  {
+   "id": "genital-5702368421",
+   "page": 34,
+   "stem": "¿Qué espacio se sitúa por encima de la membrana perineal?",
+   "options": [
+    "Espacio perineal profundo",
+    "Espacio perineal superficial",
+    "Fosa isquioanal",
+    "Bolsa omental",
+    "Espacio retropúbico"
+   ],
+   "answer": 0,
+   "explanation": "Por encima de la membrana perineal está el espacio perineal profundo (bolsa profunda del periné)."
+  },
+  {
+   "id": "genital-3ba7e9bd27",
+   "page": 37,
+   "stem": "Según la lámina, ¿dónde se encuentra la glándula bulbouretral?",
+   "options": [
+    "Dentro del transverso profundo del periné",
+    "En el espacio perineal superficial",
+    "En la próstata",
+    "En la pared de la vejiga",
+    "En el escroto"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra la glándula bulbouretral dentro del transverso profundo del periné."
+  },
+  {
+   "id": "genital-d21c33d20b",
+   "page": 37,
+   "stem": "En la lámina del espacio perineal profundo, ¿qué músculo se señala solo en la mujer?",
+   "options": [
+    "Esfínter uretrovaginal",
+    "Esfínter externo de la uretra",
+    "Transverso profundo del periné",
+    "Bulboesponjoso",
+    "Elevador del ano"
+   ],
+   "answer": 0,
+   "explanation": "En la lámina, el esfínter uretrovaginal solo aparece en el espacio perineal profundo femenino."
+  },
+  {
+   "id": "genital-85a595ab8b",
+   "page": 43,
+   "stem": "Según la lámina de inervación, ¿qué nervio principal inerva el periné?",
+   "options": [
+    "Nervio pudendo",
+    "Nervio femoral",
+    "Nervio obturador",
+    "Nervio ciático",
+    "Nervio frénico"
+   ],
+   "answer": 0,
+   "explanation": "La lámina destaca el nervio pudendo y sus ramas (dorsal del pene o clítoris, perineales y rectales inferiores)."
+  },
+  {
+   "id": "genital-0e07dc02e9",
+   "page": 43,
+   "stem": "¿De qué nervio es rama el nervio dorsal del pene?",
+   "options": [
+    "Nervio pudendo",
+    "Nervio genitofemoral",
+    "Nervio ilioinguinal",
+    "Nervio cutáneo femoral posterior",
+    "Nervio obturador"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra el nervio dorsal del pene como rama del pudendo."
+  },
+  {
+   "id": "genital-561dd0213e",
+   "page": 47,
+   "stem": "¿Cómo se llama el pliegue peritoneal que suspende cada ovario?",
+   "options": [
+    "Mesoovario",
+    "Mesosálpinx",
+    "Mesometrio",
+    "Ligamento redondo",
+    "Ligamento fundiforme"
+   ],
+   "answer": 0,
+   "explanation": "Cada ovario está suspendido por el mesoovario."
+  },
+  {
+   "id": "genital-ca24d6d84d",
+   "page": 47,
+   "stem": "¿De qué mesenterio es subdivisión el mesoovario?",
+   "options": [
+    "Ligamento ancho del útero",
+    "Omento mayor",
+    "Mesocolon sigmoide",
+    "Ligamento falciforme",
+    "Ligamento redondo"
+   ],
+   "answer": 0,
+   "explanation": "El mesoovario es una subdivisión del ligamento ancho."
+  },
+  {
+   "id": "genital-5eed63ba33",
+   "page": 47,
+   "stem": "¿Qué se desarrolla en los ovarios?",
+   "options": [
+    "Los ovocitos",
+    "Los espermatozoides",
+    "Las células de Leydig",
+    "El endometrio",
+    "Las células de Sertoli"
+   ],
+   "answer": 0,
+   "explanation": "Los ovarios son las gónadas femeninas donde se desarrollan los ovocitos."
+  },
+  {
+   "id": "genital-ffa7c29052",
+   "page": 48,
+   "stem": "¿En cuántas porciones se divide la trompa uterina?",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "La trompa uterina se divide en infundíbulo, ampolla, istmo y porción uterina."
+  },
+  {
+   "id": "genital-066af40558",
+   "page": 48,
+   "stem": "¿En qué porción de la trompa uterina suele producirse la fecundación?",
+   "options": [
+    "Ampolla",
+    "Infundíbulo",
+    "Istmo",
+    "Porción uterina",
+    "Fimbrias"
+   ],
+   "answer": 0,
+   "explanation": "La fecundación suele ocurrir en la ampolla."
+  },
+  {
+   "id": "genital-01d0b5d67a",
+   "page": 48,
+   "stem": "¿Cuál es la porción más ancha y larga de la trompa uterina?",
+   "options": [
+    "Ampolla",
+    "Istmo",
+    "Infundíbulo",
+    "Porción uterina",
+    "Cuerno uterino"
+   ],
+   "answer": 0,
+   "explanation": "La ampolla es la porción más ancha y larga."
+  },
+  {
+   "id": "genital-bfd379b7f8",
+   "page": 48,
+   "stem": "¿Cómo se llaman las digitaciones del infundíbulo?",
+   "options": [
+    "Fimbrias",
+    "Vellosidades",
+    "Cuernos",
+    "Pliegues palmeados",
+    "Carúnculas"
+   ],
+   "answer": 0,
+   "explanation": "Las digitaciones del infundíbulo son las fimbrias, que se extienden sobre el ovario."
+  },
+  {
+   "id": "genital-9c9f0105f3",
+   "page": 48,
+   "stem": "¿Qué porción de la trompa uterina tiene paredes gruesas y entra en el cuerno uterino?",
+   "options": [
+    "Istmo",
+    "Ampolla",
+    "Infundíbulo",
+    "Fimbrias",
+    "Mesosálpinx"
+   ],
+   "answer": 0,
+   "explanation": "El istmo es la porción de paredes gruesas que entra en el cuerno uterino."
+  },
+  {
+   "id": "genital-61abefebce",
+   "page": 48,
+   "stem": "¿Qué porción de la trompa atraviesa la pared del útero?",
+   "options": [
+    "Porción uterina (intramural)",
+    "Istmo",
+    "Ampolla",
+    "Infundíbulo",
+    "Fimbrias"
+   ],
+   "answer": 0,
+   "explanation": "La porción uterina es el corto segmento intramural que atraviesa la pared del útero."
+  },
+  {
+   "id": "genital-517e993443",
+   "page": 48,
+   "stem": "¿A través de qué orificio se abre el infundíbulo a la cavidad peritoneal?",
+   "options": [
+    "Orificio abdominal de la tuba uterina",
+    "Orificio uterino de la tuba",
+    "Orificio cervical externo",
+    "Orificio vaginal",
+    "Orificio uretral externo"
+   ],
+   "answer": 0,
+   "explanation": "El infundíbulo se abre a la cavidad peritoneal por el orificio abdominal de la tuba."
+  },
+  {
+   "id": "genital-861f040136",
+   "page": 49,
+   "stem": "¿En qué posición suele estar el útero respecto al eje de la vagina?",
+   "options": [
+    "Anteversión",
+    "Retroversión",
+    "Retroflexión",
+    "Lateroversión",
+    "Posición vertical"
+   ],
+   "answer": 0,
+   "explanation": "El útero suele estar en anteversión y anteflexión."
+  },
+  {
+   "id": "genital-f04309ff1b",
+   "page": 49,
+   "stem": "¿Qué es la anteflexión del útero?",
+   "options": [
+    "Inclinación anterior del útero respecto al cuello uterino",
+    "Inclinación posterior del útero",
+    "Rotación del útero sobre su eje",
+    "Descenso del útero hacia la vagina",
+    "Desplazamiento lateral"
+   ],
+   "answer": 0,
+   "explanation": "La anteflexión es la flexión anterior del cuerpo respecto al cuello, que crea el ángulo de flexión."
+  },
+  {
+   "id": "genital-b8dd38d038",
+   "page": 51,
+   "stem": "¿Cómo se forma el ligamento ancho del útero?",
+   "options": [
+    "Por el desdoblamiento del peritoneo en una hoja anterior y otra posterior a los lados del útero",
+    "Por fibras musculares lisas del miometrio",
+    "Por la fascia de Scarpa",
+    "Por el tejido eréctil",
+    "Por el conducto mesonéfrico"
+   ],
+   "answer": 0,
+   "explanation": "El peritoneo se desdobla en dos hojas en los bordes laterales del útero, formando el ligamento ancho."
+  },
+  {
+   "id": "genital-5f3350b08c",
+   "page": 51,
+   "stem": "¿Qué estructura lleva los vasos y nervios al ovario?",
+   "options": [
+    "El mesoovario",
+    "El mesosálpinx",
+    "El ligamento redondo",
+    "El ligamento fundiforme",
+    "La túnica albugínea"
+   ],
+   "answer": 0,
+   "explanation": "El mesoovario, repliegue posterior del ligamento ancho, lleva vasos y nervios al ovario."
+  },
+  {
+   "id": "genital-a9028c0d70",
+   "page": 51,
+   "stem": "¿En qué espacios divide el ligamento ancho la pelvis femenina?",
+   "options": [
+    "Fondo de saco vesicouterino y rectouterino",
+    "Espacio perineal profundo y superficial",
+    "Saco mayor y menor",
+    "Compartimento supracólico e infracólico",
+    "Fosa isquioanal y retropúbica"
+   ],
+   "answer": 0,
+   "explanation": "El ligamento ancho divide la pelvis en fondo de saco vesicouterino y rectouterino."
+  },
+  {
+   "id": "genital-f35d86a343",
+   "page": 54,
+   "stem": "¿Qué estructuras desembocan en el vestíbulo de la vagina?",
+   "options": [
+    "Uretra, vagina y glándulas vestibulares mayores y menores",
+    "Solo la vagina",
+    "Uretra y recto",
+    "Trompas uterinas",
+    "Conducto eyaculador"
+   ],
+   "answer": 0,
+   "explanation": "En el vestíbulo desembocan la uretra, la vagina y las glándulas vestibulares."
+  },
+  {
+   "id": "genital-13025d6e61",
+   "page": 54,
+   "stem": "¿Qué delimitan los labios menores?",
+   "options": [
+    "El vestíbulo de la vagina",
+    "La hendidura vulvar",
+    "El monte del pubis",
+    "El clítoris completo",
+    "El periné posterior"
+   ],
+   "answer": 0,
+   "explanation": "Los labios menores delimitan el vestíbulo de la vagina."
+  },
+  {
+   "id": "genital-0f1b287688",
+   "page": 54,
+   "stem": "¿Qué forma la unión de los labios menores por delante y encima del clítoris?",
+   "options": [
+    "El prepucio del clítoris",
+    "El frenillo del clítoris",
+    "La comisura posterior",
+    "El himen",
+    "El bulbo vestibular"
+   ],
+   "answer": 0,
+   "explanation": "La unión de los labios menores por delante y encima del clítoris forma el prepucio del clítoris."
+  },
+  {
+   "id": "genital-91ffee9938",
+   "page": 54,
+   "stem": "¿A qué estructura masculina equivale el bulbo vestibular?",
+   "options": [
+    "Cuerpo esponjoso del pene",
+    "Cuerpos cavernosos",
+    "Escroto",
+    "Glande",
+    "Prepucio"
+   ],
+   "answer": 0,
+   "explanation": "El bulbo vestibular es tejido eréctil equivalente al cuerpo esponjoso del pene."
+  },
+  {
+   "id": "genital-86abd6218d",
+   "page": 54,
+   "stem": "¿Qué hay entre los labios mayores?",
+   "options": [
+    "La hendidura vulvar",
+    "El monte del pubis",
+    "El bulbo vestibular",
+    "Las glándulas bulbouretrales",
+    "El cuerpo del clítoris"
+   ],
+   "answer": 0,
+   "explanation": "Entre los labios mayores está la hendidura vulvar."
+  },
+  {
+   "id": "genital-17a8945727",
+   "page": 55,
+   "stem": "¿Cómo se forma el cuerpo del clítoris?",
+   "options": [
+    "Por la unión de los dos pilares por debajo de la sínfisis púbica",
+    "Por la fusión de los labios menores",
+    "Por el bulbo vestibular",
+    "Por los labios mayores",
+    "Por el glande exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "El cuerpo del clítoris se forma por la unión de los dos pilares por debajo de la sínfisis púbica."
+  },
+  {
+   "id": "genital-4744b5d79a",
+   "page": 55,
+   "stem": "¿Qué secretan las glándulas vestibulares mayores y menores?",
+   "options": [
+    "Moco durante la excitación sexual",
+    "Estrógenos",
+    "Líquido alcalino con fructosa",
+    "Leche",
+    "Orina"
+   ],
+   "answer": 0,
+   "explanation": "Las glándulas vestibulares secretan moco en el vestíbulo durante la excitación sexual."
+  },
+  {
+   "id": "genital-80a5e9c1d0",
+   "page": 56,
+   "stem": "¿En qué vena drenan las venas de la cavidad pélvica?",
+   "options": [
+    "Vena ilíaca interna",
+    "Vena porta",
+    "Vena renal",
+    "Vena femoral",
+    "Vena esplénica"
+   ],
+   "answer": 0,
+   "explanation": "Las venas de la cavidad pélvica drenan en la vena ilíaca interna."
+  },
+  {
+   "id": "genital-df1ab5d564",
+   "page": 56,
+   "stem": "¿Por qué venas drena el plexo rectal hacia el sistema porta hepático?",
+   "options": [
+    "Venas rectales superiores",
+    "Venas rectales inferiores",
+    "Venas rectales medias",
+    "Venas pudendas externas",
+    "Venas ováricas"
+   ],
+   "answer": 0,
+   "explanation": "El plexo venoso rectal drena por las venas rectales superiores al sistema porta y por las medias e inferiores al sistema cava."
+  },
+  {
+   "id": "genital-75faa116cd",
+   "page": 57,
+   "stem": "¿De qué arteria es rama la arteria ovárica?",
+   "options": [
+    "Aorta abdominal",
+    "Arteria ilíaca interna",
+    "Arteria uterina",
+    "Arteria pudenda interna",
+    "Arteria renal"
+   ],
+   "answer": 0,
+   "explanation": "La arteria ovárica es rama de la aorta abdominal."
+  },
+  {
+   "id": "genital-ab5735e0b4",
+   "page": 57,
+   "stem": "¿De qué arteria es rama la arteria uterina?",
+   "options": [
+    "Arteria ilíaca interna",
+    "Aorta abdominal",
+    "Arteria ovárica",
+    "Arteria femoral",
+    "Arteria mesentérica inferior"
+   ],
+   "answer": 0,
+   "explanation": "La arteria uterina es rama de la ilíaca interna."
+  },
+  {
+   "id": "genital-482aff6306",
+   "page": 57,
+   "stem": "¿A qué arteria masculina equivale la arteria uterina según el temario?",
+   "options": [
+    "Arteria del conducto deferente",
+    "Arteria testicular",
+    "Arteria prostática",
+    "Arteria dorsal del pene",
+    "Arteria pudenda externa"
+   ],
+   "answer": 0,
+   "explanation": "El temario indica que la arteria uterina equivale a la arteria del conducto deferente."
+  },
+  {
+   "id": "genital-f147046c07",
+   "page": 57,
+   "stem": "¿Qué arterias irrigan la vagina?",
+   "options": [
+    "Arteria vaginal y ramas vaginales de la arteria uterina",
+    "Arteria ovárica",
+    "Arterias testiculares",
+    "Arteria mesentérica inferior",
+    "Arteria femoral"
+   ],
+   "answer": 0,
+   "explanation": "La vagina se irriga por la arteria vaginal (de la ilíaca interna) y ramas vaginales de la uterina."
+  },
+  {
+   "id": "genital-3808fe4462",
+   "page": 58,
+   "stem": "¿Dónde drena la vena ovárica izquierda?",
+   "options": [
+    "Vena renal izquierda",
+    "Vena cava inferior directamente",
+    "Vena ilíaca interna",
+    "Vena porta",
+    "Vena mesentérica inferior"
+   ],
+   "answer": 0,
+   "explanation": "La vena ovárica izquierda drena en la vena renal izquierda."
+  },
+  {
+   "id": "genital-3a03199ddb",
+   "page": 58,
+   "stem": "¿Dónde drena el plexo venoso uterino?",
+   "options": [
+    "Venas ilíacas internas",
+    "Vena renal izquierda",
+    "Vena porta",
+    "Vena cava superior",
+    "Venas femorales"
+   ],
+   "answer": 0,
+   "explanation": "El plexo venoso uterino drena en las venas ilíacas internas."
+  },
+  {
+   "id": "genital-851209f0c0",
+   "page": 59,
+   "stem": "¿Qué arterias irrigan la vulva?",
+   "options": [
+    "Arterias pudendas internas y externas",
+    "Arterias ováricas",
+    "Arterias uterinas exclusivamente",
+    "Arterias testiculares",
+    "Arterias mesentéricas"
+   ],
+   "answer": 0,
+   "explanation": "La vulva recibe ramas de las arterias pudendas internas y externas."
+  },
+  {
+   "id": "genital-c5f25582d2",
+   "page": 60,
+   "stem": "¿Qué plexo inerva el útero y la vagina?",
+   "options": [
+    "Plexo uterovaginal",
+    "Plexo ovárico",
+    "Plexo celíaco",
+    "Plexo braquial",
+    "Plexo testicular"
+   ],
+   "answer": 0,
+   "explanation": "El útero y la vagina se inervan por el plexo uterovaginal."
+  },
+  {
+   "id": "genital-e472bcfe9b",
+   "page": 60,
+   "stem": "¿Qué plexo inerva el ovario?",
+   "options": [
+    "Plexo ovárico",
+    "Plexo uterovaginal",
+    "Plexo hipogástrico superior exclusivamente",
+    "Plexo sacro",
+    "Plexo pampiniforme"
+   ],
+   "answer": 0,
+   "explanation": "El ovario se inerva por el plexo ovárico."
+  },
+  {
+   "id": "genital-53757c6bdb",
+   "page": 61,
+   "stem": "¿Qué nervio proporciona la inervación somática de los genitales externos femeninos?",
+   "options": [
+    "Nervio pudendo",
+    "Nervio vago",
+    "Nervio obturador",
+    "Nervio femoral",
+    "Nervio esplácnico mayor"
+   ],
+   "answer": 0,
+   "explanation": "El nervio pudendo proporciona la inervación somática de los genitales externos."
+  },
+  {
+   "id": "genital-2807895a6f",
+   "page": 65,
+   "stem": "¿Qué estructura suspende los testículos en el escroto?",
+   "options": [
+    "Los funículos espermáticos",
+    "El ligamento ancho",
+    "El mesoovario",
+    "El ligamento fundiforme",
+    "La túnica albugínea"
+   ],
+   "answer": 0,
+   "explanation": "Los testículos están suspendidos por los funículos espermáticos."
+  },
+  {
+   "id": "genital-88d0553db4",
+   "page": 65,
+   "stem": "¿Qué es la túnica vaginal?",
+   "options": [
+    "Un saco peritoneal cerrado que rodea parcialmente al testículo",
+    "La capa fibrosa que recubre el testículo",
+    "Una capa muscular del escroto",
+    "La mucosa de la vagina",
+    "Un conducto excretor"
+   ],
+   "answer": 0,
+   "explanation": "La túnica vaginal es un saco peritoneal cerrado que rodea parcialmente al testículo."
+  },
+  {
+   "id": "genital-b575798e43",
+   "page": 65,
+   "stem": "¿Qué capa recubre directamente la superficie del testículo?",
+   "options": [
+    "Túnica albugínea",
+    "Túnica vaginal",
+    "Túnica dartos",
+    "Fascia de Scarpa",
+    "Peritoneo parietal"
+   ],
+   "answer": 0,
+   "explanation": "La túnica albugínea recubre la superficie del testículo."
+  },
+  {
+   "id": "genital-da4f0f7cce",
+   "page": 65,
+   "stem": "¿Dónde se almacenan y siguen madurando los espermatozoides?",
+   "options": [
+    "En el epidídimo",
+    "En la próstata",
+    "En la vesícula seminal",
+    "En la uretra",
+    "En la red testicular"
+   ],
+   "answer": 0,
+   "explanation": "Los conductillos eferentes llevan los espermatozoides al epidídimo, donde se almacenan y maduran."
+  },
+  {
+   "id": "genital-16dcec3abe",
+   "page": 65,
+   "stem": "¿Qué unen los túbulos seminíferos rectos?",
+   "options": [
+    "Los túbulos seminíferos con la red testicular",
+    "El epidídimo con el conducto deferente",
+    "La vesícula seminal con la uretra",
+    "La próstata con la vejiga",
+    "El conducto deferente con el eyaculador"
+   ],
+   "answer": 0,
+   "explanation": "Los túbulos seminíferos se unen a la red testicular mediante los túbulos seminíferos rectos."
+  },
+  {
+   "id": "genital-aea4ace408",
+   "page": 66,
+   "stem": "¿De qué es continuación el conducto deferente?",
+   "options": [
+    "Del conducto del epidídimo",
+    "De la uretra",
+    "De la vesícula seminal",
+    "De la red testicular",
+    "Del conducto eyaculador"
+   ],
+   "answer": 0,
+   "explanation": "El conducto deferente es la continuación del conducto del epidídimo."
+  },
+  {
+   "id": "genital-d480c6140d",
+   "page": 66,
+   "stem": "¿Cómo se llama la dilatación del conducto deferente antes de su terminación?",
+   "options": [
+    "Ampolla del conducto deferente",
+    "Colículo seminal",
+    "Utrículo prostático",
+    "Bulbo del pene",
+    "Epidídimo"
+   ],
+   "answer": 0,
+   "explanation": "El conducto deferente se ensancha formando la ampolla del conducto deferente."
+  },
+  {
+   "id": "genital-35dee9e77c",
+   "page": 66,
+   "stem": "¿Qué conductos se unen para formar el conducto eyaculador?",
+   "options": [
+    "El conducto deferente y el conducto de la vesícula seminal",
+    "El conducto deferente y la uretra",
+    "El epidídimo y la próstata",
+    "Las dos glándulas bulbouretrales",
+    "El conducto deferente y el uréter"
+   ],
+   "answer": 0,
+   "explanation": "El conducto deferente se une al de la vesícula seminal para formar el conducto eyaculador."
+  },
+  {
+   "id": "genital-b0db25709c",
+   "page": 67,
+   "stem": "¿Qué secreta la vesícula seminal?",
+   "options": [
+    "Un líquido alcalino espeso con fructosa y un agente coagulante",
+    "Moco durante la excitación",
+    "Testosterona",
+    "Un líquido ácido con enzimas",
+    "Hormona antimülleriana"
+   ],
+   "answer": 0,
+   "explanation": "La vesícula seminal secreta un espeso líquido alcalino con fructosa y un agente coagulante."
+  },
+  {
+   "id": "genital-aa0af57080",
+   "page": 67,
+   "stem": "¿Dónde desembocan los conductos eyaculadores?",
+   "options": [
+    "En los colículos seminales",
+    "En la vejiga",
+    "En el epidídimo",
+    "En el escroto",
+    "En la uretra peneana distal"
+   ],
+   "answer": 0,
+   "explanation": "Los conductos eyaculadores convergen para desembocar en los colículos seminales."
+  },
+  {
+   "id": "genital-0f3c2f32e9",
+   "page": 67,
+   "stem": "¿Cuándo entra en la uretra la secreción de las glándulas bulbouretrales?",
+   "options": [
+    "Durante la excitación sexual",
+    "Durante la micción",
+    "Durante el sueño",
+    "Continuamente",
+    "Solo tras la eyaculación"
+   ],
+   "answer": 0,
+   "explanation": "La secreción de las glándulas bulbouretrales entra en la uretra durante la excitación sexual."
+  },
+  {
+   "id": "genital-414571b2d5",
+   "page": 68,
+   "stem": "¿Qué papel desempeña el líquido prostático?",
+   "options": [
+    "La activación de los espermatozoides",
+    "La producción de testosterona",
+    "La coagulación de la sangre",
+    "La maduración de ovocitos",
+    "La lubricación vaginal"
+   ],
+   "answer": 0,
+   "explanation": "El líquido prostático desempeña un papel en la activación de los espermatozoides."
+  },
+  {
+   "id": "genital-606c1cfc11",
+   "page": 69,
+   "stem": "¿Qué estructura forma el glande del pene?",
+   "options": [
+    "La expansión del cuerpo esponjoso",
+    "Los cuerpos cavernosos",
+    "El bulbo del pene únicamente",
+    "Los pilares del pene",
+    "El prepucio"
+   ],
+   "answer": 0,
+   "explanation": "El cuerpo esponjoso se expande para formar el glande."
+  },
+  {
+   "id": "genital-7b925e46cd",
+   "page": 69,
+   "stem": "¿Qué es el prepucio?",
+   "options": [
+    "Una doble capa cutánea que se prolonga desde el cuello del glande",
+    "Una capa muscular",
+    "Tejido eréctil",
+    "Una glándula",
+    "Un ligamento"
+   ],
+   "answer": 0,
+   "explanation": "En el cuello del glande la piel y la fascia del pene forman una doble capa cutánea: el prepucio."
+  },
+  {
+   "id": "genital-c3fc6f8971",
+   "page": 70,
+   "stem": "¿Con qué se fusiona el ligamento fundiforme para formar el tabique escrotal?",
+   "options": [
+    "Con la túnica dartos",
+    "Con la túnica albugínea",
+    "Con la túnica vaginal",
+    "Con la membrana perineal",
+    "Con el cuerpo esponjoso"
+   ],
+   "answer": 0,
+   "explanation": "El ligamento fundiforme rodea el pene y se fusiona con la túnica dartos formando el tabique escrotal."
+  },
+  {
+   "id": "genital-00c6b44d2f",
+   "page": 70,
+   "stem": "¿Qué es el escroto?",
+   "options": [
+    "Un saco fibromuscular cutáneo",
+    "Un saco peritoneal cerrado",
+    "Una glándula exocrina",
+    "Un órgano eréctil",
+    "Un ligamento óseo"
+   ],
+   "answer": 0,
+   "explanation": "El escroto es un saco fibromuscular cutáneo dividido en dos compartimentos."
+  },
+  {
+   "id": "genital-9a57ec5488",
+   "page": 71,
+   "stem": "¿De dónde proceden las arterias testiculares?",
+   "options": [
+    "Aorta abdominal",
+    "Arteria ilíaca interna",
+    "Arteria pudenda interna",
+    "Arteria femoral",
+    "Arteria renal"
+   ],
+   "answer": 0,
+   "explanation": "Las arterias testiculares son ramas de la aorta abdominal."
+  },
+  {
+   "id": "genital-ccfb6b34ff",
+   "page": 71,
+   "stem": "¿Cómo se llama el plexo venoso que drena los testículos?",
+   "options": [
+    "Plexo pampiniforme",
+    "Plexo prostático",
+    "Plexo uterovaginal",
+    "Plexo vesical",
+    "Plexo vertebral"
+   ],
+   "answer": 0,
+   "explanation": "Los testículos drenan en el plexo venoso pampiniforme."
+  },
+  {
+   "id": "genital-b2741d9b0d",
+   "page": 71,
+   "stem": "¿Dónde drena la vena testicular izquierda?",
+   "options": [
+    "Vena renal izquierda",
+    "Vena cava inferior",
+    "Vena ilíaca interna",
+    "Vena porta",
+    "Vena femoral"
+   ],
+   "answer": 0,
+   "explanation": "La vena testicular izquierda drena en la renal izquierda; la derecha, en la cava inferior."
+  },
+  {
+   "id": "genital-71cb75b90c",
+   "page": 71,
+   "stem": "¿Dónde drena la vena testicular derecha?",
+   "options": [
+    "Vena cava inferior",
+    "Vena renal derecha",
+    "Vena renal izquierda",
+    "Vena ilíaca interna",
+    "Vena porta"
+   ],
+   "answer": 0,
+   "explanation": "La vena testicular derecha drena directamente en la vena cava inferior."
+  },
+  {
+   "id": "genital-eec874525f",
+   "page": 72,
+   "stem": "¿Con qué arteria se anastomosa la arteria del conducto deferente?",
+   "options": [
+    "Arteria testicular",
+    "Arteria prostática",
+    "Arteria dorsal del pene",
+    "Arteria uterina",
+    "Arteria pudenda externa"
+   ],
+   "answer": 0,
+   "explanation": "La arteria del conducto deferente se anastomosa con la arteria testicular."
+  },
+  {
+   "id": "genital-e317bd497e",
+   "page": 72,
+   "stem": "¿De qué arteria proceden las arterias prostáticas?",
+   "options": [
+    "Arteria ilíaca interna",
+    "Aorta abdominal",
+    "Arteria testicular",
+    "Arteria femoral",
+    "Arteria mesentérica inferior"
+   ],
+   "answer": 0,
+   "explanation": "Las arterias prostáticas proceden de la ilíaca interna."
+  },
+  {
+   "id": "genital-85d57be67d",
+   "page": 73,
+   "stem": "¿Dónde drena el plexo venoso prostático?",
+   "options": [
+    "Venas ilíacas internas",
+    "Vena renal izquierda",
+    "Vena porta",
+    "Vena testicular",
+    "Vena femoral"
+   ],
+   "answer": 0,
+   "explanation": "El plexo venoso prostático drena en las venas ilíacas internas."
+  },
+  {
+   "id": "genital-b349d4b522",
+   "page": 73,
+   "stem": "¿Con qué plexo se comunica posteriormente el plexo venoso prostático?",
+   "options": [
+    "Plexo venoso vertebral interno",
+    "Plexo pampiniforme",
+    "Plexo uterino",
+    "Plexo rectal superior",
+    "Plexo braquial"
+   ],
+   "answer": 0,
+   "explanation": "El plexo prostático se comunica arriba con el vesical y por detrás con el plexo venoso vertebral interno."
+  },
+  {
+   "id": "genital-000d743320",
+   "page": 74,
+   "stem": "¿De qué arteria son ramas las arterias dorsales y profundas del pene?",
+   "options": [
+    "Arteria pudenda interna",
+    "Arteria testicular",
+    "Aorta abdominal",
+    "Arteria femoral",
+    "Arteria pudenda externa"
+   ],
+   "answer": 0,
+   "explanation": "Las arterias dorsales y profundas del pene son ramas de la pudenda interna."
+  },
+  {
+   "id": "genital-037f0fa157",
+   "page": 74,
+   "stem": "¿Dónde drena la vena dorsal profunda del pene?",
+   "options": [
+    "Plexo venoso prostático",
+    "Vena testicular",
+    "Vena renal",
+    "Plexo pampiniforme",
+    "Vena porta"
+   ],
+   "answer": 0,
+   "explanation": "El plexo venoso del pene drena por la vena dorsal profunda al plexo venoso prostático."
+  },
+  {
+   "id": "genital-7dcd25ce2d",
+   "page": 74,
+   "stem": "¿Dónde drenan las venas escrotales?",
+   "options": [
+    "Venas pudendas externas",
+    "Venas testiculares",
+    "Vena renal izquierda",
+    "Plexo prostático",
+    "Vena cava inferior directamente"
+   ],
+   "answer": 0,
+   "explanation": "Las venas escrotales drenan en las venas pudendas externas."
+  },
+  {
+   "id": "genital-8f5375ac79",
+   "page": 75,
+   "stem": "¿Qué inervación predomina en los conductos deferentes, vesículas seminales y próstata?",
+   "options": [
+    "Simpática",
+    "Parasimpática",
+    "Somática exclusiva",
+    "Ninguna",
+    "Del nervio vago"
+   ],
+   "answer": 0,
+   "explanation": "Estos órganos están ricamente inervados por fibras simpáticas."
+  },
+  {
+   "id": "genital-21b7674ed7",
+   "page": 75,
+   "stem": "Durante el orgasmo, ¿qué hace el simpático en el varón?",
+   "options": [
+    "Contrae el esfínter interno de la uretra y produce peristaltismo del conducto deferente",
+    "Relaja el esfínter interno de la uretra",
+    "Produce la erección por vasodilatación",
+    "Inhibe la secreción prostática",
+    "Contrae la vejiga"
+   ],
+   "answer": 0,
+   "explanation": "El simpático contrae el esfínter interno de la uretra, causa peristaltismo deferente y secreción de vesículas y próstata."
+  },
+  {
+   "id": "genital-9578efc581",
+   "page": 75,
+   "stem": "¿Qué nervios inervan el escroto según el temario?",
+   "options": [
+    "Nervios escrotales anteriores",
+    "Plexo nervioso testicular",
+    "Nervios cavernosos",
+    "Nervio obturador",
+    "Nervio femoral"
+   ],
+   "answer": 0,
+   "explanation": "El escroto se inerva por los nervios escrotales anteriores."
+  },
+  {
+   "id": "genital-f0a01a5802",
+   "page": 75,
+   "stem": "¿Qué nervios contienen fibras parasimpáticas para el pene?",
+   "options": [
+    "Nervios cavernosos",
+    "Nervios escrotales anteriores",
+    "Nervio dorsal del pene",
+    "Plexo testicular",
+    "Nervios ilioinguinales"
+   ],
+   "answer": 0,
+   "explanation": "Los nervios cavernosos contienen fibras parasimpáticas para el pene. El nervio dorsal del pene es rama del pudendo."
+  },
+  {
+   "id": "genital-e426c79732",
+   "page": 78,
+   "stem": "¿Qué referencias óseas palpables definen los límites del periné?",
+   "options": [
+    "Sínfisis del pubis, tuberosidades isquiáticas y punta del sacro",
+    "Crestas ilíacas y ombligo",
+    "Trocánteres mayores",
+    "Espinas ilíacas anterosuperiores",
+    "Rótulas"
+   ],
+   "answer": 0,
+   "explanation": "La sínfisis del pubis, las tuberosidades isquiáticas y la punta del sacro definen los límites del periné."
+  },
+  {
+   "id": "genital-7f3ccfd280",
+   "page": 78,
+   "stem": "¿En qué posición se exploran mejor los límites del periné?",
+   "options": [
+    "Litotomía",
+    "Prono",
+    "Trendelenburg",
+    "Sedestación",
+    "Decúbito lateral"
+   ],
+   "answer": 0,
+   "explanation": "El periné se explora mejor en posición de litotomía: boca arriba, muslos flexionados y en abducción."
+  },
+  {
+   "id": "genital-ff230e412e",
+   "page": 82,
+   "stem": "¿Cuál es un factor de riesgo de fractura de pelvis según el temario?",
+   "options": [
+    "Poca masa ósea",
+    "Obesidad infantil",
+    "Hipertensión",
+    "Diabetes tipo 1",
+    "Embarazo"
+   ],
+   "answer": 0,
+   "explanation": "Los factores de riesgo incluyen poca masa ósea, tabaquismo, histerectomía, edad avanzada y propensión a caídas."
+  },
+  {
+   "id": "genital-e6c8ade861",
+   "page": 82,
+   "stem": "¿Qué da estabilidad y fuerza a la pelvis?",
+   "options": [
+    "Los ligamentos fuertes que unen el sacro con los otros huesos pélvicos",
+    "El diafragma pélvico",
+    "Los músculos abdominales",
+    "La membrana perineal",
+    "El peritoneo"
+   ],
+   "answer": 0,
+   "explanation": "La estabilidad de la pelvis la dan los ligamentos fuertes que unen el sacro con los demás huesos pélvicos."
+  },
+  {
+   "id": "genital-3779abc0ec",
+   "page": 83,
+   "stem": "¿Qué músculos se desgarran con más frecuencia en las lesiones del suelo pélvico?",
+   "options": [
+    "Pubococcígeo y puborrectal",
+    "Coccígeo e isquiocavernoso",
+    "Bulboesponjoso y transverso superficial",
+    "Obturador interno y piriforme",
+    "Glúteo mayor"
+   ],
+   "answer": 0,
+   "explanation": "El pubococcígeo y el puborrectal son los que se desgarran con más frecuencia."
+  },
+  {
+   "id": "genital-7d11c91fcc",
+   "page": 83,
+   "stem": "¿Qué puede provocar el debilitamiento del elevador del ano?",
+   "options": [
+    "Incontinencia urinaria de esfuerzo",
+    "Criptorquidia",
+    "Hipertrofia prostática",
+    "Embarazo ectópico",
+    "Varicocele"
+   ],
+   "answer": 0,
+   "explanation": "El debilitamiento del elevador del ano puede causar incontinencia urinaria de esfuerzo o prolapso."
+  },
+  {
+   "id": "genital-94774190f1",
+   "page": 83,
+   "stem": "Según el temario, ¿qué es la episiotomía?",
+   "options": [
+    "La incisión de la vulva",
+    "La incisión del periné",
+    "La extirpación del útero",
+    "La ligadura de las trompas",
+    "La extirpación de la próstata"
+   ],
+   "answer": 0,
+   "explanation": "La episiotomía es la incisión de la vulva; la perineotomía es la del periné."
+  },
+  {
+   "id": "genital-a87c54c10d",
+   "page": 83,
+   "stem": "¿Cómo se llama la episiotomía que se extiende hacia afuera en dirección opuesta al recto?",
+   "options": [
+    "Mediolateral",
+    "Mediana",
+    "Transversa",
+    "Posterior",
+    "Circular"
+   ],
+   "answer": 0,
+   "explanation": "La episiotomía mediolateral empieza en la línea media y se extiende hacia afuera y abajo, lejos del recto."
+  },
+  {
+   "id": "genital-c152f96b7d",
+   "page": 84,
+   "stem": "¿Qué es un cistocele?",
+   "options": [
+    "Prolapso de la pared vaginal anterior que involucra a la vejiga",
+    "Prolapso de la pared vaginal posterior con el recto",
+    "Prolapso del útero",
+    "Prolapso de la uretra",
+    "Prolapso de la bolsa rectovaginal"
+   ],
+   "answer": 0,
+   "explanation": "El cistocele es el prolapso de la pared vaginal anterior con la vejiga."
+  },
+  {
+   "id": "genital-61719fd249",
+   "page": 84,
+   "stem": "¿Qué es un rectocele?",
+   "options": [
+    "Prolapso de la pared vaginal posterior que involucra al recto",
+    "Prolapso de la pared vaginal anterior con la vejiga",
+    "Prolapso uterino",
+    "Prolapso de la uretra",
+    "Hernia inguinal"
+   ],
+   "answer": 0,
+   "explanation": "El rectocele es el prolapso de la pared vaginal posterior con el recto."
+  },
+  {
+   "id": "genital-cae474bf9b",
+   "page": 84,
+   "stem": "¿Qué es un uretrocele?",
+   "options": [
+    "Prolapso de la pared vaginal anterior que afecta a la uretra",
+    "Prolapso de la pared posterior con el recto",
+    "Prolapso del cuello uterino",
+    "Prolapso de la bolsa rectovaginal",
+    "Quiste del epidídimo"
+   ],
+   "answer": 0,
+   "explanation": "El uretrocele es el prolapso de la pared vaginal anterior que afecta a la uretra."
+  },
+  {
+   "id": "genital-2e5378daaf",
+   "page": 84,
+   "stem": "¿Qué es un enterocele?",
+   "options": [
+    "Prolapso de la pared vaginal posterior que involucra a la bolsa rectovaginal",
+    "Prolapso de la pared anterior con la vejiga",
+    "Prolapso uterino",
+    "Prolapso de la uretra",
+    "Hernia umbilical"
+   ],
+   "answer": 0,
+   "explanation": "El enterocele es el prolapso de la pared vaginal posterior que involucra a la bolsa rectovaginal."
+  },
+  {
+   "id": "genital-c038c38719",
+   "page": 84,
+   "stem": "¿Qué son los pesarios?",
+   "options": [
+    "Dispositivos insertados en la vagina para sostener órganos prolapsados",
+    "Ejercicios de suelo pélvico",
+    "Fármacos hormonales",
+    "Técnicas quirúrgicas de esterilización",
+    "Pruebas de imagen"
+   ],
+   "answer": 0,
+   "explanation": "Los pesarios son dispositivos vaginales que dan soporte a los órganos prolapsados."
+  },
+  {
+   "id": "genital-e041c02c68",
+   "page": 85,
+   "stem": "¿Qué prueba permite determinar la permeabilidad de las trompas uterinas?",
+   "options": [
+    "Histerosalpingografía",
+    "Citología cervical",
+    "Ecografía testicular",
+    "Colonoscopia",
+    "Cistoscopia"
+   ],
+   "answer": 0,
+   "explanation": "La permeabilidad tubárica puede determinarse mediante una histerosalpingografía."
+  },
+  {
+   "id": "genital-481a3d31da",
+   "page": 85,
+   "stem": "¿Por qué las infecciones del tracto genital femenino pueden causar peritonitis?",
+   "options": [
+    "Porque el tracto genital femenino comunica con la cavidad peritoneal",
+    "Porque el útero es intraperitoneal",
+    "Porque la vagina drena en el peritoneo",
+    "Porque los ovarios están cubiertos de peritoneo",
+    "Porque la vejiga comunica con el útero"
+   ],
+   "answer": 0,
+   "explanation": "El tracto genital femenino comunica con la cavidad peritoneal, por lo que las infecciones pueden causar peritonitis."
+  },
+  {
+   "id": "genital-91d00898e2",
+   "page": 85,
+   "stem": "¿Cuál es la variedad más frecuente de embarazo ectópico?",
+   "options": [
+    "Embarazo tubárico",
+    "Embarazo ovárico",
+    "Embarazo cervical",
+    "Embarazo abdominal",
+    "Embarazo vaginal"
+   ],
+   "answer": 0,
+   "explanation": "El embarazo tubárico es la variedad más frecuente de embarazo ectópico."
+  },
+  {
+   "id": "genital-08e038b457",
+   "page": 85,
+   "stem": "¿Cómo se denomina la inflamación de la trompa uterina?",
+   "options": [
+    "Salpingitis",
+    "Endometritis",
+    "Cervicitis",
+    "Ooforitis",
+    "Vaginitis"
+   ],
+   "answer": 0,
+   "explanation": "La inflamación de la tuba uterina es la salpingitis."
+  },
+  {
+   "id": "genital-fba0788055",
+   "page": 86,
+   "stem": "¿Qué lugar ocupa el carcinoma de cuello uterino y de endometrio entre los cánceres de la mujer según el temario?",
+   "options": [
+    "2º más frecuente",
+    "El más frecuente",
+    "3º más frecuente",
+    "5º más frecuente",
+    "Es raro"
+   ],
+   "answer": 0,
+   "explanation": "El temario indica que es el 2º cáncer más frecuente en las mujeres."
+  },
+  {
+   "id": "genital-2291a912f3",
+   "page": 86,
+   "stem": "¿Hacia qué nódulos linfáticos se disemina el carcinoma de cuello uterino?",
+   "options": [
+    "Ilíacos internos y comunes",
+    "Axilares",
+    "Cervicales",
+    "Mesentéricos superiores",
+    "Inguinales profundos exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "El tumor se disemina por vía linfática hacia los nódulos ilíacos internos y comunes."
+  },
+  {
+   "id": "genital-59ebe41d3f",
+   "page": 86,
+   "stem": "¿Cómo se llama la extirpación del útero?",
+   "options": [
+    "Histerectomía",
+    "Salpinguectomía",
+    "Ooforectomía",
+    "Episiotomía",
+    "Vasectomía"
+   ],
+   "answer": 0,
+   "explanation": "La extirpación del útero es la histerectomía."
+  },
+  {
+   "id": "genital-0a43f962d6",
+   "page": 87,
+   "stem": "¿Qué es un espermatocele?",
+   "options": [
+    "Un quiste de retención en el epidídimo",
+    "Una dilatación de las venas del plexo pampiniforme",
+    "Una torsión del funículo espermático",
+    "Un tumor testicular",
+    "Una acumulación de sangre en la túnica vaginal"
+   ],
+   "answer": 0,
+   "explanation": "El espermatocele es un quiste de retención en el epidídimo."
+  },
+  {
+   "id": "genital-47add0fde6",
+   "page": 87,
+   "stem": "¿Por qué la torsión del funículo espermático es una urgencia quirúrgica?",
+   "options": [
+    "Porque puede provocar necrosis del testículo",
+    "Porque causa infertilidad inmediata reversible",
+    "Porque produce hernia inguinal",
+    "Porque provoca cáncer",
+    "Porque obstruye la uretra"
+   ],
+   "answer": 0,
+   "explanation": "La torsión del funículo es una urgencia quirúrgica porque puede necrosar el testículo."
+  },
+  {
+   "id": "genital-05523ccc67",
+   "page": 88,
+   "stem": "¿En qué consiste la vasectomía?",
+   "options": [
+    "En ligar o extirpar parte del conducto deferente",
+    "En extirpar la próstata",
+    "En extirpar los testículos",
+    "En ligar las trompas uterinas",
+    "En seccionar la uretra"
+   ],
+   "answer": 0,
+   "explanation": "En la vasectomía se liga y/o extirpa parte del conducto deferente a través de una incisión en el escroto."
+  },
+  {
+   "id": "genital-b47a2d17c4",
+   "page": 88,
+   "stem": "Tras una vasectomía, ¿qué ocurre con los espermatozoides no expulsados?",
+   "options": [
+    "Degeneran en el epidídimo y la porción proximal del deferente",
+    "Se expulsan con la orina",
+    "Se acumulan en la próstata",
+    "Pasan a la sangre",
+    "Se almacenan en la vesícula seminal indefinidamente"
+   ],
+   "answer": 0,
+   "explanation": "Los espermatozoides no expulsados degeneran en el epidídimo y en la porción proximal del deferente."
+  },
+  {
+   "id": "genital-bd5991e77c",
+   "page": 88,
+   "stem": "¿En qué consiste el reflejo cremastérico?",
+   "options": [
+    "En la rápida elevación del testículo del mismo lado al frotar la cara medial del muslo",
+    "En la erección tras estimular el glande",
+    "En la contracción del esfínter anal",
+    "En la eyaculación refleja",
+    "En el descenso del testículo"
+   ],
+   "answer": 0,
+   "explanation": "Al frotar la cara medial superior del muslo, el músculo cremáster eleva rápidamente el testículo del mismo lado."
+  },
+  {
+   "id": "genital-68a7a4888c",
+   "page": 88,
+   "stem": "¿Qué puede ocurrir si se rompe un absceso de las vesículas seminales?",
+   "options": [
+    "Paso de pus a la cavidad peritoneal",
+    "Hemorragia uretral exclusivamente",
+    "Necrosis testicular",
+    "Prolapso rectal",
+    "Varicocele"
+   ],
+   "answer": 0,
+   "explanation": "Los abscesos en las vesículas seminales pueden romperse y verter pus a la cavidad peritoneal."
+  },
+  {
+   "id": "genital-c5c2a00430",
+   "page": 89,
+   "stem": "¿Por qué puede aparecer impotencia tras una prostatectomía?",
+   "options": [
+    "Porque pueden lesionarse los nervios del plexo hipogástrico inferior que inervan los tejidos eréctiles",
+    "Porque se extirpan los testículos",
+    "Porque se secciona la arteria testicular",
+    "Porque se lesiona el nervio femoral",
+    "Porque se extirpa la vejiga"
+   ],
+   "answer": 0,
+   "explanation": "Del plexo hipogástrico inferior salen los nervios de los tejidos eréctiles; si no se preservan, aparece impotencia."
+  },
+  {
+   "id": "genital-88a89328cb",
+   "page": 89,
+   "stem": "¿Qué es la nicturia?",
+   "options": [
+    "Necesidad de orinar durante la noche",
+    "Dificultad o dolor al orinar",
+    "Deseo repentino de orinar",
+    "Sangre en la orina",
+    "Ausencia de orina"
+   ],
+   "answer": 0,
+   "explanation": "La nicturia es la necesidad de orinar durante la noche, frecuente en la HPB."
+  },
+  {
+   "id": "genital-a12201f3d5",
+   "page": 89,
+   "stem": "¿Qué es la disuria?",
+   "options": [
+    "Dificultad y/o dolor durante la micción",
+    "Necesidad de orinar por la noche",
+    "Deseo repentino de orinar",
+    "Exceso de orina",
+    "Pérdida de orina al toser"
+   ],
+   "answer": 0,
+   "explanation": "La disuria es la dificultad o el dolor durante la micción."
+  },
+  {
+   "id": "genital-7c707998f6",
+   "page": 89,
+   "stem": "¿Cómo afecta la hipertrofia prostática a la micción?",
+   "options": [
+    "Deforma la porción prostática de la uretra y se proyecta hacia la vejiga",
+    "Obstruye los uréteres",
+    "Comprime el recto exclusivamente",
+    "Destruye el esfínter externo",
+    "Dilata la uretra peneana"
+   ],
+   "answer": 0,
+   "explanation": "La próstata hipertrofiada se proyecta hacia la vejiga y deforma la uretra prostática, dificultando la micción."
+  }
+ ]
+}

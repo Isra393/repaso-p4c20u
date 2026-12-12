@@ -43,6 +43,13 @@
    "pdf": "Aparato urinario.pdf",
    "file": "urinario.json",
    "count": 165
+  },
+  {
+   "id": "genital",
+   "title": "Aparato genital",
+   "pdf": "Aparato genital - ACTUALIZADO.pdf",
+   "file": "genital.json",
+   "count": 171
   }
  ]
 }
