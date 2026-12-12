@@ -1,0 +1,1559 @@
+{
+ "topicId": "cabeza2",
+ "questions": [
+  {
+   "id": "cabeza2-75865012c9",
+   "page": 2,
+   "stem": "¿Cuántos nervios espinales hay según el temario?",
+   "options": [
+    "32-34",
+    "12",
+    "24",
+    "40-42",
+    "20"
+   ],
+   "answer": 0,
+   "explanation": "Hay 32-34 nervios espinales: 8 cervicales, 12 torácicos, 5 lumbares, 5 sacros y 2-4 coccígeos."
+  },
+  {
+   "id": "cabeza2-61a8a6008c",
+   "page": 2,
+   "stem": "¿Cuántos pares de nervios espinales cervicales hay?",
+   "options": [
+    "8",
+    "7",
+    "12",
+    "5",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "Hay 8 nervios espinales cervicales."
+  },
+  {
+   "id": "cabeza2-e0e8377388",
+   "page": 2,
+   "stem": "¿Qué inerva el sistema nervioso autónomo?",
+   "options": [
+    "Musculatura lisa de vísceras y vasos sanguíneos y glándulas",
+    "Musculatura esquelética exclusivamente",
+    "Solo la piel",
+    "Solo los huesos",
+    "Los músculos de la masticación"
+   ],
+   "answer": 0,
+   "explanation": "El SNA inerva musculatura lisa de vísceras, vasos sanguíneos y glándulas."
+  },
+  {
+   "id": "cabeza2-7232d2c733",
+   "page": 3,
+   "stem": "¿Cuántos pares de nervios craneales hay?",
+   "options": [
+    "12",
+    "10",
+    "31",
+    "8",
+    "24"
+   ],
+   "answer": 0,
+   "explanation": "Hay 12 pares de nervios craneales."
+  },
+  {
+   "id": "cabeza2-c0b9311cbe",
+   "page": 3,
+   "stem": "¿Según qué criterio se enumeran los pares craneales?",
+   "options": [
+    "Según el orden en el que emergen del tronco del encéfalo",
+    "Según su tamaño",
+    "Según su función",
+    "Por orden alfabético",
+    "Según su descubrimiento"
+   ],
+   "answer": 0,
+   "explanation": "Se enumeran según el orden en el que emergen del tronco del encéfalo."
+  },
+  {
+   "id": "cabeza2-ceeb90b07f",
+   "page": 3,
+   "stem": "¿Qué otro nombre recibe el III par craneal?",
+   "options": [
+    "Nervio motor ocular común",
+    "Nervio patético",
+    "Nervio motor ocular externo",
+    "Nervio espinal",
+    "Nervio auditivo"
+   ],
+   "answer": 0,
+   "explanation": "El III par es el nervio oculomotor o motor ocular común."
+  },
+  {
+   "id": "cabeza2-a4f75f2991",
+   "page": 3,
+   "stem": "¿Qué otro nombre recibe el IV par craneal?",
+   "options": [
+    "Nervio patético",
+    "Nervio motor ocular común",
+    "Nervio motor ocular externo",
+    "Nervio espinal",
+    "Nervio auditivo"
+   ],
+   "answer": 0,
+   "explanation": "El IV par es el nervio troclear o patético."
+  },
+  {
+   "id": "cabeza2-d915e5e1d8",
+   "page": 3,
+   "stem": "¿Qué otro nombre recibe el VI par craneal?",
+   "options": [
+    "Nervio motor ocular externo",
+    "Nervio patético",
+    "Nervio motor ocular común",
+    "Nervio espinal",
+    "Nervio glosofaríngeo"
+   ],
+   "answer": 0,
+   "explanation": "El VI par es el nervio abducens o motor ocular externo."
+  },
+  {
+   "id": "cabeza2-831a150a7e",
+   "page": 3,
+   "stem": "¿Qué otro nombre recibe el XI par craneal?",
+   "options": [
+    "Nervio espinal",
+    "Nervio auditivo",
+    "Nervio patético",
+    "Nervio hipogloso",
+    "Nervio vago"
+   ],
+   "answer": 0,
+   "explanation": "El XI par es el nervio accesorio o espinal."
+  },
+  {
+   "id": "cabeza2-e3ebeeb2e9",
+   "page": 3,
+   "stem": "¿Qué par craneal es el nervio glosofaríngeo?",
+   "options": [
+    "IX",
+    "X",
+    "VII",
+    "XII",
+    "V"
+   ],
+   "answer": 0,
+   "explanation": "El IX par es el nervio glosofaríngeo."
+  },
+  {
+   "id": "cabeza2-f05e3def07",
+   "page": 3,
+   "stem": "¿En qué se diferencian las fibras de los nervios craneales de las de los espinales?",
+   "options": [
+    "Las sensitivas y motoras entran y salen del tronco en el mismo sitio",
+    "Los craneales no tienen fibras motoras",
+    "Los craneales solo tienen fibras sensitivas",
+    "Los espinales entran y salen por el mismo sitio",
+    "No hay diferencia"
+   ],
+   "answer": 0,
+   "explanation": "En los craneales, las fibras sensitivas y motoras entran y salen en el mismo sitio; en los espinales, por raíces posterior y anterior."
+  },
+  {
+   "id": "cabeza2-dce0d1cc5c",
+   "page": 4,
+   "stem": "¿Qué tipo de aferencias son el gusto, el olfato, la visión, el oído y el equilibrio?",
+   "options": [
+    "Aferencias viscerales especiales",
+    "Aferencias somáticas generales",
+    "Aferencias viscerales generales",
+    "Eferencias viscerales especiales",
+    "Eferencias somáticas generales"
+   ],
+   "answer": 0,
+   "explanation": "El esquema clasifica gusto, olfato, visión, oído y equilibrio como aferencias viscerales especiales."
+  },
+  {
+   "id": "cabeza2-ee6b2f6139",
+   "page": 4,
+   "stem": "¿Qué tipo de eferencias inervan los músculos derivados de los arcos faríngeos?",
+   "options": [
+    "Eferencias viscerales especiales",
+    "Eferencias somáticas generales",
+    "Eferencias viscerales generales",
+    "Aferencias somáticas generales",
+    "Aferencias viscerales especiales"
+   ],
+   "answer": 0,
+   "explanation": "Los músculos de los arcos faríngeos (masticación, faciales, laringe) reciben eferencias viscerales especiales."
+  },
+  {
+   "id": "cabeza2-4de84dfe7f",
+   "page": 4,
+   "stem": "La contracción y relajación del músculo liso, el músculo cardiaco y las glándulas corresponde a:",
+   "options": [
+    "Eferencias viscerales generales",
+    "Eferencias somáticas generales",
+    "Eferencias viscerales especiales",
+    "Aferencias somáticas generales",
+    "Aferencias viscerales especiales"
+   ],
+   "answer": 0,
+   "explanation": "Son eferencias viscerales generales."
+  },
+  {
+   "id": "cabeza2-9ff950bca1",
+   "page": 4,
+   "stem": "La sensibilidad de piel (tacto, dolor, temperatura, presión) y la propiocepción corresponden a:",
+   "options": [
+    "Aferencias somáticas generales",
+    "Aferencias viscerales generales",
+    "Aferencias viscerales especiales",
+    "Eferencias somáticas generales",
+    "Eferencias viscerales generales"
+   ],
+   "answer": 0,
+   "explanation": "Son aferencias somáticas generales."
+  },
+  {
+   "id": "cabeza2-460c17affb",
+   "page": 6,
+   "stem": "¿Qué tipo de nervio es el nervio olfatorio según el temario?",
+   "options": [
+    "Sensitivo visceral especial",
+    "Motor somático general",
+    "Mixto",
+    "Parasimpático",
+    "Sensitivo somático general"
+   ],
+   "answer": 0,
+   "explanation": "El nervio olfatorio es sensitivo visceral especial: olfato."
+  },
+  {
+   "id": "cabeza2-e119f2a2a4",
+   "page": 6,
+   "stem": "¿Dónde se localiza la corteza olfatoria?",
+   "options": [
+    "En la cara medial del lóbulo temporal",
+    "En el lóbulo occipital",
+    "En la circunvolución precentral",
+    "En el cerebelo",
+    "En el lóbulo parietal"
+   ],
+   "answer": 0,
+   "explanation": "El tracto olfatorio llega directamente a la corteza olfatoria de la cara medial del lóbulo temporal."
+  },
+  {
+   "id": "cabeza2-5181ea346c",
+   "page": 6,
+   "stem": "¿Qué provoca la lesión del nervio olfatorio?",
+   "options": [
+    "Anosmia",
+    "Ceguera",
+    "Ptosis",
+    "Diplopía",
+    "Parálisis de Bell"
+   ],
+   "answer": 0,
+   "explanation": "La lesión del nervio olfatorio provoca anosmia, pérdida del olfato."
+  },
+  {
+   "id": "cabeza2-090db5aa26",
+   "page": 6,
+   "stem": "¿Cuál es el orden de la vía olfatoria?",
+   "options": [
+    "Epitelio olfativo → bulbo olfatorio → tracto olfatorio → corteza olfatoria",
+    "Bulbo → epitelio → tálamo → corteza",
+    "Epitelio → tálamo → bulbo → corteza",
+    "Tracto → bulbo → epitelio → corteza",
+    "Epitelio → quiasma → corteza"
+   ],
+   "answer": 0,
+   "explanation": "Receptores del epitelio olfativo, bulbo olfatorio, tracto olfatorio y directamente la corteza olfatoria."
+  },
+  {
+   "id": "cabeza2-7fd0844140",
+   "page": 6,
+   "stem": "¿Con qué estructura se relaciona el olfato con la emoción según el temario?",
+   "options": [
+    "Amígdala",
+    "Cerebelo",
+    "Tálamo",
+    "Puente",
+    "Hipófisis"
+   ],
+   "answer": 0,
+   "explanation": "Las conexiones con la amígdala relacionan el olfato con la emoción; con corteza entorrinal e hipocampo, con la memoria."
+  },
+  {
+   "id": "cabeza2-814e6186ba",
+   "page": 8,
+   "stem": "¿Cuál de las siguientes estructuras forma parte de los ojos según el temario?",
+   "options": [
+    "Aparato lagrimal",
+    "Cóclea",
+    "Laberinto",
+    "Martillo",
+    "Tímpano"
+   ],
+   "answer": 0,
+   "explanation": "Los ojos están formados por globo ocular, músculos extraoculares, párpados, conjuntiva y aparato lagrimal."
+  },
+  {
+   "id": "cabeza2-5378a16f56",
+   "page": 8,
+   "stem": "¿Dónde se localiza el globo ocular?",
+   "options": [
+    "En la órbita ósea",
+    "En la fosa craneal media",
+    "En el seno maxilar",
+    "En la porción petrosa del temporal",
+    "En la fosa infratemporal"
+   ],
+   "answer": 0,
+   "explanation": "El globo ocular está localizado en la órbita ósea."
+  },
+  {
+   "id": "cabeza2-a66fcb3015",
+   "page": 9,
+   "stem": "¿Cuántos músculos extraoculares mueven el globo ocular?",
+   "options": [
+    "Seis: cuatro rectos y dos oblicuos",
+    "Cuatro: dos rectos y dos oblicuos",
+    "Ocho",
+    "Tres",
+    "Cinco: tres rectos y dos oblicuos"
+   ],
+   "answer": 0,
+   "explanation": "Seis músculos extraoculares: cuatro rectos y dos oblicuos."
+  },
+  {
+   "id": "cabeza2-d606a79016",
+   "page": 10,
+   "stem": "¿Dónde se originan los músculos rectos del ojo según la lámina?",
+   "options": [
+    "En el anillo tendinoso común (de Zinn)",
+    "En el cristalino",
+    "En la córnea",
+    "En el seno frontal",
+    "En la fosa lagrimal"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra los rectos naciendo del anillo tendinoso común o de Zinn."
+  },
+  {
+   "id": "cabeza2-400b5b5c7a",
+   "page": 10,
+   "stem": "¿Qué ángulo forman el eje de la órbita y el eje visual según la lámina?",
+   "options": [
+    "23°",
+    "45°",
+    "90°",
+    "10°",
+    "5°"
+   ],
+   "answer": 0,
+   "explanation": "La lámina indica 23° entre el eje de la órbita y el eje visual."
+  },
+  {
+   "id": "cabeza2-a14a08265d",
+   "page": 11,
+   "stem": "¿Qué estructura del globo ocular NO está recubierta por la conjuntiva?",
+   "options": [
+    "La córnea",
+    "La esclera visible",
+    "La cara interna de los párpados",
+    "El fondo de saco conjuntival",
+    "La esclera junto al ángulo externo del ojo"
+   ],
+   "answer": 0,
+   "explanation": "Con excepción de la córnea, la superficie del ojo y la cara interna de los párpados están recubiertas por conjuntiva."
+  },
+  {
+   "id": "cabeza2-2ecb08655d",
+   "page": 12,
+   "stem": "¿De qué está compuesta mayoritariamente la película lagrimal?",
+   "options": [
+    "Agua (>99%)",
+    "Lípidos",
+    "Proteínas",
+    "Mucina",
+    "Electrolitos"
+   ],
+   "answer": 0,
+   "explanation": "La película lagrimal está compuesta en más del 99% por agua."
+  },
+  {
+   "id": "cabeza2-180b957901",
+   "page": 12,
+   "stem": "¿Qué nervio aporta la inervación parasimpática de la glándula lagrimal?",
+   "options": [
+    "Nervio facial (VII)",
+    "Nervio trigémino (V)",
+    "Nervio oculomotor (III)",
+    "Nervio glosofaríngeo (IX)",
+    "Nervio vago (X)"
+   ],
+   "answer": 0,
+   "explanation": "La glándula lagrimal está inervada por ramas parasimpáticas del nervio facial."
+  },
+  {
+   "id": "cabeza2-0efa1d8fef",
+   "page": 12,
+   "stem": "¿Qué tipo de solución es la película lagrimal?",
+   "options": [
+    "Electrolítica isotónica",
+    "Hipertónica",
+    "Hipotónica sin electrolitos",
+    "Oleosa pura",
+    "Ácida"
+   ],
+   "answer": 0,
+   "explanation": "La película lagrimal es una solución electrolítica isotónica."
+  },
+  {
+   "id": "cabeza2-5f89d8e045",
+   "page": 13,
+   "stem": "¿Qué músculo es responsable del cierre de los párpados?",
+   "options": [
+    "M. orbicular de los párpados (del ojo)",
+    "M. elevador del párpado superior",
+    "M. recto superior",
+    "M. oblicuo superior",
+    "M. temporal"
+   ],
+   "answer": 0,
+   "explanation": "El m. orbicular del ojo (porción palpebral) cierra los párpados."
+  },
+  {
+   "id": "cabeza2-1f612959a1",
+   "page": 13,
+   "stem": "¿Qué nervio inerva el músculo orbicular del ojo?",
+   "options": [
+    "Nervio facial (VII)",
+    "Nervio oculomotor (III)",
+    "Nervio trigémino (V)",
+    "Nervio troclear (IV)",
+    "Nervio abducens (VI)"
+   ],
+   "answer": 0,
+   "explanation": "Recibe inervación motora del nervio facial."
+  },
+  {
+   "id": "cabeza2-dc5fa0f89a",
+   "page": 14,
+   "stem": "¿A través de qué venas se realiza el drenaje venoso del ojo?",
+   "options": [
+    "Venas oftálmicas",
+    "Venas yugulares externas",
+    "Venas faciales exclusivamente",
+    "Venas emisarias",
+    "Venas diploicas"
+   ],
+   "answer": 0,
+   "explanation": "El drenaje venoso se realiza a través de las vv. oftálmicas."
+  },
+  {
+   "id": "cabeza2-56215b045b",
+   "page": 14,
+   "stem": "¿Con qué seno venoso tienen conexiones las venas de la cara y la órbita?",
+   "options": [
+    "Seno cavernoso",
+    "Seno sagital superior",
+    "Seno recto",
+    "Seno transverso",
+    "Seno sigmoideo"
+   ],
+   "answer": 0,
+   "explanation": "Existen conexiones venosas con el plexo pterigoideo y con el seno cavernoso."
+  },
+  {
+   "id": "cabeza2-39f2d2f474",
+   "page": 15,
+   "stem": "¿Qué partes forman la capa más externa del globo ocular?",
+   "options": [
+    "Esclera y córnea",
+    "Iris y cuerpo ciliar",
+    "Coroides y retina",
+    "Retina y cristalino",
+    "Iris y coroides"
+   ],
+   "answer": 0,
+   "explanation": "La capa externa tiene la esclera y la córnea, que es transparente."
+  },
+  {
+   "id": "cabeza2-b8ffecf0e6",
+   "page": 15,
+   "stem": "¿Qué estructuras se encuentran en la capa intermedia del globo ocular?",
+   "options": [
+    "Iris, cuerpo ciliar y coroides",
+    "Esclera y córnea",
+    "Retina",
+    "Cristalino y vítreo",
+    "Conjuntiva y párpados"
+   ],
+   "answer": 0,
+   "explanation": "En la capa intermedia se encuentran el iris, el cuerpo ciliar y la coroides."
+  },
+  {
+   "id": "cabeza2-f4d00a54d6",
+   "page": 15,
+   "stem": "¿En qué capa se encuentran los receptores para la visión?",
+   "options": [
+    "En la capa interna (retina)",
+    "En la capa externa",
+    "En la capa intermedia",
+    "En el cristalino",
+    "En el humor vítreo"
+   ],
+   "answer": 0,
+   "explanation": "La capa interna contiene la retina, donde están los receptores de la visión."
+  },
+  {
+   "id": "cabeza2-77d00c2682",
+   "page": 15,
+   "stem": "¿Qué estructura separa el segmento anterior del posterior del globo ocular?",
+   "options": [
+    "La lente (cristalino)",
+    "El iris",
+    "La córnea",
+    "La retina",
+    "La coroides"
+   ],
+   "answer": 0,
+   "explanation": "El límite entre ambos segmentos es la lente o cristalino."
+  },
+  {
+   "id": "cabeza2-0826769db5",
+   "page": 15,
+   "stem": "¿Qué ocupa el segmento posterior del globo ocular?",
+   "options": [
+    "Humor vítreo",
+    "Humor acuoso",
+    "Aire",
+    "Líquido cefalorraquídeo",
+    "Lágrima"
+   ],
+   "answer": 0,
+   "explanation": "El segmento anterior contiene humor acuoso y el posterior humor vítreo."
+  },
+  {
+   "id": "cabeza2-0272c68762",
+   "page": 16,
+   "stem": "¿Qué es la fóvea central?",
+   "options": [
+    "El punto de mayor agudeza visual",
+    "El punto ciego",
+    "La salida del nervio óptico",
+    "La zona de entrada de la arteria central",
+    "El límite del cristalino"
+   ],
+   "answer": 0,
+   "explanation": "La fóvea central, en la mácula lútea, es el punto de visión más aguda."
+  },
+  {
+   "id": "cabeza2-58509ade0a",
+   "page": 16,
+   "stem": "¿Por qué el disco óptico es el punto ciego de la retina?",
+   "options": [
+    "Porque es la salida del nervio óptico y los vasos",
+    "Porque es la zona de mayor agudeza",
+    "Porque está irrigado por la coroides",
+    "Porque contiene solo conos",
+    "Porque está cubierto por la córnea"
+   ],
+   "answer": 0,
+   "explanation": "El disco óptico es la salida del nervio óptico y los vasos sanguíneos: punto ciego."
+  },
+  {
+   "id": "cabeza2-8e50edca1b",
+   "page": 16,
+   "stem": "¿Cómo se irriga la fóvea central?",
+   "options": [
+    "Por la coroides",
+    "Por la arteria central de la retina",
+    "Por la arteria oftálmica directamente",
+    "Por las venas vorticosas",
+    "No se irriga"
+   ],
+   "answer": 0,
+   "explanation": "Los vasos centrales de la retina no alcanzan la fóvea central, que está irrigada por la coroides."
+  },
+  {
+   "id": "cabeza2-1016dda03a",
+   "page": 17,
+   "stem": "¿Qué estructura de la vía visual se sitúa en el tálamo?",
+   "options": [
+    "Núcleo geniculado lateral",
+    "Núcleo geniculado medial",
+    "Colículo inferior",
+    "Quiasma óptico",
+    "Corteza visual primaria"
+   ],
+   "answer": 0,
+   "explanation": "La vía visual pasa por el núcleo geniculado lateral del tálamo."
+  },
+  {
+   "id": "cabeza2-bfaad48d19",
+   "page": 17,
+   "stem": "¿Dónde se encuentra la corteza visual primaria?",
+   "options": [
+    "En el lóbulo occipital",
+    "En el lóbulo temporal",
+    "En el lóbulo frontal",
+    "En el cerebelo",
+    "En el lóbulo parietal"
+   ],
+   "answer": 0,
+   "explanation": "La corteza visual primaria está en el lóbulo occipital."
+  },
+  {
+   "id": "cabeza2-ce1ed27139",
+   "page": 17,
+   "stem": "¿Qué provoca la lesión del nervio óptico?",
+   "options": [
+    "Ceguera",
+    "Anosmia",
+    "Ptosis",
+    "Diplopía exclusivamente",
+    "Sordera"
+   ],
+   "answer": 0,
+   "explanation": "La lesión del nervio óptico provoca ceguera."
+  },
+  {
+   "id": "cabeza2-b2fadb15c0",
+   "page": 17,
+   "stem": "¿Cuál es el orden correcto de la vía visual?",
+   "options": [
+    "Retina → nervio óptico → quiasma → núcleo geniculado lateral → corteza occipital",
+    "Retina → quiasma → nervio óptico → corteza → tálamo",
+    "Nervio óptico → retina → geniculado medial → corteza",
+    "Retina → geniculado lateral → quiasma → corteza",
+    "Retina → nervio óptico → colículo inferior → corteza temporal"
+   ],
+   "answer": 0,
+   "explanation": "Conos y bastones, nervio óptico, quiasma óptico, núcleo geniculado lateral y corteza visual del lóbulo occipital."
+  },
+  {
+   "id": "cabeza2-ae20e8c902",
+   "page": 21,
+   "stem": "¿Qué nervio inerva el músculo recto lateral?",
+   "options": [
+    "N. abducens (VI)",
+    "N. oculomotor (III)",
+    "N. troclear (IV)",
+    "N. facial (VII)",
+    "N. oftálmico (V1)"
+   ],
+   "answer": 0,
+   "explanation": "El recto lateral está inervado por el abducens (VI) y produce abducción del globo ocular."
+  },
+  {
+   "id": "cabeza2-2044a4eb19",
+   "page": 21,
+   "stem": "¿Qué nervio inerva el músculo oblicuo superior?",
+   "options": [
+    "N. troclear (IV)",
+    "N. oculomotor (III)",
+    "N. abducens (VI)",
+    "N. facial (VII)",
+    "N. trigémino (V)"
+   ],
+   "answer": 0,
+   "explanation": "El oblicuo superior está inervado por el troclear (IV)."
+  },
+  {
+   "id": "cabeza2-b6faf041be",
+   "page": 21,
+   "stem": "¿Qué acción realiza el músculo recto lateral?",
+   "options": [
+    "Abducción del globo ocular",
+    "Aducción del globo ocular",
+    "Elevación del eje visual",
+    "Descenso del eje visual",
+    "Cierre del párpado"
+   ],
+   "answer": 0,
+   "explanation": "El recto lateral produce abducción del globo ocular."
+  },
+  {
+   "id": "cabeza2-77982ed2c4",
+   "page": 21,
+   "stem": "¿Qué acción realiza el músculo recto medial?",
+   "options": [
+    "Aducción del globo ocular",
+    "Abducción del globo ocular",
+    "Rotación externa",
+    "Elevación exclusiva",
+    "Descenso exclusivo"
+   ],
+   "answer": 0,
+   "explanation": "El recto medial produce aducción del globo ocular."
+  },
+  {
+   "id": "cabeza2-3a7421e2cd",
+   "page": 21,
+   "stem": "¿Qué acciones realiza el músculo oblicuo superior según la tabla?",
+   "options": [
+    "Descenso del eje visual, abducción y rotación interna",
+    "Elevación, abducción y rotación externa",
+    "Abducción exclusiva",
+    "Aducción exclusiva",
+    "Elevación, aducción y rotación interna"
+   ],
+   "answer": 0,
+   "explanation": "El oblicuo superior desciende el eje visual y produce abducción y rotación interna."
+  },
+  {
+   "id": "cabeza2-91da25f0f3",
+   "page": 21,
+   "stem": "¿Qué acciones realiza el músculo oblicuo inferior según la tabla?",
+   "options": [
+    "Elevación del eje visual, abducción y rotación externa",
+    "Descenso, abducción y rotación interna",
+    "Aducción exclusiva",
+    "Descenso y aducción",
+    "Abducción exclusiva"
+   ],
+   "answer": 0,
+   "explanation": "El oblicuo inferior eleva el eje visual y produce abducción y rotación externa."
+  },
+  {
+   "id": "cabeza2-ec83787092",
+   "page": 22,
+   "stem": "¿Qué músculo extraocular NO está inervado por el nervio oculomotor?",
+   "options": [
+    "Recto lateral",
+    "Recto superior",
+    "Recto inferior",
+    "Recto medial",
+    "Oblicuo inferior"
+   ],
+   "answer": 0,
+   "explanation": "El oculomotor inerva elevador del párpado, rectos superior, inferior y medial y oblicuo inferior; el recto lateral es del VI."
+  },
+  {
+   "id": "cabeza2-ab0415a68e",
+   "page": 22,
+   "stem": "¿Qué fibras parasimpáticas lleva el nervio oculomotor?",
+   "options": [
+    "Para el esfínter de la pupila y el músculo ciliar",
+    "Para la glándula lagrimal",
+    "Para la glándula parótida",
+    "Para el corazón",
+    "Para las glándulas submandibulares"
+   ],
+   "answer": 0,
+   "explanation": "El III tiene fibras parasimpáticas para el esfínter de la pupila y el músculo ciliar (acomodación)."
+  },
+  {
+   "id": "cabeza2-ab4d595ab2",
+   "page": 22,
+   "stem": "¿Cuál de los siguientes es un signo de la lesión del nervio oculomotor?",
+   "options": [
+    "Ptosis con pupila dilatada (midriasis)",
+    "Miosis y anhidrosis",
+    "Desviación medial del ojo",
+    "Parálisis de Bell",
+    "Anosmia"
+   ],
+   "answer": 0,
+   "explanation": "La lesión del III provoca ptosis, ojo hacia abajo y afuera, midriasis y ausencia de acomodación."
+  },
+  {
+   "id": "cabeza2-ef29c70374",
+   "page": 22,
+   "stem": "En la parálisis del nervio oculomotor, el globo ocular se desvía:",
+   "options": [
+    "Hacia abajo y hacia afuera",
+    "Hacia arriba y hacia dentro",
+    "Hacia dentro",
+    "Hacia arriba exclusivamente",
+    "No se desvía"
+   ],
+   "answer": 0,
+   "explanation": "En la lesión del III, el globo ocular se dirige hacia abajo y hacia afuera."
+  },
+  {
+   "id": "cabeza2-ccc96a1c84",
+   "page": 22,
+   "stem": "¿Qué caracteriza al síndrome de Horner?",
+   "options": [
+    "Ptosis, miosis y anhidrosis",
+    "Ptosis, midriasis y ausencia de acomodación",
+    "Diplopía y desviación medial",
+    "Anosmia",
+    "Parálisis facial"
+   ],
+   "answer": 0,
+   "explanation": "El síndrome de Horner, por lesión de la vía simpática, se caracteriza por ptosis, miosis y anhidrosis."
+  },
+  {
+   "id": "cabeza2-b7495d5012",
+   "page": 22,
+   "stem": "El síndrome de Horner se debe a una lesión de:",
+   "options": [
+    "La vía simpática",
+    "El nervio oculomotor",
+    "El nervio facial",
+    "El nervio óptico",
+    "El nervio troclear"
+   ],
+   "answer": 0,
+   "explanation": "Está causado por una lesión o interrupción en la vía simpática."
+  },
+  {
+   "id": "cabeza2-3e00f09f35",
+   "page": 23,
+   "stem": "¿Qué tamaño pupilar se asocia al abuso de opiáceos (heroína)?",
+   "options": [
+    "Miosis",
+    "Midriasis",
+    "Anisocoria",
+    "Pupila normal",
+    "Ausencia de pupila"
+   ],
+   "answer": 0,
+   "explanation": "La lámina asocia la miosis al abuso de opiáceos."
+  },
+  {
+   "id": "cabeza2-6f9cedfe06",
+   "page": 23,
+   "stem": "¿Qué tamaño pupilar se asocia al abuso de anfetaminas o LSD?",
+   "options": [
+    "Midriasis",
+    "Miosis",
+    "Anisocoria",
+    "Pupila normal",
+    "Pupila puntiforme"
+   ],
+   "answer": 0,
+   "explanation": "La lámina asocia la midriasis a los colirios para el fondo de ojo y al abuso de anfetaminas o LSD."
+  },
+  {
+   "id": "cabeza2-88b24090fe",
+   "page": 23,
+   "stem": "¿Qué produce el uso de colirios para visualizar el fondo de ojo?",
+   "options": [
+    "Midriasis",
+    "Miosis",
+    "Anisocoria permanente",
+    "Ptosis",
+    "Anosmia"
+   ],
+   "answer": 0,
+   "explanation": "Los colirios para el fondo de ojo producen midriasis."
+  },
+  {
+   "id": "cabeza2-cbbf8ed2f2",
+   "page": 23,
+   "stem": "¿Cómo se denomina la diferencia de tamaño entre ambas pupilas?",
+   "options": [
+    "Anisocoria",
+    "Miosis",
+    "Midriasis",
+    "Diplopía",
+    "Nistagmo"
+   ],
+   "answer": 0,
+   "explanation": "La lámina muestra la anisocoria como pupilas de distinto tamaño."
+  },
+  {
+   "id": "cabeza2-9a4728f5d5",
+   "page": 24,
+   "stem": "¿Qué produce la lesión del nervio troclear?",
+   "options": [
+    "Diplopía (visión doble)",
+    "Ceguera",
+    "Anosmia",
+    "Midriasis",
+    "Parálisis de Bell"
+   ],
+   "answer": 0,
+   "explanation": "La lesión del IV par cursa con diplopía."
+  },
+  {
+   "id": "cabeza2-32cca2377a",
+   "page": 24,
+   "stem": "¿Qué produce la lesión del nervio abducens?",
+   "options": [
+    "Desviación medial del ojo afectado",
+    "Desviación lateral del ojo",
+    "Ptosis",
+    "Midriasis",
+    "Pérdida del gusto"
+   ],
+   "answer": 0,
+   "explanation": "La lesión del VI par produce desviación medial del ojo afectado."
+  },
+  {
+   "id": "cabeza2-b315d9118b",
+   "page": 24,
+   "stem": "¿Qué tipo de fibras lleva el nervio troclear?",
+   "options": [
+    "Motoras somáticas generales",
+    "Parasimpáticas",
+    "Sensitivas viscerales especiales",
+    "Mixtas con gusto",
+    "Sensitivas somáticas"
+   ],
+   "answer": 0,
+   "explanation": "El troclear tiene fibras motoras somáticas generales para el oblicuo superior."
+  },
+  {
+   "id": "cabeza2-0c41e9fbfc",
+   "page": 25,
+   "stem": "¿Cuál es el nervio sensitivo principal de la cabeza?",
+   "options": [
+    "Nervio trigémino (V)",
+    "Nervio facial (VII)",
+    "Nervio vago (X)",
+    "Nervio glosofaríngeo (IX)",
+    "Nervio accesorio (XI)"
+   ],
+   "answer": 0,
+   "explanation": "El trigémino es el nervio sensitivo principal de la cabeza."
+  },
+  {
+   "id": "cabeza2-d7a0286027",
+   "page": 25,
+   "stem": "¿Qué división del trigémino es sensitiva y motora?",
+   "options": [
+    "Mandibular (V3)",
+    "Oftálmica (V1)",
+    "Maxilar (V2)",
+    "Todas son solo sensitivas",
+    "Ninguna"
+   ],
+   "answer": 0,
+   "explanation": "V1 y V2 son sensitivas generales; V3 es sensitiva y motora."
+  },
+  {
+   "id": "cabeza2-d2aca5be6a",
+   "page": 25,
+   "stem": "¿Qué cuadro provoca la lesión del trigémino según el temario?",
+   "options": [
+    "Neuralgia del trigémino",
+    "Parálisis de Bell",
+    "Síndrome de Horner",
+    "Anosmia",
+    "Tortícolis"
+   ],
+   "answer": 0,
+   "explanation": "Su lesión provoca neuralgia del trigémino."
+  },
+  {
+   "id": "cabeza2-a325814f3c",
+   "page": 26,
+   "stem": "¿Cuál de los siguientes músculos inerva el nervio mandibular (V3)?",
+   "options": [
+    "M. pterigoideo lateral",
+    "M. buccinador",
+    "M. orbicular de la boca",
+    "M. estapedio",
+    "M. estilofaríngeo"
+   ],
+   "answer": 0,
+   "explanation": "El V3 inerva los músculos de la masticación (masetero, temporal, pterigoideos) y otros del primer arco."
+  },
+  {
+   "id": "cabeza2-04b9cce1c1",
+   "page": 26,
+   "stem": "¿Cuál de los siguientes músculos del primer arco inerva el V3?",
+   "options": [
+    "Tensor del tímpano",
+    "Estapedio",
+    "Vientre posterior del digástrico",
+    "Estilohioideo",
+    "Estilofaríngeo"
+   ],
+   "answer": 0,
+   "explanation": "El V3 inerva milohioideo, vientre anterior del digástrico, tensor del tímpano y tensor del velo del paladar."
+  },
+  {
+   "id": "cabeza2-73b461a341",
+   "page": 26,
+   "stem": "¿Transporta el V3 el sentido del gusto de la parte anterior de la lengua?",
+   "options": [
+    "No, el gusto corresponde a ramas del nervio facial",
+    "Sí, es su función principal",
+    "Sí, junto con el vago",
+    "Solo en niños",
+    "Sí, a través del nervio hipogloso"
+   ],
+   "answer": 0,
+   "explanation": "El V3 da sensibilidad general a la parte anterior de la lengua; el gusto corresponde a ramas del facial."
+  },
+  {
+   "id": "cabeza2-3890174a22",
+   "page": 26,
+   "stem": "¿Es el trigémino un nervio parasimpático según el temario?",
+   "options": [
+    "No, aunque algunas ramas transportan fibras parasimpáticas de otros nervios",
+    "Sí, inerva la parótida directamente",
+    "Sí, inerva el corazón",
+    "Sí, inerva la glándula lagrimal",
+    "Sí, es el principal parasimpático craneal"
+   ],
+   "answer": 0,
+   "explanation": "El trigémino no es parasimpático, aunque sus ramas sirven de vía para fibras de III, VII y IX."
+  },
+  {
+   "id": "cabeza2-9bd5118b97",
+   "page": 27,
+   "stem": "¿Qué tipo de nervio es el nervio facial?",
+   "options": [
+    "Mixto",
+    "Solo motor",
+    "Solo sensitivo",
+    "Solo parasimpático",
+    "Sensitivo especial exclusivamente"
+   ],
+   "answer": 0,
+   "explanation": "El facial es un nervio mixto con ramas motoras, sensoriales y parasimpáticas."
+  },
+  {
+   "id": "cabeza2-1852b3a9f6",
+   "page": 28,
+   "stem": "¿Qué provoca la lesión del nervio facial?",
+   "options": [
+    "Parálisis de Bell",
+    "Neuralgia del trigémino",
+    "Anosmia",
+    "Diplopía",
+    "Tortícolis"
+   ],
+   "answer": 0,
+   "explanation": "La lesión del nervio facial provoca la parálisis de Bell."
+  },
+  {
+   "id": "cabeza2-0e621cdeff",
+   "page": 28,
+   "stem": "¿Qué músculo del oído medio inerva el nervio facial?",
+   "options": [
+    "Estapedio",
+    "Tensor del tímpano",
+    "Estilofaríngeo",
+    "Tensor del velo del paladar",
+    "Milohioideo"
+   ],
+   "answer": 0,
+   "explanation": "El facial inerva el estapedio, el vientre posterior del digástrico y el estilohioideo."
+  },
+  {
+   "id": "cabeza2-bc0cf5af83",
+   "page": 28,
+   "stem": "¿Qué vientre del digástrico inerva el nervio facial?",
+   "options": [
+    "Vientre posterior",
+    "Vientre anterior",
+    "Ambos",
+    "Ninguno",
+    "El tendón intermedio"
+   ],
+   "answer": 0,
+   "explanation": "El facial inerva el vientre posterior del digástrico; el anterior es del V3."
+  },
+  {
+   "id": "cabeza2-0c79538528",
+   "page": 29,
+   "stem": "¿Qué porción de la lengua recibe el gusto a través del nervio facial?",
+   "options": [
+    "Los dos tercios anteriores",
+    "El tercio posterior",
+    "La base y la epiglotis",
+    "Toda la lengua",
+    "Solo la punta"
+   ],
+   "answer": 0,
+   "explanation": "El facial transporta el gusto de los dos tercios anteriores a través de la cuerda del tímpano."
+  },
+  {
+   "id": "cabeza2-3267e20dde",
+   "page": 29,
+   "stem": "¿Qué rama del nervio facial se une al nervio lingual?",
+   "options": [
+    "Cuerda del tímpano",
+    "Nervio petroso mayor",
+    "Nervio estapedio",
+    "Ramo cervical",
+    "Ramo temporal"
+   ],
+   "answer": 0,
+   "explanation": "La cuerda del tímpano se une al nervio lingual (rama del V3)."
+  },
+  {
+   "id": "cabeza2-5cc2844588",
+   "page": 29,
+   "stem": "¿Qué rama del facial lleva las fibras parasimpáticas para la glándula lagrimal?",
+   "options": [
+    "Nervio petroso mayor",
+    "Cuerda del tímpano",
+    "Nervio lingual",
+    "Nervio auriculotemporal",
+    "Ramo marginal"
+   ],
+   "answer": 0,
+   "explanation": "El nervio petroso mayor lleva las fibras parasimpáticas para la glándula lagrimal."
+  },
+  {
+   "id": "cabeza2-2c3c05dffa",
+   "page": 29,
+   "stem": "¿Qué glándulas salivales inerva el nervio facial?",
+   "options": [
+    "Submandibulares y sublinguales",
+    "Parótida",
+    "Todas las salivales",
+    "Solo las palatinas",
+    "Ninguna"
+   ],
+   "answer": 0,
+   "explanation": "El facial inerva las glándulas submandibulares y sublinguales a través de la cuerda del tímpano."
+  },
+  {
+   "id": "cabeza2-ee92e86dd1",
+   "page": 30,
+   "stem": "¿Qué tipo de fibras lleva el nervio vestibulococlear según el temario?",
+   "options": [
+    "Aferentes somáticas especiales",
+    "Eferentes viscerales generales",
+    "Motoras somáticas",
+    "Parasimpáticas",
+    "Mixtas"
+   ],
+   "answer": 0,
+   "explanation": "El temario indica que el VIII lleva fibras aferentes somáticas especiales."
+  },
+  {
+   "id": "cabeza2-d42a8df98b",
+   "page": 30,
+   "stem": "¿Qué función tiene la raíz vestibular del VIII par?",
+   "options": [
+    "Equilibrio",
+    "Audición",
+    "Gusto",
+    "Olfato",
+    "Visión"
+   ],
+   "answer": 0,
+   "explanation": "La raíz coclear es auditiva y la vestibular, del equilibrio."
+  },
+  {
+   "id": "cabeza2-53a1cbaccc",
+   "page": 32,
+   "stem": "¿Qué estructuras forman el oído externo?",
+   "options": [
+    "Oreja, conducto auditivo externo y membrana timpánica",
+    "Martillo, yunque y estribo",
+    "Cóclea y conductos semicirculares",
+    "Trompa auditiva y antro mastoideo",
+    "Utrículo y sáculo"
+   ],
+   "answer": 0,
+   "explanation": "El oído externo lo forman la oreja, el conducto auditivo externo y la membrana timpánica."
+  },
+  {
+   "id": "cabeza2-c5cc5a0c53",
+   "page": 32,
+   "stem": "¿Dónde se localiza la cavidad timpánica?",
+   "options": [
+    "En la porción petrosa del temporal",
+    "En el occipital",
+    "En el esfenoides",
+    "En el seno maxilar",
+    "En la mandíbula"
+   ],
+   "answer": 0,
+   "explanation": "La cavidad timpánica, del oído medio, se localiza en la porción petrosa del temporal."
+  },
+  {
+   "id": "cabeza2-055b21914c",
+   "page": 32,
+   "stem": "¿Cuáles son los huesecillos del oído?",
+   "options": [
+    "Martillo, yunque y estribo",
+    "Cóclea, utrículo y sáculo",
+    "Hioides, estribo y vómer",
+    "Martillo, cóclea y tímpano",
+    "Yunque, estribo y mastoides"
+   ],
+   "answer": 0,
+   "explanation": "Los huesecillos del oído medio son martillo, yunque y estribo."
+  },
+  {
+   "id": "cabeza2-8935ef5afb",
+   "page": 32,
+   "stem": "¿Con qué se comunica la cavidad timpánica a través de la trompa de Eustaquio?",
+   "options": [
+    "Con la nasofaringe",
+    "Con la orofaringe",
+    "Con el oído interno",
+    "Con el conducto auditivo externo",
+    "Con el seno maxilar"
+   ],
+   "answer": 0,
+   "explanation": "La cavidad timpánica comunica con la nasofaringe por la trompa auditiva."
+  },
+  {
+   "id": "cabeza2-3c9211c7f2",
+   "page": 32,
+   "stem": "¿Cuál es el órgano auditivo del oído interno?",
+   "options": [
+    "La cóclea",
+    "Los conductos semicirculares",
+    "El utrículo",
+    "El estribo",
+    "La membrana timpánica"
+   ],
+   "answer": 0,
+   "explanation": "La cóclea es el órgano auditivo; los conductos semicirculares, el del equilibrio."
+  },
+  {
+   "id": "cabeza2-fa8f2c73a1",
+   "page": 33,
+   "stem": "¿Qué registran las células sensitivas de los conductos semicirculares?",
+   "options": [
+    "Los movimientos de giro",
+    "Los desplazamientos lineales",
+    "Los sonidos agudos",
+    "La presión arterial",
+    "Los olores"
+   ],
+   "answer": 0,
+   "explanation": "Los conductos semicirculares registran los movimientos de giro."
+  },
+  {
+   "id": "cabeza2-2d977aa750",
+   "page": 33,
+   "stem": "¿Dónde se localizan las células que registran los desplazamientos lineales?",
+   "options": [
+    "En el utrículo y el sáculo",
+    "En los conductos semicirculares",
+    "En la cóclea",
+    "En el tímpano",
+    "En la trompa auditiva"
+   ],
+   "answer": 0,
+   "explanation": "El utrículo y el sáculo registran los cambios de posición (desplazamientos lineales)."
+  },
+  {
+   "id": "cabeza2-6ceca9002e",
+   "page": 33,
+   "stem": "¿Qué receptores son responsables de la audición?",
+   "options": [
+    "Los órganos espirales o de Corti",
+    "El utrículo",
+    "El sáculo",
+    "Los conductos semicirculares",
+    "Las celdillas mastoideas"
+   ],
+   "answer": 0,
+   "explanation": "Los potenciales de los órganos espirales o de Corti son responsables de la audición."
+  },
+  {
+   "id": "cabeza2-d0efa809a6",
+   "page": 34,
+   "stem": "¿Dónde se encuentra la corteza auditiva primaria?",
+   "options": [
+    "En el lóbulo temporal",
+    "En el lóbulo occipital",
+    "En el lóbulo frontal",
+    "En el cerebelo",
+    "En el lóbulo parietal"
+   ],
+   "answer": 0,
+   "explanation": "La vía auditiva termina en la corteza auditiva primaria del lóbulo temporal."
+  },
+  {
+   "id": "cabeza2-676830b6f1",
+   "page": 34,
+   "stem": "¿Qué núcleo del tálamo forma parte de la vía auditiva?",
+   "options": [
+    "Núcleo geniculado medial",
+    "Núcleo geniculado lateral",
+    "Núcleo ventromedial",
+    "Núcleo subtalámico",
+    "Núcleo caudado"
+   ],
+   "answer": 0,
+   "explanation": "La vía auditiva pasa por el núcleo geniculado medial del tálamo."
+  },
+  {
+   "id": "cabeza2-80cec8043c",
+   "page": 34,
+   "stem": "¿Qué estructura del mesencéfalo forma parte de la vía auditiva?",
+   "options": [
+    "Colículo inferior",
+    "Colículo superior",
+    "Sustancia negra",
+    "Núcleo rojo",
+    "Acueducto cerebral"
+   ],
+   "answer": 0,
+   "explanation": "La vía auditiva pasa por el colículo inferior del mesencéfalo."
+  },
+  {
+   "id": "cabeza2-170d2f0a3e",
+   "page": 34,
+   "stem": "¿Qué síntoma se asocia a la lesión de la rama vestibular del VIII par?",
+   "options": [
+    "Vértigo",
+    "Acúfenos",
+    "Pérdida de audición",
+    "Anosmia",
+    "Ptosis"
+   ],
+   "answer": 0,
+   "explanation": "La rama vestibular da vértigo, nistagmo, desequilibrio, ataxia, náuseas y vómitos; la coclear, pérdida auditiva o acúfenos."
+  },
+  {
+   "id": "cabeza2-13eb017eaa",
+   "page": 35,
+   "stem": "¿Qué glándula recibe fibras parasimpáticas del nervio glosofaríngeo?",
+   "options": [
+    "Glándula parótida",
+    "Glándula submandibular",
+    "Glándula sublingual",
+    "Glándula lagrimal",
+    "Glándula tiroides"
+   ],
+   "answer": 0,
+   "explanation": "El glosofaríngeo lleva fibras parasimpáticas para la parótida."
+  },
+  {
+   "id": "cabeza2-d0df9174c5",
+   "page": 35,
+   "stem": "¿De qué porción de la lengua transporta el gusto el glosofaríngeo?",
+   "options": [
+    "Del tercio posterior",
+    "De los dos tercios anteriores",
+    "De la punta",
+    "De la base y la epiglotis exclusivamente",
+    "De toda la lengua"
+   ],
+   "answer": 0,
+   "explanation": "El IX lleva el gusto del tercio posterior de la lengua."
+  },
+  {
+   "id": "cabeza2-82b4976d3a",
+   "page": 35,
+   "stem": "¿Qué músculo inerva el nervio glosofaríngeo?",
+   "options": [
+    "Estilofaríngeo",
+    "Estapedio",
+    "Estilohioideo",
+    "Palatogloso",
+    "Esternocleidomastoideo"
+   ],
+   "answer": 0,
+   "explanation": "El glosofaríngeo tiene fibras motoras para el músculo estilofaríngeo."
+  },
+  {
+   "id": "cabeza2-e26f1c87e7",
+   "page": 35,
+   "stem": "¿De qué estructuras recoge información el glosofaríngeo para regular la presión arterial?",
+   "options": [
+    "Seno carotídeo y glomus carotídeo",
+    "Cayado aórtico exclusivamente",
+    "Aurícula derecha",
+    "Riñón",
+    "Hipotálamo"
+   ],
+   "answer": 0,
+   "explanation": "Recoge información del seno y el glomus carotídeo."
+  },
+  {
+   "id": "cabeza2-8e8e8c5e65",
+   "page": 35,
+   "stem": "¿Qué reflejo puede alterarse con la lesión del glosofaríngeo?",
+   "options": [
+    "El reflejo del vómito (faríngeo)",
+    "El reflejo corneal",
+    "El reflejo pupilar",
+    "El reflejo rotuliano",
+    "El reflejo de acomodación"
+   ],
+   "answer": 0,
+   "explanation": "Su lesión puede causar pérdida del gusto posterior, disfagia o alteraciones del reflejo faríngeo."
+  },
+  {
+   "id": "cabeza2-fa3f6c2682",
+   "page": 36,
+   "stem": "¿Qué efecto tiene el vago sobre la frecuencia cardiaca?",
+   "options": [
+    "La disminuye",
+    "La aumenta",
+    "No la modifica",
+    "La detiene siempre",
+    "Solo afecta a la contractilidad"
+   ],
+   "answer": 0,
+   "explanation": "El parasimpático vagal disminuye la frecuencia cardiaca."
+  },
+  {
+   "id": "cabeza2-9ebfefde3b",
+   "page": 36,
+   "stem": "¿Qué efecto tiene el vago sobre los pulmones?",
+   "options": [
+    "Broncoconstricción y aumento de la secreción bronquial",
+    "Broncodilatación",
+    "Reducción de la secreción",
+    "Vasoconstricción pulmonar",
+    "Ningún efecto"
+   ],
+   "answer": 0,
+   "explanation": "El vago produce broncoconstricción y aumento de la secreción bronquial."
+  },
+  {
+   "id": "cabeza2-d56387f151",
+   "page": 36,
+   "stem": "¿Qué músculos inerva mayoritariamente el vago?",
+   "options": [
+    "Los de la faringe y la laringe",
+    "Los de la masticación",
+    "Los de la expresión facial",
+    "Los extraoculares",
+    "Los de la lengua"
+   ],
+   "answer": 0,
+   "explanation": "El vago inerva la mayoría de los músculos de la faringe y la laringe."
+  },
+  {
+   "id": "cabeza2-d59eecc3cd",
+   "page": 36,
+   "stem": "¿De qué zona transporta el vago el gusto?",
+   "options": [
+    "De la base de la lengua y la epiglotis",
+    "De los dos tercios anteriores",
+    "Del tercio posterior exclusivamente",
+    "Del paladar duro",
+    "De la punta de la lengua"
+   ],
+   "answer": 0,
+   "explanation": "El vago transporta el gusto de la base de la lengua y la epiglotis."
+  },
+  {
+   "id": "cabeza2-a2f3b6dd5e",
+   "page": 37,
+   "stem": "¿Cómo se explora clínicamente el nervio vago?",
+   "options": [
+    "Observando el paladar blando y la úvula al decir «ah»",
+    "Pidiendo que saque la lengua",
+    "Pidiendo que encoja los hombros",
+    "Explorando el reflejo corneal",
+    "Con el fondo de ojo"
+   ],
+   "answer": 0,
+   "explanation": "Se explora observando el movimiento del paladar blando y la úvula al decir «ah»."
+  },
+  {
+   "id": "cabeza2-8330ec4926",
+   "page": 37,
+   "stem": "¿Qué puede causar una hiperactividad vagal según el temario?",
+   "options": [
+    "Crisis de broncoespasmo",
+    "Taquicardia",
+    "Midriasis",
+    "Hiperglucemia",
+    "Broncodilatación"
+   ],
+   "answer": 0,
+   "explanation": "Una hiperactividad vagal puede contribuir a crisis de broncoespasmo, como en el asma."
+  },
+  {
+   "id": "cabeza2-428bae64ae",
+   "page": 37,
+   "stem": "¿Cuál de los siguientes es un signo de lesión del nervio vago?",
+   "options": [
+    "Disfonía o afonía",
+    "Anosmia",
+    "Ptosis",
+    "Desviación de la lengua",
+    "Diplopía"
+   ],
+   "answer": 0,
+   "explanation": "La lesión del vago puede causar disfagia, disfonía o afonía, pérdida del reflejo nauseoso y alteraciones cardiacas y digestivas."
+  },
+  {
+   "id": "cabeza2-21faa967da",
+   "page": 38,
+   "stem": "¿Qué músculos inerva el nervio accesorio?",
+   "options": [
+    "Esternocleidomastoideo y trapecio",
+    "Palatogloso y estilofaríngeo",
+    "Temporal y masetero",
+    "Orbicular del ojo y buccinador",
+    "Recto lateral y oblicuo superior"
+   ],
+   "answer": 0,
+   "explanation": "El XI inerva el esternocleidomastoideo y el trapecio."
+  },
+  {
+   "id": "cabeza2-b56b631d7f",
+   "page": 38,
+   "stem": "¿Qué movimiento permite el trapecio inervado por el nervio accesorio?",
+   "options": [
+    "Encogerse de hombros",
+    "Abrir la boca",
+    "Cerrar los ojos",
+    "Sacar la lengua",
+    "Mirar hacia fuera"
+   ],
+   "answer": 0,
+   "explanation": "El trapecio permite el movimiento de «encogerse de hombros»."
+  },
+  {
+   "id": "cabeza2-cf18de29ec",
+   "page": 38,
+   "stem": "El esternocleidomastoideo permite girar la cabeza hacia:",
+   "options": [
+    "El lado opuesto",
+    "El mismo lado",
+    "Atrás exclusivamente",
+    "Abajo exclusivamente",
+    "No gira la cabeza"
+   ],
+   "answer": 0,
+   "explanation": "El esternocleidomastoideo gira la cabeza hacia el lado opuesto."
+  },
+  {
+   "id": "cabeza2-2e9805b566",
+   "page": 39,
+   "stem": "¿Qué músculo de la lengua NO inerva el nervio hipogloso?",
+   "options": [
+    "Palatogloso",
+    "Geniogloso",
+    "Hiogloso",
+    "Estilogloso",
+    "Músculos intrínsecos"
+   ],
+   "answer": 0,
+   "explanation": "El hipogloso inerva todos los músculos de la lengua excepto el palatogloso (X)."
+  },
+  {
+   "id": "cabeza2-3337fde461",
+   "page": 39,
+   "stem": "¿Hacia dónde se desvía la lengua en la lesión del hipogloso?",
+   "options": [
+    "Hacia el lado lesionado",
+    "Hacia el lado sano",
+    "Hacia arriba",
+    "No se desvía",
+    "Hacia atrás"
+   ],
+   "answer": 0,
+   "explanation": "La lesión provoca parálisis homolateral y la lengua se desvía hacia el lado lesionado."
+  },
+  {
+   "id": "cabeza2-09acb98793",
+   "page": 39,
+   "stem": "¿Qué nervio inerva el músculo palatogloso?",
+   "options": [
+    "Vago (X)",
+    "Hipogloso (XII)",
+    "Glosofaríngeo (IX)",
+    "Facial (VII)",
+    "Trigémino (V)"
+   ],
+   "answer": 0,
+   "explanation": "El palatogloso es la excepción del hipogloso: lo inerva el vago (X)."
+  }
+ ]
+}
