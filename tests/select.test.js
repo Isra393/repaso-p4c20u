@@ -52,3 +52,18 @@ test('shuffle determinista y shuffleOptions conserva la correcta', () => {
   assert.equal(r.options[r.answer], 'D');
   assert.equal(r.options.length, 5);
 });
+
+test('shuffleOptions deja «todas»/«ninguna» siempre al final', () => {
+  for (const g of ['Todas las respuestas son correctas', 'Ninguna respuesta es correcta']) {
+    const q = { options: ['A','B','C','D', g], answer: 4 };
+    for (let seed = 1; seed < 30; seed++) {
+      const r = shuffleOptions(q, rng(seed));
+      assert.equal(r.options[4], g);
+      assert.equal(r.answer, 4);
+    }
+    const q2 = { options: ['A','B','C','D', g], answer: 1 };
+    const r2 = shuffleOptions(q2, rng(3));
+    assert.equal(r2.options[r2.answer], 'B');
+    assert.equal(r2.options[4], g);
+  }
+});

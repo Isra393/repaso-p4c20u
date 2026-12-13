@@ -19,8 +19,13 @@ export function shuffle(arr, rand = Math.random) {
   return a;
 }
 
-/** Baraja las opciones y devuelve el nuevo índice de la correcta. */
+// «Todas las respuestas son correctas» / «Ninguna respuesta es correcta» van siempre al final.
+const GLOBAL = new Set(['todas las respuestas son correctas', 'ninguna respuesta es correcta']);
+const isGlobal = o => GLOBAL.has(o.trim().toLowerCase());
+
+/** Baraja las opciones (dejando la opción global al final) y devuelve el nuevo índice de la correcta. */
 export function shuffleOptions(q, rand = Math.random) {
-  const order = shuffle(q.options.map((_, i) => i), rand);
+  const idx = q.options.map((_, i) => i);
+  const order = [...shuffle(idx.filter(i => !isGlobal(q.options[i])), rand), ...idx.filter(i => isGlobal(q.options[i]))];
   return { options: order.map(i => q.options[i]), answer: order.indexOf(q.answer) };
 }

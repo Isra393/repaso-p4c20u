@@ -10,6 +10,8 @@ import re
 import sys
 
 FORBIDDEN = ("todas las anteriores", "ninguna de las anteriores")
+# Opciones globales permitidas (como en el examen): siempre la última y como mucho una.
+GLOBAL = ("todas las respuestas son correctas", "ninguna respuesta es correcta")
 
 
 def normalize(s: str) -> str:
@@ -40,6 +42,9 @@ def validate_topic(data: dict, pages: int) -> tuple[list[str], dict]:
             errors.append(f"{where}: opciones repetidas")
         if any(f in o for o in norm for f in FORBIDDEN):
             errors.append(f"{where}: opción prohibida (todas/ninguna de las anteriores)")
+        g = [k for k, o in enumerate(norm) if o in GLOBAL]
+        if len(g) > 1 or (g and g[0] != 4):
+            errors.append(f"{where}: «todas»/«ninguna» debe ser una sola y la última opción")
         ans = q.get("answer")
         if not isinstance(ans, int) or isinstance(ans, bool) or not 0 <= ans <= 4:
             errors.append(f"{where}: answer debe ser 0-4")
