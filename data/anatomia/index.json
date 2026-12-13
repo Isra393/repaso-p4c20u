@@ -7,49 +7,49 @@
    "title": "Cabeza I: cráneo y encéfalo",
    "pdf": "Cabeza I_ Cráneo y encéfalo.pdf",
    "file": "cabeza1.json",
-   "count": 134
+   "count": 143
   },
   {
    "id": "cabeza2",
    "title": "Cabeza II: pares craneales y sentidos",
    "pdf": "Cabeza II pares craneales y organos de los sentidos.pdf",
    "file": "cabeza2.json",
-   "count": 111
+   "count": 120
   },
   {
    "id": "respiratorio",
    "title": "Aparato respiratorio",
    "pdf": "5 - Aparato respiratorio.pdf",
    "file": "respiratorio.json",
-   "count": 146
+   "count": 155
   },
   {
    "id": "cardiovascular",
    "title": "Aparato cardiovascular",
    "pdf": "Aparato cardiovascular.pdf",
    "file": "cardiovascular.json",
-   "count": 105
+   "count": 114
   },
   {
    "id": "digestivo",
    "title": "Aparato digestivo",
    "pdf": "Aparato digestivo.pdf",
    "file": "digestivo.json",
-   "count": 199
+   "count": 208
   },
   {
    "id": "urinario",
    "title": "Aparato urinario",
    "pdf": "Aparato urinario.pdf",
    "file": "urinario.json",
-   "count": 165
+   "count": 174
   },
   {
    "id": "genital",
    "title": "Aparato genital",
    "pdf": "Aparato genital - ACTUALIZADO.pdf",
    "file": "genital.json",
-   "count": 171
+   "count": 181
   }
  ]
 }

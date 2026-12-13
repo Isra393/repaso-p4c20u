@@ -24,7 +24,7 @@
     "Laringe",
     "Faringe",
     "Senos paranasales",
-    "Cavidades nasales"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El tracto inferior comprende tráquea, bronquios, bronquiolos, alvéolos y pulmones."
@@ -38,7 +38,7 @@
     "Tráquea",
     "Bronquios principales",
     "Alvéolos",
-    "Pulmones"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El tracto superior incluye nariz, cavidades nasales, senos paranasales, faringe y laringe."
@@ -108,7 +108,7 @@
     "Ectodermo",
     "Amnios",
     "Notocorda",
-    "Tubo neural"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "La capa visceral (hoja esplácnica) está próxima al endodermo."
@@ -276,7 +276,7 @@
     "Ectodérmico",
     "Mesodérmico somático",
     "Mesodérmico paraxial",
-    "Neuroectodérmico"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El epitelio de laringe, tráquea, bronquios y pulmones es por completo de origen endodérmico."
@@ -290,7 +290,7 @@
     "Endodermo",
     "Ectodermo",
     "Mesodermo somático",
-    "Mesodermo intermedio"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Derivan del mesodermo visceral (hoja esplácnica) que rodea al intestino anterior."
@@ -388,7 +388,7 @@
     "3ª semana",
     "8ª semana",
     "16ª semana",
-    "28ª semana"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "En la 5ª semana cada yema forma un bronquio primario."
@@ -556,7 +556,7 @@
     "El tabique nasal",
     "Los cornetes",
     "Las coanas",
-    "El dorso de la nariz"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Las narinas están limitadas lateralmente por las alas de la nariz."
@@ -682,7 +682,7 @@
     "Los dos tercios inferiores",
     "La mitad anterior",
     "El tercio inferior",
-    "Toda la mucosa"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "Los dos tercios inferiores forman el área respiratoria y el tercio superior la olfatoria."
@@ -794,7 +794,7 @@
     "Las narinas",
     "Los meatos",
     "El receso esfenoetmoidal",
-    "El vestíbulo"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La abertura anterior son las narinas y la posterior las coanas."
@@ -1032,7 +1032,7 @@
     "El agujero redondo",
     "La fisura orbitaria superior",
     "El conducto óptico",
-    "El agujero oval"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Las prolongaciones del nervio olfatorio atraviesan la lámina cribosa y terminan en el bulbo olfatorio."
@@ -1046,7 +1046,7 @@
     "Nervio facial (NC VII)",
     "Nervio vago (NC X)",
     "Nervio olfatorio (NC I)",
-    "Nervio glosofaríngeo (NC IX)"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "V1 y V2 son ramas del nervio trigémino."
@@ -1088,7 +1088,7 @@
     "Exclusivamente respiratoria",
     "Exclusivamente digestiva",
     "Parte del tracto respiratorio inferior",
-    "Un seno paranasal"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La faringe es lugar de paso común para los tractos respiratorio y digestivo."
@@ -1186,7 +1186,7 @@
     "Las coanas",
     "La trompa auditiva",
     "El istmo de las fauces",
-    "El orificio esofágico"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "La laringofaringe comunica con la laringe a través de la entrada de la laringe, en su pared anterior."
@@ -1197,13 +1197,13 @@
    "stem": "¿Entre qué vértebras se localiza la laringe?",
    "options": [
     "C3 y C6",
-    "C1 y C2",
+    "C1 y C3",
     "C6 y T1",
-    "T4 y T5",
-    "C7 y T2"
+    "T1 y T4",
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
-   "explanation": "La laringe se localiza entre C3 y C6."
+   "explanation": "La laringe se localiza entre C3 y C6 (p. 33)."
   },
   {
    "id": "respiratorio-797692a6e5",
@@ -1340,7 +1340,7 @@
     "Músculos intrínsecos",
     "Músculos cricoaritenoideos",
     "Músculos tiroaritenoideos",
-    "Músculos cricotiroideos"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Los músculos laríngeos extrínsecos (infra y suprahioideos) mueven la laringe como un todo."
@@ -1352,12 +1352,12 @@
    "options": [
     "Cricotiroideos",
     "Tiroaritenoideos",
-    "Cricoaritenoideos",
-    "Suprahioideos",
-    "Infrahioideos"
+    "Cricoaritenoideos posteriores",
+    "Infrahioideos",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
-   "explanation": "Los cricotiroideos son tensores; los tiroaritenoideos, relajadores."
+   "explanation": "Los cricotiroideos tensan los pliegues vocales; los tiroaritenoideos los relajan (p. 36)."
   },
   {
    "id": "respiratorio-07868f12a2",
@@ -1410,7 +1410,7 @@
     "Vestíbulo laríngeo",
     "Ventrículos laríngeos",
     "Laringofaringe",
-    "Glotis"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "La cavidad infraglótica es la porción inferior que se continúa con la tráquea."
@@ -1606,7 +1606,7 @@
     "Hacia los alvéolos",
     "Hacia el esófago directamente",
     "Hacia la pleura",
-    "Hacia los bronquiolos"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El epitelio propulsa el moco hacia la faringe para su expulsión."
@@ -1620,7 +1620,7 @@
     "Es más horizontal y largo que el izquierdo",
     "Tiene dos bronquios lobulares",
     "Termina en T10",
-    "Tiene ocho bronquios segmentarios"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El bronquio principal derecho es más vertical y corto que el izquierdo."
@@ -1760,7 +1760,7 @@
     "Inflamación crónica con hiperreactividad bronquial",
     "Entrada de aire en la cavidad pleural",
     "Sangre en la cavidad pleural",
-    "Inflamación de la pleura"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El enfisema es el ensanchamiento de alvéolos con destrucción de sus paredes, lo que reduce la superficie de intercambio."
@@ -1855,13 +1855,13 @@
    "stem": "¿Qué es un neumotórax?",
    "options": [
     "La entrada de aire en la cavidad pleural",
-    "La entrada de sangre en la cavidad pleural",
+    "La presencia de sangre en la cavidad pleural",
     "La inflamación de la pleura",
-    "La destrucción de alvéolos",
-    "La obstrucción bronquial"
+    "El ensanchamiento de los alvéolos",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
-   "explanation": "El neumotórax es la entrada de aire en la cavidad pleural, que provoca el colapso del pulmón."
+   "explanation": "El neumotórax es la entrada de aire en la cavidad pleural; la sangre es hemotórax y la inflamación, pleuritis (p. 50-51)."
   },
   {
    "id": "respiratorio-88341a4395",
@@ -1914,7 +1914,7 @@
     "El izquierdo es más grande y pesado",
     "Ambos son iguales",
     "El izquierdo tiene tres lóbulos",
-    "El derecho tiene dos lóbulos"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El pulmón derecho es más grande y pesado que el izquierdo."
@@ -1942,7 +1942,7 @@
     "Nervios intercostales",
     "Nervios frénicos",
     "Nervio laríngeo superior",
-    "Plexo braquial"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Derivan de los plexos pulmonares."
@@ -2044,6 +2044,132 @@
    ],
    "answer": 0,
    "explanation": "En la espiración forzada se contraen los intercostales internos y los músculos abdominales."
+  },
+  {
+   "id": "respiratorio-6b3087a3de",
+   "page": 12,
+   "stem": "Sobre el desarrollo pulmonar, ¿qué afirmación es correcta?",
+   "options": [
+    "Los neumocitos tipo II sintetizan surfactante",
+    "El surfactante disminuye la tensión superficial en la interfase alveolocapilar",
+    "Un intercambio gaseoso adecuado es posible a partir del final del 7º mes",
+    "En la fase canalicular los bronquiolos se dividen hasta el 7º mes",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 12."
+  },
+  {
+   "id": "respiratorio-06f8773a80",
+   "page": 44,
+   "stem": "Sobre la tráquea, ¿qué afirmación es correcta?",
+   "options": [
+    "Comienza a nivel de C6",
+    "Termina en el ángulo del esternón o disco T4-T5",
+    "Sus cartílagos son incompletos posteriormente",
+    "Su epitelio propulsa el moco hacia la faringe",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones se recogen en la p. 44."
+  },
+  {
+   "id": "respiratorio-8fc85cc793",
+   "page": 47,
+   "stem": "Sobre la inervación del árbol bronquial, ¿qué afirmación es correcta?",
+   "options": [
+    "La estimulación parasimpática produce broncoconstricción",
+    "La estimulación simpática produce broncodilatación",
+    "La dilatación bronquiolar está mediada por receptores β2-adrenérgicos",
+    "La acetilcolina parasimpática estimula receptores muscarínicos",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 47."
+  },
+  {
+   "id": "respiratorio-a542120cf7",
+   "page": 34,
+   "stem": "Sobre los cartílagos de la laringe, ¿qué afirmación es correcta?",
+   "options": [
+    "La laringe tiene nueve cartílagos",
+    "El cricoides es impar",
+    "El aritenoides es par",
+    "El tiroides es impar",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "La laringe tiene nueve cartílagos; tiroides, cricoides y epiglotis son impares y aritenoides, corniculados y cuneiformes, pares (p. 34)."
+  },
+  {
+   "id": "respiratorio-b28171ad91",
+   "page": 26,
+   "stem": "Sobre la irrigación de la nariz, ¿qué afirmación es correcta?",
+   "options": [
+    "La arteria esfenopalatina procede de la arteria maxilar",
+    "Las arterias etmoidales proceden de la arteria oftálmica",
+    "La arteria palatina mayor procede de la arteria maxilar",
+    "La zona de anastomosis del septo se relaciona con la epistaxis",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 26."
+  },
+  {
+   "id": "respiratorio-394a221e8d",
+   "page": 11,
+   "stem": "Sobre el desarrollo de los bronquios, ¿qué afirmación es correcta?",
+   "options": [
+    "El bronquio primario derecho genera tres bronquios secundarios",
+    "En el pulmón derecho se forman diez bronquios segmentarios",
+    "En el pulmón izquierdo se forman ocho bronquios segmentarios",
+    "El mesodermo que cubre el exterior del pulmón forma la pleura visceral",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 11."
+  },
+  {
+   "id": "respiratorio-62f2f15828",
+   "page": 45,
+   "stem": "Sobre los bronquios, ¿qué afirmación es correcta?",
+   "options": [
+    "El bronquio principal izquierdo es más vertical y corto que el derecho",
+    "El pulmón izquierdo tiene tres bronquios lobulares",
+    "La unidad básica de intercambio de gases es el bronquiolo terminal",
+    "La tráquea se bifurca a nivel de C6",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: el derecho es el más vertical y corto, el izquierdo tiene dos bronquios lobulares, la unidad de intercambio es el alvéolo y la bifurcación está en el ángulo del esternón (p. 45)."
+  },
+  {
+   "id": "respiratorio-ca769a5c3b",
+   "page": 29,
+   "stem": "Sobre la faringe, ¿qué afirmación es correcta?",
+   "options": [
+    "La laringofaringe está posterior a la nariz",
+    "La nasofaringe está posterior a la laringe",
+    "La bucofaringe tiene función respiratoria exclusivamente",
+    "La amígdala faríngea está en las paredes laterales de la bucofaringe",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: la nasofaringe está detrás de la nariz, la laringofaringe detrás de la laringe, la bucofaringe es digestiva y la amígdala faríngea está en el techo y la pared posterior de la nasofaringe (p. 29-31)."
+  },
+  {
+   "id": "respiratorio-54d5b53937",
+   "page": 47,
+   "stem": "Sobre la inervación del árbol bronquial, ¿qué afirmación es correcta?",
+   "options": [
+    "La estimulación simpática produce broncoconstricción",
+    "La estimulación parasimpática reduce la secreción",
+    "La broncodilatación está mediada por receptores β1-adrenérgicos",
+    "La acetilcolina actúa sobre receptores nicotínicos del órgano efector",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: el simpático dilata, el parasimpático aumenta la secreción, la dilatación depende de β2 y la ACh estimula receptores muscarínicos (p. 47)."
   }
  ]
 }

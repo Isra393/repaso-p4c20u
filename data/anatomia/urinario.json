@@ -52,7 +52,7 @@
     "Sistema colector y sistema excretor",
     "Pronefros y metanefros",
     "Seno urogenital y recto",
-    "Vejiga y uretra"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El aparato urogenital se divide funcionalmente en sistema urinario y sistema genital."
@@ -430,7 +430,7 @@
     "La yema ureteral",
     "El conducto mesonéfrico",
     "El tabique urorrectal",
-    "El tubérculo genital"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "La alantoides se constriñe y forma el uraco."
@@ -724,7 +724,7 @@
     "Fondo de saco rectouterino",
     "Fondo de saco rectovesical",
     "Fosa paravesical",
-    "Receso duodenal"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "Entre la vejiga y el útero se sitúa el fondo de saco vesicouterino."
@@ -780,7 +780,7 @@
     "Tiene forma de pirámide y es más pequeña",
     "Tiene forma de pirámide y es más grande",
     "Tiene forma de semiluna y es más pequeña",
-    "Es igual que la derecha"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La izquierda tiene forma de semiluna y es más grande que la derecha."
@@ -794,7 +794,7 @@
     "Intraperitoneales",
     "Subperitoneales pélvicos",
     "Mesentéricos",
-    "Intraperitoneales con meso propio"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Los riñones son órganos retroperitoneales."
@@ -906,7 +906,7 @@
     "Por el polo superior",
     "Por el borde lateral",
     "Por la cara posterior",
-    "Por el polo inferior"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "En el hilio renal, en el borde medial, se sitúan la A. renal, la V. renal y la pelvis renal."
@@ -1058,12 +1058,12 @@
    "options": [
     "Arteriola glomerular aferente",
     "Arteriola glomerular eferente",
-    "Arteriola recta",
-    "Vénula recta",
-    "A. arqueada"
+    "Arteria arqueada",
+    "Vena interlobulillar",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
-   "explanation": "La arteriola aferente entra al glomérulo y la eferente sale de él."
+   "explanation": "La arteriola glomerular aferente lleva la sangre al glomérulo (p. 26)."
   },
   {
    "id": "urinario-1b9faa4fd5",
@@ -1326,7 +1326,7 @@
     "Esplácnicos pélvicos S2-4",
     "Esplácnicos lumbares L1-2",
     "Nervio pudendo",
-    "Nervio vago"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Los esplácnicos mayor, menor e inferior aportan la inervación simpática a través de los ganglios aorticorrenales."
@@ -1353,11 +1353,11 @@
     "Paso por el polo inferior del riñón (porción abdominal)",
     "Cruce por encima de los vasos ilíacos externos",
     "Paso por la pared de la vejiga",
-    "Cruce por debajo de los vasos testiculares",
-    "Unión con la uretra"
+    "Cruce por debajo de los vasos testiculares u ováricos",
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
-   "explanation": "El 1.º punto de estrechamiento es a su paso por el polo inferior del riñón, en la porción abdominal."
+   "explanation": "El primer estrechamiento es en el polo inferior del riñón; el segundo, al cruzar los vasos ilíacos externos; el tercero, en la pared vesical (p. 32)."
   },
   {
    "id": "urinario-d52be1bc65",
@@ -1466,7 +1466,7 @@
     "El nervio pudendo",
     "Los nervios esplácnicos pélvicos",
     "El nervio obturador",
-    "El nervio femoral"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "Proceden de los esplácnicos menor o inferior vía ganglio celiaco y aorticorrenales, y de los esplácnicos lumbares vía plexo hipogástrico inferior."
@@ -1914,7 +1914,7 @@
     "Ampolla uretral",
     "Colículo seminal",
     "Utrículo prostático",
-    "Bulbo del pene"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "La fosa navicular de la uretra se sitúa en el glande, antes del orificio externo."
@@ -2233,13 +2233,13 @@
    "stem": "¿Por qué las mujeres son más susceptibles a la infección vesical?",
    "options": [
     "Por la longitud relativamente corta de su uretra",
-    "Por tener la vejiga más grande",
-    "Por la ausencia de esfínter interno",
-    "Porque su uretra deriva del mesodermo",
-    "Por la posición del riñón derecho"
+    "Por la mayor capacidad de su vejiga",
+    "Porque su uretra no tiene esfínter",
+    "Porque sus uréteres son más cortos",
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
-   "explanation": "La uretra femenina, relativamente corta, hace a las mujeres más susceptibles a la infección vesical."
+   "explanation": "Según la p. 59, la causa es la longitud relativamente corta de la uretra femenina."
   },
   {
    "id": "urinario-b0056c95ec",
@@ -2310,6 +2310,132 @@
    ],
    "answer": 0,
    "explanation": "La cistitis puede ser aguda (más frecuente) o crónica, y es una infección urinaria baja."
+  },
+  {
+   "id": "urinario-6afe9eb0a8",
+   "page": 21,
+   "stem": "Respecto a los riñones, ¿cuál de las siguientes afirmaciones es correcta?",
+   "options": [
+    "Son retroperitoneales",
+    "En decúbito supino se extienden de TXII a LIII",
+    "El derecho está algo más bajo que el izquierdo",
+    "El izquierdo es algo más largo y estrecho y más cercano a la línea media",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 21: retroperitoneales, de TXII a LIII, el derecho más bajo y el izquierdo más largo, estrecho y medial."
+  },
+  {
+   "id": "urinario-83b5997b1e",
+   "page": 7,
+   "stem": "Sobre el desarrollo del riñón, ¿qué afirmación es correcta?",
+   "options": [
+    "Las nefronas derivan del mesodermo metanéfrico",
+    "Los túbulos colectores derivan de la yema ureteral",
+    "La producción de orina se inicia hacia la semana 12",
+    "Se siguen formando nefronas hasta el nacimiento",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "El riñón se desarrolla del mesodermo metanéfrico (nefronas) y la yema ureteral (sistema colector); orina desde la semana 12 y nefronas hasta el nacimiento (p. 6-7)."
+  },
+  {
+   "id": "urinario-7e5411a8b2",
+   "page": 44,
+   "stem": "Sobre el control nervioso de la vejiga, ¿qué afirmación es correcta?",
+   "options": [
+    "El simpático es responsable de la continencia",
+    "El parasimpático produce la micción contrayendo el detrusor",
+    "El sistema somático decide cuándo, actuando sobre el esfínter externo",
+    "El simpático relaja el detrusor y contrae el cuello vesical",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Simpático: continencia (relaja detrusor, contrae cuello); parasimpático: micción; somático: decide cuándo con el esfínter externo (p. 44)."
+  },
+  {
+   "id": "urinario-3f65759acb",
+   "page": 41,
+   "stem": "Durante la micción, ¿qué ocurre?",
+   "options": [
+    "El músculo detrusor se contrae",
+    "El músculo esfínter de la uretra se relaja",
+    "Los orificios ureterales se cierran por la musculatura del trígono",
+    "Se activa un centro situado en el tronco encefálico",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "En la micción el detrusor se contrae, el esfínter de la uretra se relaja, los orificios ureterales se cierran y el centro está en el tronco encefálico (p. 41)."
+  },
+  {
+   "id": "urinario-acf67b88aa",
+   "page": 46,
+   "stem": "Sobre la uretra masculina, ¿qué afirmación es correcta?",
+   "options": [
+    "Tiene una porción membranosa",
+    "El colículo seminal está en la porción prostática",
+    "La fosa navicular es una dilatación de la uretra esponjosa en el glande",
+    "La orina recorre las porciones intramural, prostática, membranosa y esponjosa",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones se recogen en la p. 46."
+  },
+  {
+   "id": "urinario-ef75a2b730",
+   "page": 57,
+   "stem": "Sobre los tumores del sistema urinario, ¿qué afirmación es correcta?",
+   "options": [
+    "El tipo más frecuente de tumor renal es el carcinoma de células renales",
+    "El carcinoma de células de transición se origina en el urotelio",
+    "El urotelio se extiende de los cálices a la uretra",
+    "Un tumor de células de transición vesical puede acompañarse de otros tumores en el urotelio",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 57."
+  },
+  {
+   "id": "urinario-eb409ce000",
+   "page": 21,
+   "stem": "Respecto a los riñones, ¿cuál de las siguientes afirmaciones es correcta?",
+   "options": [
+    "Son órganos intraperitoneales",
+    "El riñón izquierdo está algo más bajo que el derecho",
+    "En decúbito supino se extienden de L1 a L5",
+    "El riñón derecho es más largo y estrecho que el izquierdo",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: los riñones son retroperitoneales, el derecho está más bajo, se extienden de TXII a LIII y el izquierdo es el más largo y estrecho (p. 21)."
+  },
+  {
+   "id": "urinario-df1d28e673",
+   "page": 43,
+   "stem": "Durante la continencia (cierre vesical), ¿qué afirmación es correcta?",
+   "options": [
+    "El músculo detrusor se contrae",
+    "El músculo esfínter de la vejiga se relaja",
+    "Los orificios ureterales se cierran",
+    "El parasimpático es el sistema responsable",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: en la continencia el detrusor se relaja, el esfínter de la vejiga se contrae, los orificios ureterales se abren y el responsable es el simpático (p. 43-44)."
+  },
+  {
+   "id": "urinario-2ca4e12abb",
+   "page": 27,
+   "stem": "Sobre los vasos renales y suprarrenales, ¿qué afirmación es correcta?",
+   "options": [
+    "La vena suprarrenal derecha desemboca en la vena renal derecha",
+    "La vena suprarrenal izquierda desemboca directamente en la vena cava inferior",
+    "La arteria renal derecha pasa por delante de la vena cava inferior",
+    "Las arterias suprarrenales superiores proceden de la aorta abdominal",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: la suprarrenal derecha va a la cava inferior y la izquierda a la renal izquierda; la arteria renal derecha pasa por detrás de la cava; las suprarrenales superiores salen de la frénica inferior (p. 27 y 30)."
   }
  ]
 }

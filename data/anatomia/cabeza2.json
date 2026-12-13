@@ -10,7 +10,7 @@
     "12",
     "24",
     "40-42",
-    "20"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "Hay 32-34 nervios espinales: 8 cervicales, 12 torácicos, 5 lumbares, 5 sacros y 2-4 coccígeos."
@@ -38,7 +38,7 @@
     "Musculatura esquelética exclusivamente",
     "Solo la piel",
     "Solo los huesos",
-    "Los músculos de la masticación"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El SNA inerva musculatura lisa de vísceras, vasos sanguíneos y glándulas."
@@ -94,7 +94,7 @@
     "Nervio motor ocular común",
     "Nervio motor ocular externo",
     "Nervio espinal",
-    "Nervio auditivo"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El IV par es el nervio troclear o patético."
@@ -122,7 +122,7 @@
     "Nervio auditivo",
     "Nervio patético",
     "Nervio hipogloso",
-    "Nervio vago"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El XI par es el nervio accesorio o espinal."
@@ -248,7 +248,7 @@
     "Ceguera",
     "Ptosis",
     "Diplopía",
-    "Parálisis de Bell"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "La lesión del nervio olfatorio provoca anosmia, pérdida del olfato."
@@ -416,7 +416,7 @@
     "M. elevador del párpado superior",
     "M. recto superior",
     "M. oblicuo superior",
-    "M. temporal"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El m. orbicular del ojo (porción palpebral) cierra los párpados."
@@ -500,7 +500,7 @@
     "En la capa externa",
     "En la capa intermedia",
     "En el cristalino",
-    "En el humor vítreo"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La capa interna contiene la retina, donde están los receptores de la visión."
@@ -542,7 +542,7 @@
     "El punto ciego",
     "La salida del nervio óptico",
     "La zona de entrada de la arteria central",
-    "El límite del cristalino"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "La fóvea central, en la mácula lútea, es el punto de visión más aguda."
@@ -905,11 +905,11 @@
     "Nervio trigémino (V)",
     "Nervio facial (VII)",
     "Nervio vago (X)",
-    "Nervio glosofaríngeo (IX)",
-    "Nervio accesorio (XI)"
+    "Nervio hipogloso (XII)",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
-   "explanation": "El trigémino es el nervio sensitivo principal de la cabeza."
+   "explanation": "El trigémino es el nervio sensitivo principal de la cabeza (p. 25)."
   },
   {
    "id": "cabeza2-d7a0286027",
@@ -934,7 +934,7 @@
     "Parálisis de Bell",
     "Síndrome de Horner",
     "Anosmia",
-    "Tortícolis"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Su lesión provoca neuralgia del trigémino."
@@ -1144,7 +1144,7 @@
     "Martillo, yunque y estribo",
     "Cóclea y conductos semicirculares",
     "Trompa auditiva y antro mastoideo",
-    "Utrículo y sáculo"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El oído externo lo forman la oreja, el conducto auditivo externo y la membrana timpánica."
@@ -1298,7 +1298,7 @@
     "Acúfenos",
     "Pérdida de audición",
     "Anosmia",
-    "Ptosis"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La rama vestibular da vértigo, nistagmo, desequilibrio, ataxia, náuseas y vómitos; la coclear, pérdida auditiva o acúfenos."
@@ -1312,7 +1312,7 @@
     "Glándula submandibular",
     "Glándula sublingual",
     "Glándula lagrimal",
-    "Glándula tiroides"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El glosofaríngeo lleva fibras parasimpáticas para la parótida."
@@ -1380,12 +1380,12 @@
    "options": [
     "La disminuye",
     "La aumenta",
-    "No la modifica",
-    "La detiene siempre",
-    "Solo afecta a la contractilidad"
+    "No tiene efecto",
+    "La duplica",
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
-   "explanation": "El parasimpático vagal disminuye la frecuencia cardiaca."
+   "explanation": "El vago disminuye la frecuencia cardiaca (p. 36)."
   },
   {
    "id": "cabeza2-9ebfefde3b",
@@ -1554,6 +1554,132 @@
    ],
    "answer": 0,
    "explanation": "El palatogloso es la excepción del hipogloso: lo inerva el vago (X)."
+  },
+  {
+   "id": "cabeza2-a6465148c2",
+   "page": 3,
+   "stem": "Sobre los nombres de los pares craneales, ¿qué afirmación es correcta?",
+   "options": [
+    "El III par también se llama motor ocular común",
+    "El IV par también se llama patético",
+    "El VI par también se llama motor ocular externo",
+    "El XI par también se llama espinal",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 3."
+  },
+  {
+   "id": "cabeza2-3247cd117d",
+   "page": 32,
+   "stem": "Sobre el oído, ¿qué afirmación es correcta?",
+   "options": [
+    "El oído externo lo forman la oreja, el conducto auditivo externo y la membrana timpánica",
+    "La cavidad timpánica está en la porción petrosa del temporal",
+    "Los huesecillos son martillo, yunque y estribo",
+    "La cóclea es el órgano auditivo del oído interno",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 32."
+  },
+  {
+   "id": "cabeza2-ca2b3ea161",
+   "page": 35,
+   "stem": "Sobre el nervio glosofaríngeo, ¿qué afirmación es correcta?",
+   "options": [
+    "Lleva fibras parasimpáticas a la glándula parótida",
+    "Transporta el gusto del tercio posterior de la lengua",
+    "Inerva el músculo estilofaríngeo",
+    "Su lesión puede alterar el reflejo del vómito",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 35."
+  },
+  {
+   "id": "cabeza2-8feb312591",
+   "page": 22,
+   "stem": "Sobre el nervio oculomotor, ¿qué afirmación es correcta?",
+   "options": [
+    "Su lesión produce ptosis con la pupila dilatada (midriasis)",
+    "En su parálisis el globo ocular se desvía hacia abajo y hacia afuera",
+    "No inerva el músculo recto lateral",
+    "Lleva fibras parasimpáticas para el esfínter de la pupila y el músculo ciliar",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 22."
+  },
+  {
+   "id": "cabeza2-7f53e2edf6",
+   "page": 15,
+   "stem": "Sobre las capas del globo ocular, ¿qué afirmación es correcta?",
+   "options": [
+    "La capa externa la forman la esclera y la córnea",
+    "La capa intermedia contiene el iris, el cuerpo ciliar y la coroides",
+    "Los receptores para la visión están en la retina",
+    "El segmento posterior está ocupado por el humor vítreo",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 15."
+  },
+  {
+   "id": "cabeza2-cc783dd3bb",
+   "page": 29,
+   "stem": "Sobre el nervio facial, ¿qué afirmación es correcta?",
+   "options": [
+    "Transporta el gusto de los dos tercios anteriores de la lengua",
+    "La cuerda del tímpano se une al nervio lingual",
+    "Inerva las glándulas submandibulares y sublinguales",
+    "El nervio petroso mayor lleva fibras parasimpáticas para la glándula lagrimal",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 29."
+  },
+  {
+   "id": "cabeza2-8cbfebb7ee",
+   "page": 21,
+   "stem": "Sobre la inervación y acción de los músculos extraoculares, ¿qué afirmación es correcta?",
+   "options": [
+    "El recto lateral está inervado por el nervio troclear",
+    "El oblicuo superior está inervado por el nervio abducens",
+    "El recto medial realiza la abducción del globo ocular",
+    "El recto lateral realiza la aducción del globo ocular",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: el recto lateral lo inerva el abducens y abduce; el oblicuo superior lo inerva el troclear; el recto medial aduce (p. 21)."
+  },
+  {
+   "id": "cabeza2-be1e82a881",
+   "page": 23,
+   "stem": "Sobre el tamaño de la pupila, ¿qué afirmación es correcta?",
+   "options": [
+    "El abuso de opiáceos produce midriasis",
+    "El abuso de anfetaminas produce miosis",
+    "Los colirios para ver el fondo de ojo producen miosis",
+    "La anisocoria es la ausencia de reflejo pupilar",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: opiáceos dan miosis, anfetaminas y colirios midriasis, y la anisocoria es la diferencia de tamaño entre pupilas (p. 23)."
+  },
+  {
+   "id": "cabeza2-c10d0cd272",
+   "page": 38,
+   "stem": "Sobre el nervio accesorio, ¿qué afirmación es correcta?",
+   "options": [
+    "Inerva los músculos de la lengua",
+    "Inerva el músculo estilofaríngeo",
+    "El esternocleidomastoideo gira la cabeza hacia el mismo lado",
+    "Su lesión desvía la lengua hacia el lado lesionado",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: el accesorio inerva el esternocleidomastoideo (que gira la cabeza al lado opuesto) y el trapecio; la lengua es del hipogloso y el estilofaríngeo del glosofaríngeo (p. 35, 38-39)."
   }
  ]
 }

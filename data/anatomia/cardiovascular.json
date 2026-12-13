@@ -220,7 +220,7 @@
     "Al ventrículo izquierdo",
     "A la aurícula común",
     "Al seno venoso",
-    "A las venas cardinales"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El bulbo arterial da origen a la porción trabeculada del ventrículo derecho."
@@ -259,13 +259,13 @@
    "stem": "¿Cuándo se forma el septum primum?",
    "options": [
     "Al final de la cuarta semana",
-    "Al inicio de la tercera semana",
+    "A mitad de la tercera semana",
     "En la octava semana",
-    "A los 3 meses tras el nacimiento",
-    "A las 20 semanas"
+    "Al nacer",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
-   "explanation": "Al final de la cuarta semana se forma el septum primum."
+   "explanation": "El septum primum se forma al final de la cuarta semana (p. 10)."
   },
   {
    "id": "cardiovascular-1c0d9f4580",
@@ -276,7 +276,7 @@
     "Ostium secundum",
     "Foramen oval",
     "Fosa oval",
-    "Seno transverso"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Ese orificio es el ostium primum."
@@ -388,7 +388,7 @@
     "El foramen oval",
     "El ostium secundum",
     "El ligamento venoso",
-    "El seno transverso"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "A los 3 meses de edad se forma la fosa oval."
@@ -556,7 +556,7 @@
     "Venas grandes → venas medias → vénulas",
     "Venas medias → vénulas → venas grandes",
     "Vénulas → venas grandes → venas medias",
-    "Arteriolas → vénulas → venas grandes"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La diapositiva muestra vénulas, venas medias y venas grandes."
@@ -612,7 +612,7 @@
     "La cavidad torácica de la abdominal",
     "El corazón del pericardio",
     "La tráquea del esófago",
-    "Las dos cavidades nasales"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El mediastino es la zona central que separa las dos cavidades pleurales."
@@ -626,7 +626,7 @@
     "Hasta la abertura torácica superior",
     "Hasta el ángulo esternal",
     "Hasta T4",
-    "Hasta el pubis"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "Se extiende desde la abertura torácica superior hasta el diafragma."
@@ -710,7 +710,7 @@
     "Arterias coronarias",
     "Arterias intercostales",
     "Tronco celiaco",
-    "Arterias pulmonares"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El arco da el tronco braquiocefálico derecho y la subclavia y carótida izquierdas."
@@ -1004,7 +1004,7 @@
     "Ligamento venoso",
     "Surco coronario",
     "Tronco braquiocefálico",
-    "Seno transverso"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "En la lámina se señala el ligamento arterioso entre el arco aórtico y la pulmonar."
@@ -1032,7 +1032,7 @@
     "A. carótida común izquierda",
     "A. subclavia izquierda",
     "A. pulmonar derecha",
-    "A. coronaria derecha"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La lámina muestra tronco braquiocefálico, carótida común izquierda y subclavia izquierda."
@@ -1046,7 +1046,7 @@
     "Válvula mitral",
     "Trabéculas del VI",
     "Orejuela izquierda",
-    "Válvula aórtica"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La diapositiva de la aurícula derecha destaca la orejuela derecha."
@@ -1060,10 +1060,10 @@
     "Válvula mitral",
     "Válvula aórtica",
     "Válvula pulmonar",
-    "Válvula del foramen oval"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
-   "explanation": "La diapositiva del ventrículo derecho señala la válvula tricúspide."
+   "explanation": "La válvula tricúspide separa la AD del VD (p. 43)."
   },
   {
    "id": "cardiovascular-0f230b92f5",
@@ -1158,7 +1158,7 @@
     "Arteria coronaria izquierda",
     "Rama circunfleja",
     "Rama interventricular anterior",
-    "Arteria torácica interna"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "La coronaria derecha da las ramas del nodo SA y AV, la marginal y la interventricular posterior."
@@ -1170,12 +1170,12 @@
    "options": [
     "Circunfleja e interventricular anterior",
     "Marginal e interventricular posterior",
-    "Del nodo SA y AV",
+    "Rama del nodo auriculoventricular",
     "Pericardiofrénica",
-    "Tronco braquiocefálico y subclavia izquierda"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
-   "explanation": "La coronaria izquierda da la circunfleja y la interventricular anterior."
+   "explanation": "La arteria coronaria izquierda da las ramas circunfleja e interventricular anterior; las ramas de los nodos SA y AV proceden habitualmente de la coronaria derecha (p. 48)."
   },
   {
    "id": "cardiovascular-7ccc6c209f",
@@ -1211,13 +1211,13 @@
    "stem": "¿Dónde drena la sangre venosa del corazón?",
    "options": [
     "En el seno coronario",
-    "En la vena cava inferior directamente",
+    "En la vena cava superior directamente",
     "En la vena ácigos",
-    "En las venas pulmonares",
-    "En el seno transverso"
+    "En la arteria pulmonar",
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
-   "explanation": "Drena en el seno coronario, situado en la cara posterior del surco coronario."
+   "explanation": "La sangre venosa del corazón drena en el seno coronario, en la cara posterior del surco coronario (p. 49)."
   },
   {
    "id": "cardiovascular-f1b3db4c44",
@@ -1470,6 +1470,132 @@
    ],
    "answer": 0,
    "explanation": "En la lámina, la zona mitral está abajo a la izquierda del paciente, hacia el vértice."
+  },
+  {
+   "id": "cardiovascular-f5c3079d39",
+   "page": 18,
+   "stem": "Sobre los cambios circulatorios tras el nacimiento, ¿qué afirmación es correcta?",
+   "options": [
+    "El conducto arterioso se convierte en el ligamento arterioso",
+    "El conducto venoso se convierte en el ligamento venoso",
+    "La vena umbilical se convierte en el ligamento redondo del hígado",
+    "Las arterias umbilicales originan el ligamento umbilical medial",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 18."
+  },
+  {
+   "id": "cardiovascular-098f3ae4ad",
+   "page": 27,
+   "stem": "Sobre el mediastino superior, ¿qué afirmación es correcta?",
+   "options": [
+    "Contiene el timo",
+    "Contiene el nervio laríngeo recurrente izquierdo",
+    "Contiene el tronco braquiocefálico y la carótida común izquierda",
+    "Está separado del inferior por el plano entre el ángulo esternal y el disco T4-T5",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 27."
+  },
+  {
+   "id": "cardiovascular-52367b1c6b",
+   "page": 37,
+   "stem": "Sobre el pericardio, ¿qué afirmación es correcta?",
+   "options": [
+    "El pericardio fibroso es la capa más externa",
+    "La base del pericardio fibroso se une al tendón central del diafragma",
+    "El pericardio fibroso está inervado por el nervio frénico",
+    "El epicardio es la lámina visceral del pericardio seroso",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 37."
+  },
+  {
+   "id": "cardiovascular-b3adc4a16c",
+   "page": 51,
+   "stem": "Sobre el sistema de conducción del corazón, ¿qué afirmación es correcta?",
+   "options": [
+    "El nodo SA es el marcapasos",
+    "El impulso va del nodo SA al nodo AV y después al fascículo AV",
+    "Las ramas subendocárdicas son las fibras de Purkinje",
+    "Las ramas del fascículo AV pasan a cada lado del tabique interventricular",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 51."
+  },
+  {
+   "id": "cardiovascular-7c2604c025",
+   "page": 45,
+   "stem": "Sobre el ventrículo izquierdo, ¿qué afirmación es correcta?",
+   "options": [
+    "Su miocardio es más grueso que el del derecho",
+    "Contiene la válvula mitral",
+    "Sus trabéculas carnosas son más finas que las del VD",
+    "Forma la cara pulmonar izquierda del corazón",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "El VI tiene el miocardio más grueso, la válvula mitral y trabéculas más finas (p. 45) y forma la cara pulmonar izquierda (p. 39)."
+  },
+  {
+   "id": "cardiovascular-075354995a",
+   "page": 16,
+   "stem": "Sobre la formación de vasos, ¿qué afirmación es correcta?",
+   "options": [
+    "La vasculogénesis es la formación de vasos por coalescencia de angioblastos",
+    "La angiogénesis es la formación de vasos que brotan de otros existentes",
+    "La aorta dorsal se forma por vasculogénesis",
+    "Las venas cardinales se forman por vasculogénesis",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 16."
+  },
+  {
+   "id": "cardiovascular-2dc725c8ef",
+   "page": 39,
+   "stem": "Sobre las caras del corazón, ¿qué afirmación es correcta?",
+   "options": [
+    "La cara anterior la forma principalmente el ventrículo izquierdo",
+    "La cara pulmonar derecha la forma el ventrículo derecho",
+    "La base del corazón es la cara anterior",
+    "La cara pulmonar izquierda la forma la aurícula izquierda",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: la cara anterior es sobre todo el VD, la pulmonar derecha la AD, la base es la cara posterior y la pulmonar izquierda el VI (p. 39)."
+  },
+  {
+   "id": "cardiovascular-f0a1106fd1",
+   "page": 53,
+   "stem": "Sobre la inervación del corazón, ¿qué afirmación es correcta?",
+   "options": [
+    "La inervación simpática disminuye la frecuencia cardiaca",
+    "En los vasos coronarios predominan los receptores β1",
+    "La activación β2 de los vasos coronarios los contrae",
+    "Las fibras parasimpáticas postsinápticas liberan noradrenalina",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: el simpático aumenta la frecuencia, en las coronarias predominan β2 y producen dilatación, y el parasimpático libera acetilcolina (p. 53-55)."
+  },
+  {
+   "id": "cardiovascular-5df64d5fdf",
+   "page": 31,
+   "stem": "Sobre el mediastino inferior, ¿qué afirmación es correcta?",
+   "options": [
+    "El corazón está en el mediastino posterior",
+    "La aorta torácica está en el mediastino medio",
+    "Las venas ácigos y hemiácigos están en el mediastino anterior",
+    "Los bronquios principales están en el mediastino anterior",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: el corazón y los bronquios principales están en el mediastino medio; la aorta torácica y las ácigos, en el posterior (p. 31-32)."
   }
  ]
 }

@@ -192,7 +192,7 @@
     "Venas diploicas exclusivamente",
     "Venas yugulares",
     "Venas oftálmicas",
-    "Venas faciales"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La lámina muestra la V. emisaria comunicando el epicráneo con el seno de la duramadre."
@@ -402,7 +402,7 @@
     "Nervio maxilar",
     "Arteria carótida interna",
     "Nervio hipogloso",
-    "Arterias vertebrales"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El agujero espinoso da paso a la a. y v. meníngeas medias y al ramo meníngeo del V3."
@@ -570,10 +570,10 @@
     "Nervio facial (VII)",
     "Nervio maxilar (V2)",
     "Nervio hipogloso (XII)",
-    "Nervio oftálmico (V1)"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
-   "explanation": "Todos los músculos masticadores están inervados por el nervio mandibular (V3), rama del trigémino."
+   "explanation": "Los músculos de la masticación están inervados por el nervio mandibular (V3) (p. 11)."
   },
   {
    "id": "cabeza1-3e1230af94",
@@ -696,7 +696,7 @@
     "Día 18",
     "Día 28",
     "Día 35",
-    "Día 20"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El neuroporo anterior se cierra el día 25 (18-20 somitas)."
@@ -738,7 +738,7 @@
     "Día 25",
     "Día 28",
     "Días 8-10",
-    "Día 35"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El surco neural se forma los días 18-20 y luego el tubo neural."
@@ -836,7 +836,7 @@
     "Piamadre, aracnoides y duramadre",
     "Aracnoides, duramadre y piamadre",
     "Duramadre, piamadre y aracnoides",
-    "Piamadre, duramadre y aracnoides"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "De fuera adentro: duramadre, aracnoides y piamadre."
@@ -948,7 +948,7 @@
     "Seno recto",
     "Seno transverso",
     "Seno cavernoso",
-    "Seno sigmoideo"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El seno sagital superior recorre la línea media superior."
@@ -1002,12 +1002,12 @@
    "options": [
     "Por la anastomosis de las arterias vertebrales",
     "Por la unión de las carótidas internas",
+    "Como rama de la arteria cerebral posterior",
     "Como rama de la carótida externa",
-    "Como rama del arco aórtico",
-    "Por la unión de las cerebrales medias"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
-   "explanation": "La a. basilar se forma por la anastomosis de las arterias vertebrales en el tronco del encéfalo."
+   "explanation": "La arteria basilar se forma por la anastomosis de las dos arterias vertebrales (p. 22)."
   },
   {
    "id": "cabeza1-b5f5b5d20b",
@@ -1074,7 +1074,7 @@
     "Arteria comunicante anterior",
     "Arteria oftálmica",
     "Arteria basilar",
-    "Arteria vertebral"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "La a. comunicante posterior se une a la a. cerebral posterior."
@@ -1130,7 +1130,7 @@
     "Una vez a la semana",
     "Una vez al mes",
     "Nunca",
-    "Cada hora exactamente"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El LCR se renueva diariamente más de una vez."
@@ -1172,10 +1172,10 @@
     "Por los agujeros de Luschka",
     "Por el agujero de Magendie",
     "Por las granulaciones aracnoideas",
-    "Por el canal central de la médula"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
-   "explanation": "Del tercer ventrículo pasa al cuarto a través del acueducto cerebral."
+   "explanation": "Del III al IV ventrículo el LCR pasa por el acueducto cerebral; los agujeros de Luschka y Magendie son la salida del IV ventrículo (p. 26)."
   },
   {
    "id": "cabeza1-fd03ed6a5c",
@@ -1228,7 +1228,7 @@
     "Surco lateral",
     "Surco parietooccipital",
     "Surco calcarino",
-    "Surco del cíngulo"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El surco central separa el lóbulo frontal del parietal."
@@ -1256,7 +1256,7 @@
     "Lóbulo temporal",
     "Lóbulo frontal",
     "Lóbulo parietal",
-    "Ínsula"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La parte posterior de cada hemisferio es el lóbulo occipital."
@@ -1662,7 +1662,7 @@
     "Pensamiento lógico",
     "Memoria episódica",
     "Visión consciente",
-    "Lenguaje escrito"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Contiene centros que controlan respiración, sistema cardiovascular, vigilia/sueño y coordinación de la mirada."
@@ -1676,7 +1676,7 @@
     "Dos",
     "Cuatro",
     "Uno",
-    "Seis"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "Hay tres pedúnculos cerebelosos: superior, medio e inferior."
@@ -1876,6 +1876,132 @@
    ],
    "answer": 0,
    "explanation": "Las patologías del sistema vascular cerebral se denominan ictus o accidente cerebrovascular."
+  },
+  {
+   "id": "cabeza1-24ffed020b",
+   "page": 8,
+   "stem": "Sobre los agujeros de la base del cráneo, ¿qué afirmación es correcta?",
+   "options": [
+    "El nervio maxilar (V2) pasa por el agujero redondo",
+    "El nervio mandibular (V3) pasa por el agujero oval",
+    "La arteria meníngea media pasa por el agujero espinoso",
+    "El nervio hipogloso pasa por el conducto del hipogloso",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 8."
+  },
+  {
+   "id": "cabeza1-9552268742",
+   "page": 19,
+   "stem": "Sobre las meninges, ¿qué afirmación es correcta?",
+   "options": [
+    "De fuera adentro son duramadre, aracnoides y piamadre",
+    "El espacio subaracnoideo está entre la aracnoides y la piamadre",
+    "Por el espacio subaracnoideo circula el líquido cefalorraquídeo",
+    "La duramadre contiene los senos venosos",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en las p. 19-20."
+  },
+  {
+   "id": "cabeza1-209ed08c92",
+   "page": 24,
+   "stem": "Sobre el líquido cefalorraquídeo, ¿qué afirmación es correcta?",
+   "options": [
+    "Se secreta en los plexos coroideos de los ventrículos",
+    "Su volumen es de unos 90-150 ml",
+    "Se renueva más de una vez al día",
+    "Se reabsorbe en los senos venosos a través de las granulaciones aracnoideas",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las tres primeras afirmaciones aparecen en la p. 24 y la reabsorción en la p. 26."
+  },
+  {
+   "id": "cabeza1-bd710212bf",
+   "page": 6,
+   "stem": "Sobre las fontanelas y suturas, ¿qué afirmación es correcta?",
+   "options": [
+    "La fontanela anterior se cierra a los 18 meses",
+    "La fontanela posterior se cierra en el primer año de vida",
+    "La sutura frontal (metópica) se cierra a los 8 años",
+    "La fontanela anterolateral también se llama esfenoidal",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 6."
+  },
+  {
+   "id": "cabeza1-f794d0a5a7",
+   "page": 33,
+   "stem": "Sobre los ganglios basales, ¿qué afirmación es correcta?",
+   "options": [
+    "El estriado lo forman el caudado y el putamen",
+    "La sustancia negra está en el mesencéfalo",
+    "Sus alteraciones se relacionan con la enfermedad de Parkinson",
+    "Pertenecen al sistema extrapiramidal",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 33."
+  },
+  {
+   "id": "cabeza1-d4f205b358",
+   "page": 42,
+   "stem": "Sobre el cerebelo, ¿qué afirmación es correcta?",
+   "options": [
+    "Tiene tres pedúnculos cerebelosos",
+    "El pedúnculo medio es el más grande",
+    "Coordina el movimiento de manera inconsciente",
+    "Los pliegues de su corteza se llaman láminas o folia",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 42."
+  },
+  {
+   "id": "cabeza1-d94b6127b8",
+   "page": 13,
+   "stem": "Sobre la neurulación, ¿qué afirmación es correcta?",
+   "options": [
+    "La placa neural deriva del endodermo",
+    "El neuroporo anterior se cierra el día 28",
+    "El neuroporo posterior se cierra el día 25",
+    "La diferenciación de la placa neural la induce el somita 4",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: la placa neural deriva del ectodermo y la induce la notocorda; el neuroporo anterior se cierra el día 25 y el posterior el 28 (p. 13)."
+  },
+  {
+   "id": "cabeza1-8c88ba9bcb",
+   "page": 27,
+   "stem": "Sobre los surcos y lóbulos cerebrales, ¿qué afirmación es correcta?",
+   "options": [
+    "El surco lateral separa el lóbulo frontal del parietal",
+    "El surco central separa el lóbulo parietal del temporal",
+    "La parte posterior de cada hemisferio es el lóbulo temporal",
+    "Los hemisferios se unen por el fórnix",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: el surco central separa frontal y parietal, el lateral separa parietal y temporal, la parte posterior es el lóbulo occipital y el tracto que une los hemisferios es el cuerpo calloso (p. 27-28)."
+  },
+  {
+   "id": "cabeza1-6522705285",
+   "page": 3,
+   "stem": "Sobre el cráneo y sus articulaciones, ¿qué afirmación es correcta?",
+   "options": [
+    "El viscerocráneo contiene el encéfalo",
+    "Las suturas del cráneo son articulaciones sinoviales",
+    "La articulación temporomandibular es una sinartrosis",
+    "La gonfosis es una articulación sinovial",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: el encéfalo está en el neurocráneo, las suturas y la gonfosis son sinartrosis y la ATM es sinovial condílea (p. 3)."
   }
  ]
 }

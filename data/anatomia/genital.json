@@ -38,7 +38,7 @@
     "Células de Sertoli",
     "Células germinales primitivas",
     "Células foliculares",
-    "Células acinares"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "En la 8ª semana las células de Leydig producen testosterona, que dirige la diferenciación de conductos y genitales externos."
@@ -262,7 +262,7 @@
     "Epidídimo y paradídimo",
     "Conducto deferente",
     "Vesículas seminales",
-    "Rete testis"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Sin testosterona los conductos mesonéfricos degeneran, excepto el epoóforo y el paraoóforo."
@@ -374,7 +374,7 @@
     "Clítoris",
     "Labios mayores",
     "Uretra peneana",
-    "Cuello uterino"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El surco urogenital forma el vestíbulo."
@@ -402,7 +402,7 @@
     "Labios mayores y menores",
     "Bulbos senovaginales",
     "Protuberancias escrotales exclusivamente",
-    "Tubérculo genital y glande"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "En la 3ª semana aparece cranealmente el tubérculo genital. Caudalmente aparecen los pliegues uretrales (anteriores) y los pliegues anales (posteriores)."
@@ -458,7 +458,7 @@
     "Desde la cavidad torácica",
     "Desde el periné",
     "Desde la cavidad peritoneal pélvica",
-    "Desde el conducto inguinal"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Los testículos descienden desde el retroperitoneo abdominal hasta el escroto."
@@ -612,7 +612,7 @@
     "45,X0",
     "46,XY",
     "46,XX",
-    "47,XYY"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El síndrome de Klinefelter tiene cariotipo 47,XXY o XXXY."
@@ -822,10 +822,10 @@
     "Transverso profundo y superficial del periné",
     "Bulboesponjoso e isquiocavernoso",
     "Obturador interno y piriforme",
-    "Recto abdominal y oblicuos"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
-   "explanation": "El diafragma pélvico está formado por los músculos elevador del ano y coccígeos."
+   "explanation": "El diafragma pélvico lo forman el elevador del ano y los coccígeos (p. 28)."
   },
   {
    "id": "genital-0d83ab03f0",
@@ -864,7 +864,7 @@
     "El esfínter interno de la uretra",
     "El cardias",
     "La vagina",
-    "El píloro"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El cierre de la laringe estabiliza el diafragma y aumenta la presión intraabdominal."
@@ -878,7 +878,7 @@
     "Los ovarios",
     "El útero y la vagina",
     "La vejiga",
-    "Todos los órganos pélvicos"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "Solo las trompas uterinas (salvo sus orificios abdominales) son intraperitoneales."
@@ -920,7 +920,7 @@
     "La próstata",
     "Los testículos",
     "Las vesículas seminales completas",
-    "La uretra"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "En el varón el conducto deferente se halla recubierto de peritoneo."
@@ -990,7 +990,7 @@
     "Ligamento ancho",
     "Ligamento fundiforme",
     "Ligamento inguinal",
-    "Cuerpo perineal"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El transverso profundo emite desde su borde anterior el ligamento transverso del periné."
@@ -1228,7 +1228,7 @@
     "Inclinación posterior del útero",
     "Rotación del útero sobre su eje",
     "Descenso del útero hacia la vagina",
-    "Desplazamiento lateral"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "La anteflexión es la flexión anterior del cuerpo respecto al cuello, que crea el ángulo de flexión."
@@ -1578,7 +1578,7 @@
     "Túnica vaginal",
     "Túnica dartos",
     "Fascia de Scarpa",
-    "Peritoneo parietal"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La túnica albugínea recubre la superficie del testículo."
@@ -1746,7 +1746,7 @@
     "Con la túnica albugínea",
     "Con la túnica vaginal",
     "Con la membrana perineal",
-    "Con el cuerpo esponjoso"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El ligamento fundiforme rodea el pene y se fusiona con la túnica dartos formando el tabique escrotal."
@@ -1844,7 +1844,7 @@
     "Aorta abdominal",
     "Arteria testicular",
     "Arteria femoral",
-    "Arteria mesentérica inferior"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "Las arterias prostáticas proceden de la ilíaca interna."
@@ -1872,7 +1872,7 @@
     "Plexo pampiniforme",
     "Plexo uterino",
     "Plexo rectal superior",
-    "Plexo braquial"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El plexo prostático se comunica arriba con el vesical y por detrás con el plexo venoso vertebral interno."
@@ -1900,7 +1900,7 @@
     "Vena testicular",
     "Vena renal",
     "Plexo pampiniforme",
-    "Vena porta"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El plexo venoso del pene drena por la vena dorsal profunda al plexo venoso prostático."
@@ -2194,10 +2194,10 @@
     "Embarazo ovárico",
     "Embarazo cervical",
     "Embarazo abdominal",
-    "Embarazo vaginal"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
-   "explanation": "El embarazo tubárico es la variedad más frecuente de embarazo ectópico."
+   "explanation": "El embarazo tubárico es la variedad más frecuente de embarazo ectópico (p. 85)."
   },
   {
    "id": "genital-08e038b457",
@@ -2236,7 +2236,7 @@
     "Axilares",
     "Cervicales",
     "Mesentéricos superiores",
-    "Inguinales profundos exclusivamente"
+    "Todas las respuestas son correctas"
    ],
    "answer": 0,
    "explanation": "El tumor se disemina por vía linfática hacia los nódulos ilíacos internos y comunes."
@@ -2306,7 +2306,7 @@
     "Se expulsan con la orina",
     "Se acumulan en la próstata",
     "Pasan a la sangre",
-    "Se almacenan en la vesícula seminal indefinidamente"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Los espermatozoides no expulsados degeneran en el epidídimo y en la porción proximal del deferente."
@@ -2348,7 +2348,7 @@
     "Porque se extirpan los testículos",
     "Porque se secciona la arteria testicular",
     "Porque se lesiona el nervio femoral",
-    "Porque se extirpa la vejiga"
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Del plexo hipogástrico inferior salen los nervios de los tejidos eréctiles; si no se preservan, aparece impotencia."
@@ -2394,6 +2394,146 @@
    ],
    "answer": 0,
    "explanation": "La próstata hipertrofiada se proyecta hacia la vejiga y deforma la uretra prostática, dificultando la micción."
+  },
+  {
+   "id": "genital-a44afec383",
+   "page": 48,
+   "stem": "Sobre la trompa uterina, ¿qué afirmación es correcta?",
+   "options": [
+    "Se divide en cuatro porciones",
+    "La fecundación suele producirse en la ampolla",
+    "Las digitaciones del infundíbulo son las fimbrias",
+    "El istmo es la porción de paredes gruesas que entra en el cuerno uterino",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 48."
+  },
+  {
+   "id": "genital-9ce77977ca",
+   "page": 65,
+   "stem": "Sobre el testículo y el epidídimo, ¿qué afirmación es correcta?",
+   "options": [
+    "Los testículos están suspendidos en el escroto por los funículos espermáticos",
+    "La túnica albugínea recubre la superficie del testículo",
+    "La túnica vaginal es un saco peritoneal cerrado que lo rodea parcialmente",
+    "Los espermatozoides se almacenan y maduran en el epidídimo",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 65."
+  },
+  {
+   "id": "genital-fca18f27b0",
+   "page": 84,
+   "stem": "Sobre el prolapso de órganos pélvicos, ¿qué afirmación es correcta?",
+   "options": [
+    "El cistocele afecta a la pared vaginal anterior y a la vejiga",
+    "El rectocele afecta a la pared vaginal posterior y al recto",
+    "El uretrocele afecta a la pared vaginal anterior y a la uretra",
+    "El enterocele afecta a la pared vaginal posterior y a la bolsa rectovaginal",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 84."
+  },
+  {
+   "id": "genital-4ddd237542",
+   "page": 12,
+   "stem": "Sobre el desarrollo de los genitales externos femeninos, ¿qué afirmación es correcta?",
+   "options": [
+    "El tubérculo genital origina el clítoris",
+    "Los pliegues uretrales originan los labios menores",
+    "Las protuberancias genitales originan los labios mayores",
+    "El surco urogenital origina el vestíbulo",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 12."
+  },
+  {
+   "id": "genital-7589e435b3",
+   "page": 26,
+   "stem": "Sobre las paredes de la cavidad pélvica, ¿qué afirmación es correcta?",
+   "options": [
+    "La pared anteroinferior la forman la sínfisis del pubis y los huesos coxales",
+    "La pared lateral la forman los huesos coxales",
+    "La pared posterior la forman el sacro y el cóccix",
+    "El suelo lo forma el diafragma pélvico",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las cuatro afirmaciones aparecen en la p. 26."
+  },
+  {
+   "id": "genital-3dcc66f13b",
+   "page": 89,
+   "stem": "Sobre la próstata, ¿qué afirmación es correcta?",
+   "options": [
+    "La hipertrofia prostática deforma la porción prostática de la uretra",
+    "La hipertrofia prostática puede provocar nicturia",
+    "La prostatectomía puede causar impotencia si no se preservan los nervios",
+    "Sus arterias proceden de la arteria ilíaca interna",
+    "Todas las respuestas son correctas"
+   ],
+   "answer": 4,
+   "explanation": "Las tres primeras afirmaciones aparecen en la p. 89 y la irrigación en la p. 72."
+  },
+  {
+   "id": "genital-03b22b36cc",
+   "page": 71,
+   "stem": "Sobre la vascularización de los testículos, ¿qué afirmación es correcta?",
+   "options": [
+    "Las arterias testiculares proceden de la arteria ilíaca interna",
+    "La vena testicular derecha drena en la vena renal derecha",
+    "La vena testicular izquierda drena directamente en la vena cava inferior",
+    "El plexo venoso que drena el testículo es el plexo prostático",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: las arterias testiculares salen de la aorta abdominal, la vena derecha va a la cava inferior, la izquierda a la renal izquierda y el plexo es el pampiniforme (p. 71)."
+  },
+  {
+   "id": "genital-13af4ffc8a",
+   "page": 6,
+   "stem": "Sobre el desarrollo de los conductos genitales masculinos, ¿qué afirmación es correcta?",
+   "options": [
+    "La testosterona hace degenerar los conductos paramesonéfricos",
+    "Los conductos genitales principales derivan del conducto paramesonéfrico",
+    "Los túbulos paragenitales originan el epidídimo",
+    "Los estrógenos convierten el conducto mesonéfrico en los conductos genitales",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: la hormona antimülleriana hace degenerar los paramesonéfricos, los conductos principales salen del mesonéfrico por la testosterona y los túbulos paragenitales originan el paradídimo (p. 6)."
+  },
+  {
+   "id": "genital-fd0d97f26f",
+   "page": 57,
+   "stem": "Sobre la irrigación de los órganos genitales femeninos internos, ¿qué afirmación es correcta?",
+   "options": [
+    "La arteria ovárica es rama de la arteria ilíaca interna",
+    "La arteria uterina es rama de la aorta abdominal",
+    "La vena ovárica izquierda drena en la vena cava inferior",
+    "El plexo venoso uterino drena en la vena renal izquierda",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 4,
+   "explanation": "Todas son falsas: la ovárica sale de la aorta, la uterina de la ilíaca interna, la vena ovárica izquierda va a la renal izquierda y el plexo uterino a las ilíacas internas (p. 57-58)."
+  },
+  {
+   "id": "genital-7b2f3810db",
+   "page": 3,
+   "stem": "¿Qué gen del cromosoma Y determina el desarrollo testicular?",
+   "options": [
+    "SRY",
+    "SOX9",
+    "Gen de la hormona antimülleriana",
+    "Gen del receptor de andrógenos",
+    "Ninguna respuesta es correcta"
+   ],
+   "answer": 0,
+   "explanation": "El gen de determinación testicular del cromosoma Y es el SRY (p. 3)."
   }
  ]
 }
