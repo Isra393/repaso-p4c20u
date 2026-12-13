@@ -1,6 +1,6 @@
 // Caché sin conexión. App: se sirve de caché y se actualiza en segundo plano.
 // Preguntas (data/): primero red (siempre lo último), caché si no hay conexión.
-const APP = 'app-v2';
+const APP = 'app-v3';
 const DATA = 'data-v1';
 const SHELL = ['./', 'index.html', 'styles.css', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png',
   'js/app.js', 'js/bank.js', 'js/store.js', 'js/scoring.js', 'js/shuffle.js', 'js/select.js', 'js/stats.js', 'js/report.js'];

@@ -41,12 +41,14 @@ select { font: inherit; padding: .5rem; border-radius: 8px; border: 1px solid va
 .opt.sel { border-color: var(--brand); background: color-mix(in srgb, var(--brand) 12%, var(--card)); }
 .opt.right { border-color: var(--ok); background: var(--ok-bg); }
 .opt.wrong { border-color: var(--bad); background: var(--bad-bg); }
-.navq { position: fixed; left: 0; right: 0; bottom: 0; background: var(--card); border-top: 1px solid var(--line);
+/* Barra pegada abajo pero dentro del flujo: nunca tapa la cuadrícula de preguntas. */
+main:has(.navq) { padding-bottom: 0; }
+.navq { position: sticky; bottom: 0; margin: 0 -1rem; background: var(--card); border-top: 1px solid var(--line);
   padding: .6rem 1rem; padding-bottom: max(.6rem, env(safe-area-inset-bottom)); }
 .navq .inner { max-width: 640px; margin: 0 auto; }
 .navq .btn { margin-bottom: .4rem; }
-.dots { display: flex; flex-wrap: wrap; gap: 4px; margin: .4rem 0 1rem; }
-.dots button { width: 30px; height: 30px; font-size: .75rem; border-radius: 6px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
+.dots { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; margin: .4rem 0 1rem; }
+.dots button { min-width: 0; padding: 0; height: 32px; font-size: .75rem; border-radius: 6px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
 .dots button.done { background: var(--brand); color: #fff; border-color: var(--brand); }
 .dots button.blank { background: var(--blank-bg); }
 .dots button.cur { outline: 2px solid var(--ink); }
