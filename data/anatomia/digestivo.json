@@ -23,8 +23,8 @@
     "Tubo digestivo y órganos anexos",
     "Tubo digestivo y riñones",
     "Cavidad bucal y bazo",
-    "Peritoneo y pleura",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El temario resume el aparato digestivo como tubo digestivo más órganos anexos."
@@ -79,8 +79,8 @@
     "El paso de los alimentos",
     "La ingesta de alimentos",
     "La mezcla con los jugos gástricos",
-    "La absorción de compuestos químicos",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La deglución es el paso de los alimentos; la masticación corresponde a la ingesta."
@@ -107,8 +107,8 @@
     "Endodermo y capa visceral del mesodermo de la placa lateral",
     "Ectodermo y mesodermo paraxial",
     "Ectodermo y endodermo",
-    "Mesodermo intermedio y ectodermo",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La pared del tubo intestinal procede del endodermo y de la capa visceral del mesodermo de la placa lateral."
@@ -163,7 +163,7 @@
     "Membrana bucofaríngea y membrana cloacal",
     "Estomodeo y alantoides",
     "Membrana bucofaríngea y cordón umbilical",
-    "Faringe y vesícula vitelina",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -205,7 +205,7 @@
     "Mesodermo",
     "Endodermo",
     "Ectodermo",
-    "Cresta neural",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -387,7 +387,7 @@
     "El omento menor y el ligamento falciforme",
     "El omento mayor",
     "La bolsa omental únicamente",
-    "El mesenterio del intestino delgado",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -415,8 +415,8 @@
     "De la parte terminal del intestino anterior y la proximal del intestino medio",
     "Solo del intestino medio",
     "Solo del intestino anterior",
-    "Del intestino medio y del posterior",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El duodeno procede de la parte terminal del intestino anterior y de la parte proximal del intestino medio."
@@ -471,8 +471,8 @@
     "3ª semana",
     "6ª semana",
     "10ª semana",
-    "12ª semana",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Según el temario, el hígado y la vesícula biliar comienzan a desarrollarse en la 3ª semana."
@@ -807,8 +807,8 @@
     "Visceral y parietal",
     "Mucosa y submucosa",
     "Fibrosa y serosa",
-    "Superficial y profunda",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El peritoneo tiene una capa visceral y otra parietal que delimitan una cavidad."
@@ -821,7 +821,7 @@
     "Colon sigmoideo",
     "Colon ascendente",
     "Colon descendente",
-    "Conducto anal",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -863,8 +863,8 @@
     "Quimo y quilo",
     "Quilo y quimo",
     "Bolo y quimo",
-    "Quimo y heces",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El bolo se digiere en el estómago (quimo) y en el intestino delgado (quilo)."
@@ -905,7 +905,7 @@
     "32",
     "20",
     "28",
-    "24",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -1129,7 +1129,7 @@
     "IgA",
     "IgG",
     "IgM",
-    "IgE",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -1227,8 +1227,8 @@
     "Estriado (voluntario)",
     "Liso (involuntario)",
     "Mezcla de liso y estriado",
-    "Cardiaco",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El tercio superior es de músculo estriado; el inferior, liso; el medio, mixto."
@@ -1269,8 +1269,8 @@
     "Cardias",
     "Píloro",
     "Papila duodenal mayor",
-    "Válvula ileocecal",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La unión esofagogástrica se abre al estómago por el cardias."
@@ -1451,8 +1451,8 @@
     "Por la invaginación del peritoneo por parte de un órgano",
     "Por la fusión de dos fascias musculares",
     "Por el crecimiento del tejido adiposo",
-    "Por la osificación de un ligamento",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El mesenterio se produce por la invaginación del peritoneo por un órgano, en continuidad con el peritoneo visceral y parietal."
@@ -1465,7 +1465,7 @@
     "Saco mayor y saco menor (bolsa omental)",
     "Saco anterior y posterior",
     "Saco derecho e izquierdo",
-    "Saco supracólico y pélvico",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -1521,7 +1521,7 @@
     "Posterior al omento mayor",
     "Anterior al omento mayor",
     "Superior al omento mayor",
-    "Dentro del omento menor",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -1619,8 +1619,8 @@
     "Úlcera gástrica",
     "Hernia umbilical",
     "Cálculos biliares",
-    "Apendicitis",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Si no hay suficiente moco, el ácido lesiona la mucosa y provoca úlcera gástrica."
@@ -1717,8 +1717,8 @@
     "La curvatura menor",
     "La curvatura mayor",
     "El fundus exclusivamente",
-    "El píloro exclusivamente",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Las venas gástricas drenan la curvatura menor; las gastroomentales, la mayor."
@@ -1759,8 +1759,8 @@
     "La cabeza del páncreas",
     "La vesícula biliar",
     "El bazo",
-    "El riñón izquierdo",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El duodeno forma una C alrededor de la cabeza del páncreas."
@@ -1787,7 +1787,7 @@
     "Arteria gastroduodenal",
     "Arteria mesentérica superior",
     "Arteria esplénica",
-    "Arteria mesentérica inferior",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -2235,8 +2235,8 @@
     "Arteria esplénica",
     "Arteria mesentérica inferior",
     "Arteria gástrica derecha",
-    "Arteria cólica media",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Las arterias pancreáticas son ramas de la arteria esplénica (tronco celíaco)."
@@ -2291,7 +2291,7 @@
     "En el hipocondrio izquierdo",
     "En el hipocondrio derecho",
     "En el epigastrio",
-    "En la fosa ilíaca izquierda",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -2333,8 +2333,8 @@
     "Arteria esplénica",
     "Arteria hepática común",
     "Arteria gástrica derecha",
-    "Arteria mesentérica superior",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La lámina muestra la arteria esplénica, rama del tronco celíaco, llegando al bazo."
@@ -2487,8 +2487,8 @@
     "En la fosa ilíaca derecha",
     "En la fosa ilíaca izquierda",
     "En el hipocondrio derecho",
-    "En el hipogastrio",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El ciego está en la fosa ilíaca derecha (p. 65)."
@@ -2725,7 +2725,7 @@
     "Nervios esplácnicos abdominopélvicos",
     "Troncos vagales anterior y posterior",
     "Nervios esplácnicos pélvicos",
-    "Nervio frénico",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -2739,7 +2739,7 @@
     "Aumenta la motilidad y la secreción",
     "Disminuye la motilidad y la secreción",
     "Produce glucogenólisis",
-    "Produce vasoconstricción",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -2753,7 +2753,7 @@
     "Troncos vagales anterior y posterior y nervios esplácnicos pélvicos",
     "Nervios esplácnicos abdominopélvicos y plexo aórtico",
     "Ganglios simpáticos prevertebrales",
-    "Nervio frénico y nervio intercostal",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -2795,11 +2795,11 @@
     "Es un órgano retroperitoneal",
     "Su parte endocrina produce glucagón e insulina",
     "El jugo pancreático procede de las células acinares",
-    "Se sitúa en el epigastrio, detrás del estómago",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
-   "explanation": "Las cuatro afirmaciones aparecen en la p. 56."
+   "answer": 3,
+   "explanation": "Todas las afirmaciones aparecen en la p. 56."
   },
   {
    "id": "digestivo-b0b3ce76c0",
@@ -2809,11 +2809,11 @@
     "Se divide funcionalmente en 8 segmentos",
     "Sus lobulillos son hexagonales",
     "Cada lobulillo tiene una vena central",
-    "Los sinusoides hepáticos son capilares grandes",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
-   "explanation": "Las cuatro afirmaciones aparecen en la p. 53."
+   "answer": 3,
+   "explanation": "Todas las afirmaciones aparecen en la p. 53."
   },
   {
    "id": "digestivo-b7b338939e",
@@ -2823,11 +2823,11 @@
     "Mide unos 25 cm",
     "Su tercio superior es de músculo estriado",
     "Su tercio inferior es de músculo liso",
-    "Su tercio medio tiene una mezcla de músculo liso y estriado",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
-   "explanation": "Las cuatro afirmaciones aparecen en la p. 34."
+   "answer": 3,
+   "explanation": "Todas las afirmaciones aparecen en la p. 34."
   },
   {
    "id": "digestivo-426d12a97f",
@@ -2837,11 +2837,11 @@
     "El yeyuno empieza en la flexura duodenoyeyunal",
     "El íleon termina en la unión ileocecal",
     "Juntos miden 6-7 m",
-    "Son intraperitoneales",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
-   "explanation": "Las cuatro afirmaciones aparecen en la p. 62."
+   "answer": 3,
+   "explanation": "Todas las afirmaciones aparecen en la p. 62."
   },
   {
    "id": "digestivo-7fac67e259",
@@ -2851,11 +2851,11 @@
     "El tronco celíaco da la arteria gástrica izquierda",
     "El tronco celíaco da la arteria esplénica",
     "La arteria mesentérica superior da la arteria ileocólica",
-    "La arteria mesentérica inferior da la arteria sigmoidea",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
-   "explanation": "Las cuatro afirmaciones aparecen en la lámina de la p. 68."
+   "answer": 3,
+   "explanation": "Todas las afirmaciones aparecen en la lámina de la p. 68."
   },
   {
    "id": "digestivo-efa0896154",
@@ -2865,11 +2865,11 @@
     "Va del píloro a la flexura duodenoyeyunal",
     "Mide unos 25 cm",
     "Forma una C alrededor de la cabeza del páncreas",
-    "Tiene 4 porciones",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
-   "explanation": "Las cuatro afirmaciones aparecen en la p. 48."
+   "answer": 3,
+   "explanation": "Todas las afirmaciones aparecen en la p. 48."
   },
   {
    "id": "digestivo-aa9188da44",
@@ -2879,7 +2879,7 @@
     "Aumenta la motilidad y la secreción del tracto gastrointestinal",
     "Aumenta la secreción pancreática",
     "Produce vasodilatación de las arterias",
-    "Llega a través de los troncos vagales",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 4,
@@ -2893,7 +2893,7 @@
     "La vena porta se forma por la unión de las venas hepáticas",
     "Las venas hepáticas drenan en la vena porta",
     "La arteria hepática propia es rama de la arteria mesentérica superior",
-    "La tríada portal entra en el hígado por el área desnuda",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 4,
@@ -2907,7 +2907,7 @@
     "El colon descendente deriva del intestino medio",
     "El estómago deriva del intestino medio",
     "El ciego deriva del intestino posterior",
-    "El páncreas deriva del intestino posterior",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 4,

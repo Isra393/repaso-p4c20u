@@ -23,7 +23,7 @@
     "Tráquea",
     "Laringe",
     "Faringe",
-    "Senos paranasales",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -37,7 +37,7 @@
     "Laringe",
     "Tráquea",
     "Bronquios principales",
-    "Alvéolos",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -107,8 +107,8 @@
     "Endodermo",
     "Ectodermo",
     "Amnios",
-    "Notocorda",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La capa visceral (hoja esplácnica) está próxima al endodermo."
@@ -275,8 +275,8 @@
     "Endodérmico",
     "Ectodérmico",
     "Mesodérmico somático",
-    "Mesodérmico paraxial",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El epitelio de laringe, tráquea, bronquios y pulmones es por completo de origen endodérmico."
@@ -289,7 +289,7 @@
     "Mesodermo visceral (esplácnico) que rodea al intestino anterior",
     "Endodermo",
     "Ectodermo",
-    "Mesodermo somático",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -387,8 +387,8 @@
     "5ª semana",
     "3ª semana",
     "8ª semana",
-    "16ª semana",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "En la 5ª semana cada yema forma un bronquio primario."
@@ -555,7 +555,7 @@
     "Las alas de la nariz",
     "El tabique nasal",
     "Los cornetes",
-    "Las coanas",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -681,8 +681,8 @@
     "El tercio superior",
     "Los dos tercios inferiores",
     "La mitad anterior",
-    "El tercio inferior",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Los dos tercios inferiores forman el área respiratoria y el tercio superior la olfatoria."
@@ -793,7 +793,7 @@
     "Las coanas",
     "Las narinas",
     "Los meatos",
-    "El receso esfenoetmoidal",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -1031,7 +1031,7 @@
     "La lámina cribosa",
     "El agujero redondo",
     "La fisura orbitaria superior",
-    "El conducto óptico",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -1045,7 +1045,7 @@
     "Nervio trigémino (NC V)",
     "Nervio facial (NC VII)",
     "Nervio vago (NC X)",
-    "Nervio olfatorio (NC I)",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -1087,7 +1087,7 @@
     "Lugar de paso común para los tractos respiratorio y digestivo",
     "Exclusivamente respiratoria",
     "Exclusivamente digestiva",
-    "Parte del tracto respiratorio inferior",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -1185,8 +1185,8 @@
     "La entrada de la laringe, en su pared anterior",
     "Las coanas",
     "La trompa auditiva",
-    "El istmo de las fauces",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La laringofaringe comunica con la laringe a través de la entrada de la laringe, en su pared anterior."
@@ -1199,8 +1199,8 @@
     "C3 y C6",
     "C1 y C3",
     "C6 y T1",
-    "T1 y T4",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La laringe se localiza entre C3 y C6 (p. 33)."
@@ -1339,7 +1339,7 @@
     "Músculos extrínsecos (infrahioideos y suprahioideos)",
     "Músculos intrínsecos",
     "Músculos cricoaritenoideos",
-    "Músculos tiroaritenoideos",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -1353,7 +1353,7 @@
     "Cricotiroideos",
     "Tiroaritenoideos",
     "Cricoaritenoideos posteriores",
-    "Infrahioideos",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -1409,8 +1409,8 @@
     "Cavidad infraglótica",
     "Vestíbulo laríngeo",
     "Ventrículos laríngeos",
-    "Laringofaringe",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La cavidad infraglótica es la porción inferior que se continúa con la tráquea."
@@ -1605,7 +1605,7 @@
     "Hacia la faringe",
     "Hacia los alvéolos",
     "Hacia el esófago directamente",
-    "Hacia la pleura",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -1619,8 +1619,8 @@
     "Es más vertical y corto que el izquierdo",
     "Es más horizontal y largo que el izquierdo",
     "Tiene dos bronquios lobulares",
-    "Termina en T10",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El bronquio principal derecho es más vertical y corto que el izquierdo."
@@ -1759,7 +1759,7 @@
     "Ensanchamiento de alvéolos con destrucción de sus paredes",
     "Inflamación crónica con hiperreactividad bronquial",
     "Entrada de aire en la cavidad pleural",
-    "Sangre en la cavidad pleural",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -1857,7 +1857,7 @@
     "La entrada de aire en la cavidad pleural",
     "La presencia de sangre en la cavidad pleural",
     "La inflamación de la pleura",
-    "El ensanchamiento de los alvéolos",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -1913,8 +1913,8 @@
     "El derecho es más grande y pesado que el izquierdo",
     "El izquierdo es más grande y pesado",
     "Ambos son iguales",
-    "El izquierdo tiene tres lóbulos",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El pulmón derecho es más grande y pesado que el izquierdo."
@@ -1941,7 +1941,7 @@
     "Plexos pulmonares",
     "Nervios intercostales",
     "Nervios frénicos",
-    "Nervio laríngeo superior",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -2053,11 +2053,11 @@
     "Los neumocitos tipo II sintetizan surfactante",
     "El surfactante disminuye la tensión superficial en la interfase alveolocapilar",
     "Un intercambio gaseoso adecuado es posible a partir del final del 7º mes",
-    "En la fase canalicular los bronquiolos se dividen hasta el 7º mes",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
-   "explanation": "Las cuatro afirmaciones aparecen en la p. 12."
+   "answer": 3,
+   "explanation": "Todas las afirmaciones aparecen en la p. 12."
   },
   {
    "id": "respiratorio-06f8773a80",
@@ -2067,11 +2067,11 @@
     "Comienza a nivel de C6",
     "Termina en el ángulo del esternón o disco T4-T5",
     "Sus cartílagos son incompletos posteriormente",
-    "Su epitelio propulsa el moco hacia la faringe",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
-   "explanation": "Las cuatro afirmaciones se recogen en la p. 44."
+   "answer": 3,
+   "explanation": "Todas las afirmaciones se recogen en la p. 44."
   },
   {
    "id": "respiratorio-8fc85cc793",
@@ -2081,11 +2081,11 @@
     "La estimulación parasimpática produce broncoconstricción",
     "La estimulación simpática produce broncodilatación",
     "La dilatación bronquiolar está mediada por receptores β2-adrenérgicos",
-    "La acetilcolina parasimpática estimula receptores muscarínicos",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
-   "explanation": "Las cuatro afirmaciones aparecen en la p. 47."
+   "answer": 3,
+   "explanation": "Todas las afirmaciones aparecen en la p. 47."
   },
   {
    "id": "respiratorio-a542120cf7",
@@ -2095,10 +2095,10 @@
     "La laringe tiene nueve cartílagos",
     "El cricoides es impar",
     "El aritenoides es par",
-    "El tiroides es impar",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "La laringe tiene nueve cartílagos; tiroides, cricoides y epiglotis son impares y aritenoides, corniculados y cuneiformes, pares (p. 34)."
   },
   {
@@ -2109,11 +2109,11 @@
     "La arteria esfenopalatina procede de la arteria maxilar",
     "Las arterias etmoidales proceden de la arteria oftálmica",
     "La arteria palatina mayor procede de la arteria maxilar",
-    "La zona de anastomosis del septo se relaciona con la epistaxis",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
-   "explanation": "Las cuatro afirmaciones aparecen en la p. 26."
+   "answer": 3,
+   "explanation": "Todas las afirmaciones aparecen en la p. 26."
   },
   {
    "id": "respiratorio-394a221e8d",
@@ -2123,11 +2123,11 @@
     "El bronquio primario derecho genera tres bronquios secundarios",
     "En el pulmón derecho se forman diez bronquios segmentarios",
     "En el pulmón izquierdo se forman ocho bronquios segmentarios",
-    "El mesodermo que cubre el exterior del pulmón forma la pleura visceral",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
-   "explanation": "Las cuatro afirmaciones aparecen en la p. 11."
+   "answer": 3,
+   "explanation": "Todas las afirmaciones aparecen en la p. 11."
   },
   {
    "id": "respiratorio-62f2f15828",
@@ -2137,7 +2137,7 @@
     "El bronquio principal izquierdo es más vertical y corto que el derecho",
     "El pulmón izquierdo tiene tres bronquios lobulares",
     "La unidad básica de intercambio de gases es el bronquiolo terminal",
-    "La tráquea se bifurca a nivel de C6",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 4,
@@ -2151,7 +2151,7 @@
     "La laringofaringe está posterior a la nariz",
     "La nasofaringe está posterior a la laringe",
     "La bucofaringe tiene función respiratoria exclusivamente",
-    "La amígdala faríngea está en las paredes laterales de la bucofaringe",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 4,
@@ -2165,7 +2165,7 @@
     "La estimulación simpática produce broncoconstricción",
     "La estimulación parasimpática reduce la secreción",
     "La broncodilatación está mediada por receptores β1-adrenérgicos",
-    "La acetilcolina actúa sobre receptores nicotínicos del órgano efector",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 4,

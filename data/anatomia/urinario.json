@@ -51,8 +51,8 @@
     "Sistema urinario y sistema genital",
     "Sistema colector y sistema excretor",
     "Pronefros y metanefros",
-    "Seno urogenital y recto",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El aparato urogenital se divide funcionalmente en sistema urinario y sistema genital."
@@ -429,8 +429,8 @@
     "La alantoides",
     "La yema ureteral",
     "El conducto mesonéfrico",
-    "El tabique urorrectal",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La alantoides se constriñe y forma el uraco."
@@ -723,8 +723,8 @@
     "Fondo de saco vesicouterino",
     "Fondo de saco rectouterino",
     "Fondo de saco rectovesical",
-    "Fosa paravesical",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Entre la vejiga y el útero se sitúa el fondo de saco vesicouterino."
@@ -779,7 +779,7 @@
     "Tiene forma de semiluna y es más grande",
     "Tiene forma de pirámide y es más pequeña",
     "Tiene forma de pirámide y es más grande",
-    "Tiene forma de semiluna y es más pequeña",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -793,7 +793,7 @@
     "Retroperitoneales",
     "Intraperitoneales",
     "Subperitoneales pélvicos",
-    "Mesentéricos",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -905,8 +905,8 @@
     "Por el hilio renal",
     "Por el polo superior",
     "Por el borde lateral",
-    "Por la cara posterior",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "En el hilio renal, en el borde medial, se sitúan la A. renal, la V. renal y la pelvis renal."
@@ -1059,7 +1059,7 @@
     "Arteriola glomerular aferente",
     "Arteriola glomerular eferente",
     "Arteria arqueada",
-    "Vena interlobulillar",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -1325,7 +1325,7 @@
     "Esplácnicos mayor, menor e inferior",
     "Esplácnicos pélvicos S2-4",
     "Esplácnicos lumbares L1-2",
-    "Nervio pudendo",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 0,
@@ -1353,8 +1353,8 @@
     "Paso por el polo inferior del riñón (porción abdominal)",
     "Cruce por encima de los vasos ilíacos externos",
     "Paso por la pared de la vejiga",
-    "Cruce por debajo de los vasos testiculares u ováricos",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "El primer estrechamiento es en el polo inferior del riñón; el segundo, al cruzar los vasos ilíacos externos; el tercero, en la pared vesical (p. 32)."
@@ -1465,8 +1465,8 @@
     "El ganglio celiaco y los ganglios aorticorrenales",
     "El nervio pudendo",
     "Los nervios esplácnicos pélvicos",
-    "El nervio obturador",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Proceden de los esplácnicos menor o inferior vía ganglio celiaco y aorticorrenales, y de los esplácnicos lumbares vía plexo hipogástrico inferior."
@@ -1913,8 +1913,8 @@
     "Fosa navicular",
     "Ampolla uretral",
     "Colículo seminal",
-    "Utrículo prostático",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "La fosa navicular de la uretra se sitúa en el glande, antes del orificio externo."
@@ -2235,8 +2235,8 @@
     "Por la longitud relativamente corta de su uretra",
     "Por la mayor capacidad de su vejiga",
     "Porque su uretra no tiene esfínter",
-    "Porque sus uréteres son más cortos",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
    "answer": 0,
    "explanation": "Según la p. 59, la causa es la longitud relativamente corta de la uretra femenina."
@@ -2319,11 +2319,11 @@
     "Son retroperitoneales",
     "En decúbito supino se extienden de TXII a LIII",
     "El derecho está algo más bajo que el izquierdo",
-    "El izquierdo es algo más largo y estrecho y más cercano a la línea media",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
-   "explanation": "Las cuatro afirmaciones aparecen en la p. 21: retroperitoneales, de TXII a LIII, el derecho más bajo y el izquierdo más largo, estrecho y medial."
+   "answer": 3,
+   "explanation": "Todas las afirmaciones aparecen en la p. 21: retroperitoneales, de TXII a LIII, el derecho más bajo y el izquierdo más largo, estrecho y medial."
   },
   {
    "id": "urinario-83b5997b1e",
@@ -2333,10 +2333,10 @@
     "Las nefronas derivan del mesodermo metanéfrico",
     "Los túbulos colectores derivan de la yema ureteral",
     "La producción de orina se inicia hacia la semana 12",
-    "Se siguen formando nefronas hasta el nacimiento",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "El riñón se desarrolla del mesodermo metanéfrico (nefronas) y la yema ureteral (sistema colector); orina desde la semana 12 y nefronas hasta el nacimiento (p. 6-7)."
   },
   {
@@ -2347,10 +2347,10 @@
     "El simpático es responsable de la continencia",
     "El parasimpático produce la micción contrayendo el detrusor",
     "El sistema somático decide cuándo, actuando sobre el esfínter externo",
-    "El simpático relaja el detrusor y contrae el cuello vesical",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "Simpático: continencia (relaja detrusor, contrae cuello); parasimpático: micción; somático: decide cuándo con el esfínter externo (p. 44)."
   },
   {
@@ -2361,10 +2361,10 @@
     "El músculo detrusor se contrae",
     "El músculo esfínter de la uretra se relaja",
     "Los orificios ureterales se cierran por la musculatura del trígono",
-    "Se activa un centro situado en el tronco encefálico",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "En la micción el detrusor se contrae, el esfínter de la uretra se relaja, los orificios ureterales se cierran y el centro está en el tronco encefálico (p. 41)."
   },
   {
@@ -2375,11 +2375,11 @@
     "Tiene una porción membranosa",
     "El colículo seminal está en la porción prostática",
     "La fosa navicular es una dilatación de la uretra esponjosa en el glande",
-    "La orina recorre las porciones intramural, prostática, membranosa y esponjosa",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
-   "explanation": "Las cuatro afirmaciones se recogen en la p. 46."
+   "answer": 3,
+   "explanation": "Todas las afirmaciones se recogen en la p. 46."
   },
   {
    "id": "urinario-ef75a2b730",
@@ -2389,11 +2389,11 @@
     "El tipo más frecuente de tumor renal es el carcinoma de células renales",
     "El carcinoma de células de transición se origina en el urotelio",
     "El urotelio se extiende de los cálices a la uretra",
-    "Un tumor de células de transición vesical puede acompañarse de otros tumores en el urotelio",
-    "Todas las respuestas son correctas"
+    "Todas las respuestas son correctas",
+    "Ninguna respuesta es correcta"
    ],
-   "answer": 4,
-   "explanation": "Las cuatro afirmaciones aparecen en la p. 57."
+   "answer": 3,
+   "explanation": "Todas las afirmaciones aparecen en la p. 57."
   },
   {
    "id": "urinario-eb409ce000",
@@ -2403,7 +2403,7 @@
     "Son órganos intraperitoneales",
     "El riñón izquierdo está algo más bajo que el derecho",
     "En decúbito supino se extienden de L1 a L5",
-    "El riñón derecho es más largo y estrecho que el izquierdo",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 4,
@@ -2417,7 +2417,7 @@
     "El músculo detrusor se contrae",
     "El músculo esfínter de la vejiga se relaja",
     "Los orificios ureterales se cierran",
-    "El parasimpático es el sistema responsable",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 4,
@@ -2431,7 +2431,7 @@
     "La vena suprarrenal derecha desemboca en la vena renal derecha",
     "La vena suprarrenal izquierda desemboca directamente en la vena cava inferior",
     "La arteria renal derecha pasa por delante de la vena cava inferior",
-    "Las arterias suprarrenales superiores proceden de la aorta abdominal",
+    "Todas las respuestas son correctas",
     "Ninguna respuesta es correcta"
    ],
    "answer": 4,

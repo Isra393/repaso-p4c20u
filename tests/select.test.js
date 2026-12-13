@@ -67,3 +67,12 @@ test('shuffleOptions deja «todas»/«ninguna» siempre al final', () => {
     assert.equal(r2.options[4], g);
   }
 });
+
+test('con «todas» y «ninguna» juntas quedan en D y E', () => {
+  const q = { options: ['A','B','C','Todas las respuestas son correctas','Ninguna respuesta es correcta'], answer: 3 };
+  for (let seed = 1; seed < 30; seed++) {
+    const r = shuffleOptions(q, rng(seed));
+    assert.deepEqual(r.options.slice(3), ['Todas las respuestas son correctas', 'Ninguna respuesta es correcta']);
+    assert.equal(r.answer, 3);
+  }
+});

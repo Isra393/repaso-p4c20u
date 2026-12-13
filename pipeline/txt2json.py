@@ -13,7 +13,7 @@ def parse_line(line: str) -> dict:
         raise ValueError(f"{len(f)} campos")
     opts = f[2:7]
     correct = opts[0]
-    opts = [o for o in opts if o not in GLOBAL] + [o for o in opts if o in GLOBAL]
+    opts = [o for o in opts if o not in GLOBAL] + [g for g in GLOBAL if g in opts]
     return {"page": int(f[0]), "stem": f[1], "options": opts, "answer": opts.index(correct), "explanation": f[7]}
 
 

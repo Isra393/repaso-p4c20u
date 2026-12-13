@@ -10,7 +10,7 @@ import re
 import sys
 
 FORBIDDEN = ("todas las anteriores", "ninguna de las anteriores")
-# Opciones globales permitidas (como en el examen): siempre la última y como mucho una.
+# Opciones globales permitidas (como en el examen): al final; si van las dos, «todas» antes que «ninguna».
 GLOBAL = ("todas las respuestas son correctas", "ninguna respuesta es correcta")
 
 
@@ -42,9 +42,10 @@ def validate_topic(data: dict, pages: int) -> tuple[list[str], dict]:
             errors.append(f"{where}: opciones repetidas")
         if any(f in o for o in norm for f in FORBIDDEN):
             errors.append(f"{where}: opción prohibida (todas/ninguna de las anteriores)")
-        g = [k for k, o in enumerate(norm) if o in GLOBAL]
-        if len(g) > 1 or (g and g[0] != 4):
-            errors.append(f"{where}: «todas»/«ninguna» debe ser una sola y la última opción")
+        g = [(k, o) for k, o in enumerate(norm) if o in GLOBAL]
+        # Una sola: en la E. Las dos: «todas» en la D y «ninguna» en la E.
+        if g and g not in ([(4, GLOBAL[0])], [(4, GLOBAL[1])], [(3, GLOBAL[0]), (4, GLOBAL[1])]):
+            errors.append(f"{where}: «todas»/«ninguna» deben ir al final (D «todas», E «ninguna»)")
         ans = q.get("answer")
         if not isinstance(ans, int) or isinstance(ans, bool) or not 0 <= ans <= 4:
             errors.append(f"{where}: answer debe ser 0-4")

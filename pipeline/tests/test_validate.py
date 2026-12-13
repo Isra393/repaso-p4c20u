@@ -65,7 +65,12 @@ def test_global_option_allowed_last():
 
 def test_global_option_not_last_or_twice():
     assert validate_topic(topic(q(options=["Todas las respuestas son correctas", "Pronefros", "Metanefros", "Cloaca", "Seno"])), pages=60)[0]
-    assert validate_topic(topic(q(options=["Mesonefros", "Pronefros", "Metanefros", "Todas las respuestas son correctas", "Ninguna respuesta es correcta"])), pages=60)[0]
+    assert validate_topic(topic(q(options=["Mesonefros", "Pronefros", "Metanefros", "Ninguna respuesta es correcta", "Todas las respuestas son correctas"])), pages=60)[0]
+
+
+def test_both_global_options_d_and_e():
+    errors, _ = validate_topic(topic(q(options=["Mesonefros", "Pronefros", "Metanefros", "Todas las respuestas son correctas", "Ninguna respuesta es correcta"])), pages=60)
+    assert errors == []
 
 
 def test_txt_line_moves_global_option_last():
@@ -76,6 +81,9 @@ def test_txt_line_moves_global_option_last():
     qd = parse_line("5|¿X?|a|b|Ninguna respuesta es correcta|c|d|exp")
     assert qd["options"] == ["a", "b", "c", "d", "Ninguna respuesta es correcta"]
     assert qd["answer"] == 0
+    qd = parse_line("5|¿X?|Ninguna respuesta es correcta|a|Todas las respuestas son correctas|b|c|exp")
+    assert qd["options"] == ["a", "b", "c", "Todas las respuestas son correctas", "Ninguna respuesta es correcta"]
+    assert qd["answer"] == 4
 
 
 def test_duplicate_ids():
