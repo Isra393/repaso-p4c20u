@@ -86,118 +86,6 @@
    "explanation": "La gonfosis es una articulación tipo sinartrosis (fibrosa)."
   },
   {
-   "id": "cabeza1-3182ecbe3c",
-   "page": 3,
-   "stem": "¿Qué sutura separa el hueso frontal de los parietales en la visión lateral?",
-   "options": [
-    "Sutura coronal",
-    "Sutura sagital",
-    "Sutura lambdoidea",
-    "Sutura metópica",
-    "Sutura escamosa occipital"
-   ],
-   "answer": 0,
-   "explanation": "En la visión lateral se señala la sutura coronal entre frontal y parietal."
-  },
-  {
-   "id": "cabeza1-77608ee451",
-   "page": 4,
-   "stem": "¿Qué sutura se observa en la visión posterior del cráneo entre parietales y occipital?",
-   "options": [
-    "Sutura lambdoidea",
-    "Sutura coronal",
-    "Sutura metópica",
-    "Sutura frontal",
-    "Sutura esfenoidal"
-   ],
-   "answer": 0,
-   "explanation": "En la visión posterior se observan la sutura sagital y la lambdoidea."
-  },
-  {
-   "id": "cabeza1-54fcea109d",
-   "page": 4,
-   "stem": "Según la lista de huesos de la visión anterior del cráneo del temario, ¿cuál de los siguientes figura en ella?",
-   "options": [
-    "Cigomáticos",
-    "Occipital",
-    "Palatinos",
-    "Temporales",
-    "Hioides"
-   ],
-   "answer": 0,
-   "explanation": "Visión anterior: frontal, cigomáticos, nasales, maxilares y mandíbula."
-  },
-  {
-   "id": "cabeza1-d543278c89",
-   "page": 4,
-   "stem": "¿Qué huesos se citan en la visión posterior del cráneo?",
-   "options": [
-    "Parietales, occipital y temporales",
-    "Frontal y nasales",
-    "Cigomáticos y nasales",
-    "Etmoides y lagrimales",
-    "Frontal y cigomáticos"
-   ],
-   "answer": 0,
-   "explanation": "Visión posterior: parietales, occipital y temporales."
-  },
-  {
-   "id": "cabeza1-f00ed519b0",
-   "page": 5,
-   "stem": "¿Cómo se denomina el punto de unión de las suturas coronal y sagital?",
-   "options": [
-    "Bregma",
-    "Pterion",
-    "Lambda",
-    "Asterion",
-    "Nasion"
-   ],
-   "answer": 0,
-   "explanation": "En la visión superior de la calvaria se señala el bregma en la unión coronal-sagital."
-  },
-  {
-   "id": "cabeza1-2977193652",
-   "page": 5,
-   "stem": "¿Cómo se llama la capa de hueso esponjoso entre las láminas externa e interna de la calvaria?",
-   "options": [
-    "Diploe",
-    "Epicráneo",
-    "Duramadre",
-    "Fosita granular",
-    "Seno frontal"
-   ],
-   "answer": 0,
-   "explanation": "La estructura del hueso de la calvaria muestra lámina externa, diploe y lámina interna."
-  },
-  {
-   "id": "cabeza1-a4f697e402",
-   "page": 5,
-   "stem": "¿Qué surco se observa en la línea media del techo de la cavidad craneal?",
-   "options": [
-    "Surco del seno sagital superior",
-    "Surco del seno transverso",
-    "Surco del seno sigmoideo",
-    "Surco de la a. meníngea media exclusivamente",
-    "Surco del seno petroso"
-   ],
-   "answer": 0,
-   "explanation": "En el techo de la cavidad craneal se señala el surco del seno sagital superior."
-  },
-  {
-   "id": "cabeza1-8fdc83b6d5",
-   "page": 5,
-   "stem": "¿Qué venas atraviesan el hueso y comunican el epicráneo con el seno de la duramadre?",
-   "options": [
-    "Venas emisarias",
-    "Venas diploicas exclusivamente",
-    "Venas yugulares",
-    "Todas las respuestas son correctas",
-    "Ninguna respuesta es correcta"
-   ],
-   "answer": 0,
-   "explanation": "La lámina muestra la V. emisaria comunicando el epicráneo con el seno de la duramadre."
-  },
-  {
    "id": "cabeza1-d1e79ae5f2",
    "page": 6,
    "stem": "¿Cuándo se cierra la fontanela anterior?",
@@ -240,20 +128,6 @@
    "explanation": "La sutura frontal se cierra a los 8 años."
   },
   {
-   "id": "cabeza1-b9accfbb11",
-   "page": 6,
-   "stem": "Según la lámina de cierre de fontanelas, ¿qué fontanelas tienen asignado como momento de cierre «lactancia»?",
-   "options": [
-    "Esfenoidales y mastoideas",
-    "Anterior y posterior",
-    "Solo la anterior",
-    "Solo la posterior",
-    "Ninguna"
-   ],
-   "answer": 0,
-   "explanation": "Las fontanelas esfenoidales y mastoideas se cierran en la lactancia."
-  },
-  {
    "id": "cabeza1-353299cc1e",
    "page": 6,
    "stem": "¿Cómo se llama también la fontanela anterolateral?",
@@ -280,76 +154,6 @@
    ],
    "answer": 0,
    "explanation": "La sutura metópica o frontal aparece en la lámina de fontanelas."
-  },
-  {
-   "id": "cabeza1-09dd783d04",
-   "page": 7,
-   "stem": "¿Qué estructura ósea señala el límite entre la fosa craneal media y la posterior?",
-   "options": [
-    "Borde superior de la porción petrosa",
-    "Ala menor del esfenoides",
-    "Yugo esfenoidal",
-    "Cresta frontal",
-    "Lámina cribosa"
-   ],
-   "answer": 0,
-   "explanation": "La lámina muestra el borde superior de la porción petrosa entre fosa media y posterior."
-  },
-  {
-   "id": "cabeza1-007a81f8af",
-   "page": 7,
-   "stem": "¿Qué estructura separa la fosa craneal anterior de la media?",
-   "options": [
-    "Ala menor del H. esfenoides",
-    "Borde superior de la porción petrosa",
-    "Foramen magno",
-    "Clivus",
-    "Surco del seno transverso"
-   ],
-   "answer": 0,
-   "explanation": "El ala menor del esfenoides separa la fosa craneal anterior de la media."
-  },
-  {
-   "id": "cabeza1-c2906aa6bc",
-   "page": 7,
-   "stem": "¿En qué fosa craneal se encuentra el foramen magno?",
-   "options": [
-    "Posterior",
-    "Anterior",
-    "Media",
-    "Ninguna",
-    "Temporal"
-   ],
-   "answer": 0,
-   "explanation": "El foramen magno se sitúa en la fosa craneal posterior."
-  },
-  {
-   "id": "cabeza1-cafacd4fbe",
-   "page": 7,
-   "stem": "¿En qué fosa craneal se encuentra la lámina cribosa del etmoides?",
-   "options": [
-    "Anterior",
-    "Media",
-    "Posterior",
-    "Infratemporal",
-    "Pterigopalatina"
-   ],
-   "answer": 0,
-   "explanation": "La lámina cribosa y la crista galli están en la fosa craneal anterior."
-  },
-  {
-   "id": "cabeza1-eea8c1c3a1",
-   "page": 7,
-   "stem": "¿Qué estructura alberga la hipófisis en la base del cráneo?",
-   "options": [
-    "Fosa hipofisaria del H. esfenoides",
-    "Fosa cerebelosa",
-    "Clivus",
-    "Conducto óptico",
-    "Foramen lacerum"
-   ],
-   "answer": 0,
-   "explanation": "En la cara interna de la base se señala la fosa hipofisaria del esfenoides."
   },
   {
    "id": "cabeza1-6092e210b2",
@@ -548,20 +352,6 @@
    "explanation": "El orbicular de la boca es un músculo facial; temporal y masetero son masticadores."
   },
   {
-   "id": "cabeza1-d6d43b971b",
-   "page": 10,
-   "stem": "¿Qué músculo facial situado en la mejilla aparece destacado en la lámina de musculatura facial?",
-   "options": [
-    "M. buccinador",
-    "M. temporal",
-    "M. occipitofrontal",
-    "M. prócer",
-    "M. corrugador superciliar"
-   ],
-   "answer": 0,
-   "explanation": "La lámina destaca el M. buccinador en la mejilla."
-  },
-  {
    "id": "cabeza1-82275e7938",
    "page": 11,
    "stem": "¿Qué nervio inerva todos los músculos de la masticación?",
@@ -602,20 +392,6 @@
    ],
    "answer": 0,
    "explanation": "Se irrigan por ramas de la a. facial, temporal y maxilar, de la carótida externa."
-  },
-  {
-   "id": "cabeza1-0deaa1c208",
-   "page": 11,
-   "stem": "¿Qué porciones del masetero se señalan en la lámina?",
-   "options": [
-    "Profunda y superficial",
-    "Anterior y posterior",
-    "Superior e inferior",
-    "Medial y lateral",
-    "Esternal y clavicular"
-   ],
-   "answer": 0,
-   "explanation": "La lámina señala el masetero, porción profunda y porción superficial."
   },
   {
    "id": "cabeza1-a6b6d7555e",
@@ -924,62 +700,6 @@
    ],
    "answer": 0,
    "explanation": "La a. meníngea media puede dañarse en traumatismos a nivel del pterion."
-  },
-  {
-   "id": "cabeza1-172192f086",
-   "page": 21,
-   "stem": "¿En qué vena termina el drenaje de los senos venosos en la lámina?",
-   "options": [
-    "Vena yugular interna",
-    "Vena facial",
-    "Vena oftálmica",
-    "Vena basal de Rosenthal",
-    "Gran vena de Galeno"
-   ],
-   "answer": 0,
-   "explanation": "La lámina muestra el recorrido seno sigmoideo → vena yugular interna."
-  },
-  {
-   "id": "cabeza1-223841e113",
-   "page": 21,
-   "stem": "¿Qué seno venoso recorre la línea media superior en la lámina de senos venosos?",
-   "options": [
-    "Seno sagital superior",
-    "Seno recto",
-    "Seno transverso",
-    "Todas las respuestas son correctas",
-    "Ninguna respuesta es correcta"
-   ],
-   "answer": 0,
-   "explanation": "El seno sagital superior recorre la línea media superior."
-  },
-  {
-   "id": "cabeza1-a014d35339",
-   "page": 21,
-   "stem": "¿Qué seno continúa al seno transverso hacia la vena yugular interna?",
-   "options": [
-    "Seno sigmoideo",
-    "Seno recto",
-    "Seno sagital inferior",
-    "Seno cavernoso",
-    "Seno petroso superior"
-   ],
-   "answer": 0,
-   "explanation": "El seno transverso se continúa con el seno sigmoideo, que termina en la yugular interna."
-  },
-  {
-   "id": "cabeza1-df46e0639d",
-   "page": 21,
-   "stem": "¿Qué estructura de la región occipital recibe en la lámina el seno sagital superior y el seno recto y se continúa con los senos transversos?",
-   "options": [
-    "Confluencia de los senos",
-    "Seno cavernoso",
-    "Gran vena de Galeno",
-    "Seno petroso inferior",
-    "Vena emisaria"
-   ],
-   "answer": 0,
-   "explanation": "La lámina señala la confluencia de los senos (confluens of sinuses)."
   },
   {
    "id": "cabeza1-0e836c05a1",
@@ -1764,20 +1484,6 @@
    ],
    "answer": 0,
    "explanation": "Los cuerpos mamilares pertenecen al diencéfalo."
-  },
-  {
-   "id": "cabeza1-56c9ab06f0",
-   "page": 43,
-   "stem": "¿Qué par craneal emerge del puente en la vista inferior del tronco?",
-   "options": [
-    "N. trigémino (V)",
-    "N. óptico (II)",
-    "N. hipogloso (XII)",
-    "N. olfatorio (I)",
-    "N. accesorio (XI)"
-   ],
-   "answer": 0,
-   "explanation": "En la vista inferior se señala el N. trigémino (V par) en el puente."
   },
   {
    "id": "cabeza1-cbb6295694",

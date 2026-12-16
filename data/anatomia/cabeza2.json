@@ -324,34 +324,6 @@
    "explanation": "Seis músculos extraoculares: cuatro rectos y dos oblicuos."
   },
   {
-   "id": "cabeza2-d606a79016",
-   "page": 10,
-   "stem": "¿Dónde se originan los músculos rectos del ojo según la lámina?",
-   "options": [
-    "En el anillo tendinoso común (de Zinn)",
-    "En el cristalino",
-    "En la córnea",
-    "En el seno frontal",
-    "En la fosa lagrimal"
-   ],
-   "answer": 0,
-   "explanation": "La lámina muestra los rectos naciendo del anillo tendinoso común o de Zinn."
-  },
-  {
-   "id": "cabeza2-400b5b5c7a",
-   "page": 10,
-   "stem": "¿Qué ángulo forman el eje de la órbita y el eje visual según la lámina?",
-   "options": [
-    "23°",
-    "45°",
-    "90°",
-    "10°",
-    "5°"
-   ],
-   "answer": 0,
-   "explanation": "La lámina indica 23° entre el eje de la órbita y el eje visual."
-  },
-  {
    "id": "cabeza2-a14a08265d",
    "page": 11,
    "stem": "¿Qué estructura del globo ocular NO está recubierta por la conjuntiva?",
