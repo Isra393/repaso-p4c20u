@@ -744,20 +744,6 @@
    "explanation": "Los elementos óseos de la cintura pélvica son el ilion, el isquion y el pubis."
   },
   {
-   "id": "genital-11e51a9424",
-   "page": 24,
-   "stem": "Según la lámina de diferencias sexuales, ¿cómo es el ángulo subpúbico femenino respecto al masculino?",
-   "options": [
-    "Más abierto",
-    "Más cerrado",
-    "Igual",
-    "Inexistente",
-    "Agudo, como en el varón"
-   ],
-   "answer": 0,
-   "explanation": "La lámina muestra el ángulo subpúbico femenino más amplio (verde) que el masculino (rojo)."
-  },
-  {
    "id": "genital-857d75ff56",
    "page": 26,
    "stem": "¿Qué forma la pared posterior de la cavidad pélvica?",
@@ -1010,34 +996,6 @@
    "explanation": "Por encima de la membrana perineal está el espacio perineal profundo (bolsa profunda del periné)."
   },
   {
-   "id": "genital-3ba7e9bd27",
-   "page": 37,
-   "stem": "Según la lámina, ¿dónde se encuentra la glándula bulbouretral?",
-   "options": [
-    "Dentro del transverso profundo del periné",
-    "En el espacio perineal superficial",
-    "En la próstata",
-    "En la pared de la vejiga",
-    "En el escroto"
-   ],
-   "answer": 0,
-   "explanation": "La lámina muestra la glándula bulbouretral dentro del transverso profundo del periné."
-  },
-  {
-   "id": "genital-d21c33d20b",
-   "page": 37,
-   "stem": "En la lámina del espacio perineal profundo, ¿qué músculo se señala solo en la mujer?",
-   "options": [
-    "Esfínter uretrovaginal",
-    "Esfínter externo de la uretra",
-    "Transverso profundo del periné",
-    "Bulboesponjoso",
-    "Elevador del ano"
-   ],
-   "answer": 0,
-   "explanation": "En la lámina, el esfínter uretrovaginal solo aparece en el espacio perineal profundo femenino."
-  },
-  {
    "id": "genital-85a595ab8b",
    "page": 43,
    "stem": "Según la lámina de inervación, ¿qué nervio principal inerva el periné?",
@@ -1053,7 +1011,7 @@
   },
   {
    "id": "genital-0e07dc02e9",
-   "page": 43,
+   "page": 75,
    "stem": "¿De qué nervio es rama el nervio dorsal del pene?",
    "options": [
     "Nervio pudendo",

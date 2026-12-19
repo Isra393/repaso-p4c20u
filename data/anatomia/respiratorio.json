@@ -1486,20 +1486,6 @@
    "explanation": "La lámina muestra el N. laríngeo recurrente izquierdo junto al arco de la aorta."
   },
   {
-   "id": "respiratorio-005bd170f1",
-   "page": 41,
-   "stem": "¿Qué nervio laríngeo inerva el músculo cricotiroideo?",
-   "options": [
-    "Ramo externo del N. laríngeo superior",
-    "Ramo interno del N. laríngeo superior",
-    "N. laríngeo recurrente",
-    "N. hipogloso",
-    "N. glosofaríngeo"
-   ],
-   "answer": 0,
-   "explanation": "En la lámina, el N. laríngeo externo (ramo externo del superior) llega al cricotiroideo."
-  },
-  {
    "id": "respiratorio-07b433acb5",
    "page": 41,
    "stem": "¿A qué ganglios drena la linfa de la laringe según la lámina?",

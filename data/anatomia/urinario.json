@@ -646,20 +646,6 @@
    "explanation": "En el corte se destaca la flexura duodenoyeyunal, además de duodeno, yeyuno, hígado y riñones."
   },
   {
-   "id": "urinario-e841bb3d78",
-   "page": 16,
-   "stem": "¿Qué fascia rodea al riñón en el corte transversal de la región posterior del abdomen?",
-   "options": [
-    "Fascia de Gerota",
-    "Fascia de Denonvilliers",
-    "Fascia lata",
-    "Fascia de Scarpa",
-    "Fascia de Colles"
-   ],
-   "answer": 0,
-   "explanation": "En el corte se señalan la fascia de Gerota y la fascia de Zuckerkandl en relación con el riñón."
-  },
-  {
    "id": "urinario-760f192737",
    "page": 17,
    "stem": "¿Qué estructura cierra inferiormente la cavidad pélvica?",
@@ -672,20 +658,6 @@
    ],
    "answer": 0,
    "explanation": "La lámina de la cavidad pélvica muestra el diafragma pélvico como límite inferior."
-  },
-  {
-   "id": "urinario-3c1edb42c6",
-   "page": 17,
-   "stem": "¿Qué estructura separa la pelvis mayor de la pelvis menor?",
-   "options": [
-    "La línea terminal",
-    "El diafragma pélvico",
-    "La membrana obturatriz",
-    "El músculo obturador interno",
-    "La fosa isquioanal"
-   ],
-   "answer": 0,
-   "explanation": "La línea terminal marca el límite entre pelvis mayor y pelvis menor."
   },
   {
    "id": "urinario-30c5b4a5eb",
@@ -842,62 +814,6 @@
    "explanation": "El riñón izquierdo es discretamente más largo y estrecho y está más cerca de la línea media."
   },
   {
-   "id": "urinario-14f70d26ba",
-   "page": 22,
-   "stem": "Según la lámina de relaciones, ¿qué órgano se relaciona con el riñón izquierdo?",
-   "options": [
-    "Estómago",
-    "Hígado",
-    "Colon ascendente",
-    "Recto",
-    "Vejiga urinaria"
-   ],
-   "answer": 0,
-   "explanation": "En la lámina, el estómago y el bazo se relacionan con el riñón izquierdo; el hígado con el derecho."
-  },
-  {
-   "id": "urinario-a4082542db",
-   "page": 22,
-   "stem": "Según la lámina de relaciones, el riñón derecho se relaciona superiormente con:",
-   "options": [
-    "El hígado",
-    "El bazo",
-    "El estómago",
-    "El colon descendente",
-    "El colon sigmoideo"
-   ],
-   "answer": 0,
-   "explanation": "El hígado se sitúa sobre el riñón derecho en la lámina de relaciones."
-  },
-  {
-   "id": "urinario-cdd9bfe2a4",
-   "page": 22,
-   "stem": "¿Qué músculos se relacionan con la cara posterior de los riñones?",
-   "options": [
-    "Psoas mayor, cuadrado lumbar y transverso del abdomen",
-    "Recto del abdomen y oblicuo externo",
-    "Dorsal ancho y trapecio",
-    "Iliaco y obturador interno",
-    "Elevador del ano y coccígeo"
-   ],
-   "answer": 0,
-   "explanation": "La cara posterior del riñón se relaciona con el diafragma, psoas mayor, cuadrado lumbar y transverso del abdomen."
-  },
-  {
-   "id": "urinario-f4c727d1e7",
-   "page": 23,
-   "stem": "¿Qué envoltura del riñón se sitúa por fuera de la cápsula fibrosa?",
-   "options": [
-    "Cápsula adiposa",
-    "Corteza renal",
-    "Médula renal",
-    "Seno renal",
-    "Pelvis renal"
-   ],
-   "answer": 0,
-   "explanation": "La lámina del riñón muestra la cápsula adiposa y, por dentro, la cápsula fibrosa del riñón."
-  },
-  {
    "id": "urinario-fa585bc82c",
    "page": 23,
    "stem": "¿Por dónde entran y salen los vasos renales y la pelvis renal?",
@@ -910,20 +826,6 @@
    ],
    "answer": 0,
    "explanation": "En el hilio renal, en el borde medial, se sitúan la A. renal, la V. renal y la pelvis renal."
-  },
-  {
-   "id": "urinario-991b968760",
-   "page": 23,
-   "stem": "¿Qué arteria suprarrenal se señala en la lámina naciendo cerca del hilio renal?",
-   "options": [
-    "A. suprarrenal inferior",
-    "A. suprarrenal superior",
-    "A. suprarrenal media",
-    "A. frénica superior",
-    "A. mesentérica inferior"
-   ],
-   "answer": 0,
-   "explanation": "La lámina muestra la A. suprarrenal inferior, próxima al hilio, además de la media y las superiores."
   },
   {
    "id": "urinario-75a08721f9",
@@ -1024,20 +926,6 @@
    "explanation": "Los conductos colectores desembocan en la papila renal, en el área cribosa."
   },
   {
-   "id": "urinario-3571b7a7f2",
-   "page": 25,
-   "stem": "¿Qué segmento de la nefrona se identifica en la lámina como parte gruesa del asa de Henle?",
-   "options": [
-    "Túbulo proximal, porción recta",
-    "Túbulo distal, porción contorneada",
-    "Conducto colector",
-    "Túbulo de conexión",
-    "Mácula densa"
-   ],
-   "answer": 0,
-   "explanation": "La lámina identifica el túbulo proximal, porción recta, como la parte gruesa del asa de Henle."
-  },
-  {
    "id": "urinario-9c39ef8dcd",
    "page": 26,
    "stem": "El corpúsculo renal está formado por:",
@@ -1078,34 +966,6 @@
    ],
    "answer": 0,
    "explanation": "En el polo urinario se inicia el túbulo proximal, porción convoluta."
-  },
-  {
-   "id": "urinario-b50c4d6d01",
-   "page": 26,
-   "stem": "¿Qué células forman el almohadón polar de la arteriola aferente?",
-   "options": [
-    "Células mioepiteliales",
-    "Podocitos",
-    "Células mesangiales intraglomerulares",
-    "Células de la mácula densa",
-    "Células del urotelio"
-   ],
-   "answer": 0,
-   "explanation": "El almohadón polar está formado por células mioepiteliales de la arteriola glomerular aferente."
-  },
-  {
-   "id": "urinario-2b9d2fedd2",
-   "page": 26,
-   "stem": "La pared interna de la cápsula glomerular está formada por:",
-   "options": [
-    "Asas capilares con podocitos",
-    "Células de la mácula densa",
-    "Células mioepiteliales",
-    "Epitelio del túbulo distal",
-    "Células mesangiales extraglomerulares"
-   ],
-   "answer": 0,
-   "explanation": "La pared interna de la cápsula glomerular corresponde a las asas capilares con podocitos."
   },
   {
    "id": "urinario-3123f9c2e7",
@@ -1892,20 +1752,6 @@
    "explanation": "La uretra masculina tiene porción intramural, prostática, membranosa y esponjosa."
   },
   {
-   "id": "urinario-d636eb0031",
-   "page": 46,
-   "stem": "¿En qué porción de la uretra masculina se encuentra el colículo seminal con la desembocadura del conducto eyaculador?",
-   "options": [
-    "Porción prostática",
-    "Porción membranosa",
-    "Porción esponjosa",
-    "Fosa navicular",
-    "Porción intramural"
-   ],
-   "answer": 0,
-   "explanation": "El colículo seminal, con la desembocadura de los conductos eyaculadores, está en la uretra prostática."
-  },
-  {
    "id": "urinario-06b0098f53",
    "page": 46,
    "stem": "¿Cómo se llama la dilatación de la uretra esponjosa dentro del glande?",
@@ -2046,20 +1892,6 @@
    "explanation": "La inervación simpática de la uretra procede de los nervios esplácnicos sacros."
   },
   {
-   "id": "urinario-3670beb0e8",
-   "page": 52,
-   "stem": "En la vista posterior de anatomía de superficie, ¿qué costilla se señala junto al riñón derecho?",
-   "options": [
-    "Costilla XII",
-    "Costilla X",
-    "Costilla VIII",
-    "Costilla IX",
-    "Costilla VII"
-   ],
-   "answer": 0,
-   "explanation": "En la lámina, la costilla XII (Rib XII) se señala junto al riñón derecho."
-  },
-  {
    "id": "urinario-7d7e3b648b",
    "page": 52,
    "stem": "Según la diapositiva de anatomía de superficie, ¿qué costillas son la referencia para proyectar los riñones?",
@@ -2100,20 +1932,6 @@
    ],
    "answer": 0,
    "explanation": "Durante la respiración se mueven pasivamente con el diafragma."
-  },
-  {
-   "id": "urinario-3eb7c8f363",
-   "page": 53,
-   "stem": "¿Qué rótulo aparece en la diapositiva junto al dibujo del riñón desplazado hacia abajo?",
-   "options": [
-    "Riñón errante",
-    "Riñón en herradura",
-    "Riñón supernumerario",
-    "Riñón pélvico",
-    "Riñón ectópico cruzado"
-   ],
-   "answer": 0,
-   "explanation": "La diapositiva rotula ese dibujo como «Riñón errante»."
   },
   {
    "id": "urinario-23d7030f9c",

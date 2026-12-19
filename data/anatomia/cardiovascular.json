@@ -520,34 +520,6 @@
    "explanation": "El esquema muestra arterias de conducción, de distribución y arterias pequeñas y arteriolas."
   },
   {
-   "id": "cardiovascular-5bfb318768",
-   "page": 21,
-   "stem": "¿Qué ramas da el tronco principal de la arteria coronaria izquierda en la lámina de circulación colateral?",
-   "options": [
-    "Rama circunfleja y rama interventricular anterior",
-    "Rama marginal e interventricular posterior",
-    "Ramas del nodo SA y AV",
-    "Rama circunfleja e interventricular posterior",
-    "Arteria coronaria derecha"
-   ],
-   "answer": 0,
-   "explanation": "La lámina muestra la R. circunfleja y la R. interventricular anterior saliendo de la coronaria izquierda."
-  },
-  {
-   "id": "cardiovascular-3b23e783c7",
-   "page": 21,
-   "stem": "En la lámina de arterioesclerosis, ¿qué se forma sobre la placa en la imagen (B)?",
-   "options": [
-    "Un trombo",
-    "Un aneurisma",
-    "Una fístula",
-    "Un émbolo graso",
-    "Una calcificación del pericardio"
-   ],
-   "answer": 0,
-   "explanation": "La imagen (A) muestra la placa y la (B) un trombo sobre ella."
-  },
-  {
    "id": "cardiovascular-bd415065a5",
    "page": 22,
    "stem": "¿Cuál es el orden del sistema venoso desde los capilares?",
@@ -994,48 +966,6 @@
    ],
    "answer": 0,
    "explanation": "La cara pulmonar izquierda corresponde al ventrículo izquierdo."
-  },
-  {
-   "id": "cardiovascular-6e7cc01ddf",
-   "page": 40,
-   "stem": "¿Qué estructura une el arco aórtico con la arteria pulmonar izquierda en la cara anterior del corazón?",
-   "options": [
-    "Ligamento arterioso",
-    "Ligamento venoso",
-    "Surco coronario",
-    "Todas las respuestas son correctas",
-    "Ninguna respuesta es correcta"
-   ],
-   "answer": 0,
-   "explanation": "En la lámina se señala el ligamento arterioso entre el arco aórtico y la pulmonar."
-  },
-  {
-   "id": "cardiovascular-b873755400",
-   "page": 40,
-   "stem": "¿Qué surco separa ambos ventrículos en la cara anterior del corazón?",
-   "options": [
-    "Surco interventricular anterior",
-    "Surco coronario",
-    "Surco terminal",
-    "Surco interauricular",
-    "Surco bulboventricular"
-   ],
-   "answer": 0,
-   "explanation": "El surco interventricular anterior separa ventrículo derecho e izquierdo en la cara anterior."
-  },
-  {
-   "id": "cardiovascular-1ecbd45c17",
-   "page": 40,
-   "stem": "¿Cuál es la primera rama del arco aórtico en la lámina de la cara anterior?",
-   "options": [
-    "Tronco braquiocefálico",
-    "A. carótida común izquierda",
-    "A. subclavia izquierda",
-    "Todas las respuestas son correctas",
-    "Ninguna respuesta es correcta"
-   ],
-   "answer": 0,
-   "explanation": "La lámina muestra tronco braquiocefálico, carótida común izquierda y subclavia izquierda."
   },
   {
    "id": "cardiovascular-ba0d8d460f",

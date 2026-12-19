@@ -21,35 +21,35 @@
    "title": "Aparato respiratorio",
    "pdf": "5 - Aparato respiratorio.pdf",
    "file": "respiratorio.json",
-   "count": 155
+   "count": 154
   },
   {
    "id": "cardiovascular",
    "title": "Aparato cardiovascular",
    "pdf": "Aparato cardiovascular.pdf",
    "file": "cardiovascular.json",
-   "count": 114
+   "count": 109
   },
   {
    "id": "digestivo",
    "title": "Aparato digestivo",
    "pdf": "Aparato digestivo.pdf",
    "file": "digestivo.json",
-   "count": 208
+   "count": 207
   },
   {
    "id": "urinario",
    "title": "Aparato urinario",
    "pdf": "Aparato urinario.pdf",
    "file": "urinario.json",
-   "count": 174
+   "count": 161
   },
   {
    "id": "genital",
    "title": "Aparato genital",
    "pdf": "Aparato genital - ACTUALIZADO.pdf",
    "file": "genital.json",
-   "count": 181
+   "count": 178
   }
  ]
 }

@@ -2607,7 +2607,7 @@
   },
   {
    "id": "digestivo-f590126def",
-   "page": 69,
+   "page": 55,
    "stem": "¿De qué arteria procede la arteria hepática propia?",
    "options": [
     "Arteria hepática común",
@@ -2618,20 +2618,6 @@
    ],
    "answer": 0,
    "explanation": "La lámina muestra la hepática común dividiéndose en hepática propia y gastroduodenal."
-  },
-  {
-   "id": "digestivo-3074262949",
-   "page": 69,
-   "stem": "Según la lámina de irrigación, ¿de qué arteria sale la arteria gastroomental izquierda?",
-   "options": [
-    "Arteria esplénica",
-    "Arteria hepática propia",
-    "Arteria gastroduodenal",
-    "Arteria mesentérica superior",
-    "Arteria gástrica izquierda"
-   ],
-   "answer": 0,
-   "explanation": "En la lámina, la gastroomental izquierda y las ramas pancreáticas salen de la arteria esplénica; la gastroomental derecha procede de la gastroduodenal."
   },
   {
    "id": "digestivo-43a63f6cc8",
